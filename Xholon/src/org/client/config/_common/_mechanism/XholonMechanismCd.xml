@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+	Common Xholon mechanisms - Class Details
+	Xholon 0.8 http://www.primordion.com/Xholon
+-->
+<xholonClassDetails xmlns:attr="http://www.primordion.com/namespace/Attribute">
+	
+	<!-- Action -->
+	<!--
+	<Action xhType="XhtypePureActiveObject" implName="org.primordion.xholon.base.Action"/>
+	<ActionList xhType="XhtypePureActiveObject" implName="org.primordion.xholon.base.ActionList"/>
+	-->
+	
+	<!-- Annotation -->
+	<Annotation xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Annotation"/>
+	
+	<!-- AppClient -->
+	
+	<!-- Attribute -->
+	<Attribute_attribute xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_attribute"/>
+	<Attribute_boolean xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_boolean"/>
+	<Attribute_byte xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_byte"/>
+	<Attribute_char xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_char"/>
+	<Attribute_double xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_double"/>
+	<Attribute_float xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_float"/>
+	<Attribute_int xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_int"/>
+	<Attribute_long xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_long"/>
+	<Attribute_Object xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_Object"/>
+	<Attribute_short xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_short"/>
+	<Attribute_String xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_String"/>
+	<Attribute_arrayboolean xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_arrayboolean"/>
+	<Attribute_arraybyte xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_arraybyte"/>
+	<Attribute_arraychar xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_arraychar"/>
+	<Attribute_arraydouble xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_arraydouble"/>
+	<Attribute_arrayfloat xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_arrayfloat"/>
+	<Attribute_arrayint xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_arrayint"/>
+	<Attribute_arraylong xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_arraylong"/>
+	<Attribute_arrayObject xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_arrayObject"/>
+	<Attribute_arrayshort xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_arrayshort"/>
+	<Attribute_arrayString xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_arrayString"/>
+	<Attribute_List xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_List"/>
+	<Attribute_Map xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_Map"/>
+	<Attribute_Set xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_Set"/>
+	<!-- duplicate prefixed set, to distinguish from swat: -->
+	<attr:Attribute_boolean xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_boolean"/>
+	<attr:Attribute_byte xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_byte"/>
+	<attr:Attribute_char xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_char"/>
+	<attr:Attribute_double xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_double"/>
+	<attr:Attribute_float xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_float"/>
+	<attr:Attribute_int xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_int"/>
+	<attr:Attribute_long xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_long"/>
+	<attr:Attribute_Object xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_Object"/>
+	<attr:Attribute_short xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_short"/>
+	<attr:Attribute_String xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_String"/>
+	
+	<!-- Avatar -->
+	<Avatar xhType="XhtypePureContainer" implName="org.primordion.xholon.base.Avatar"/>
+	<Chatbot xhType="XhtypePureContainer" implName="org.primordion.xholon.base.Chatbot"/>
+	<Sprite xhType="XhtypePureContainer" implName="org.primordion.xholon.base.Sprite"/>
+	<Stage xhType="XhtypePureContainer" implName="org.primordion.xholon.base.Stage"/>
+	
+	<!-- Behavior -->
+	
+	<!-- BehaviorTreeEntity -->
+	<RootBT xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.behavrtree.Root"><Symbol>&#x2205;</Symbol></RootBT>
+	<SequenceBT xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.behavrtree.Sequence"><Symbol>&#x2192;</Symbol></SequenceBT>
+	<SelectorBT xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.behavrtree.Selector"><Symbol>?</Symbol></SelectorBT>
+	<ParallelBT xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.behavrtree.Parallel"><Symbol>&#x21C9;</Symbol></ParallelBT>
+	<InverterBT xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.behavrtree.Inverter"><Symbol>&#x25C8;</Symbol></InverterBT>
+	<ActionBT xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.behavrtree.Action"><Symbol>&#x25A1;</Symbol></ActionBT>
+	<ConditionBT xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.behavrtree.Condition"><Symbol>&#x25CB;</Symbol></ConditionBT>
+	<SuccessBT xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.behavrtree.Success"><Symbol>&#x22A4;</Symbol></SuccessBT>
+	<FailureBT xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.behavrtree.Failure"><Symbol>&#x22A5;</Symbol></FailureBT>
+	<RunningBT xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.behavrtree.Running"><Symbol>&#x22A2;</Symbol></RunningBT>
+	
+	<!-- Blueprints -->
+	<!--<BlueprintsClient xhType="XhtypePureActiveObject" implName="org.primordion.xholon.service.blueprints.BlueprintsClient"/>-->
+  <!--<GremlinClient xhType="XhtypePureActiveObject" implName="org.primordion.xholon.service.blueprints.GremlinClient"/>-->
+	
+	<!-- Bpmn_Entity -->
+	
+	<!-- Category Theory -->
+  <CatTheory  xhType="XhtypePureActiveObject" implName="org.primordion.xholon.app.Chameleon.XhChameleon"/>
+  <CatAql  xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.catt.CatAql"/>
+  <CatOpDsl  xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.catt.CatOpDsl"/>
+	
+	<!-- Control -->
+	<Control xhType="XhtypePureActiveObject" implName="org.primordion.xholon.base.Control"/>
+	
+	<!-- DfdEntity -->
+	<!-- Jpdl_Entity -->
+	<!-- Listener -->
+	<!-- LongRunner -->
+	
+	<!-- Gexf GEXF -->
+	<gexf xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.gexf.Gexf"/>
+  <attributeGEXF xhType="XhtypePureActiveObject" implName="org.primordion.xholon.app.Chameleon.XhChameleon"/>
+  <attributes xhType="XhtypePureActiveObject" implName="org.primordion.xholon.app.Chameleon.XhChameleon"/>
+  <attvalue xhType="XhtypePureActiveObject" implName="org.primordion.xholon.app.Chameleon.XhChameleon"/>
+  <attvalues xhType="XhtypePureActiveObject" implName="org.primordion.xholon.app.Chameleon.XhChameleon"/>
+  <!--<default xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Attribute$Attribute_String"/>-->
+  <edge xhType="XhtypePureActiveObject" implName="org.primordion.xholon.app.Chameleon.XhChameleon"/>
+  <edges xhType="XhtypePureActiveObject" implName="org.primordion.xholon.app.Chameleon.XhChameleon"/>
+  <graph xhType="XhtypePureActiveObject" implName="org.primordion.xholon.app.Chameleon.XhChameleon"/>
+  <node xhType="XhtypePureActiveObject" implName="org.primordion.xholon.app.Chameleon.XhChameleon"/>
+  <nodes xhType="XhtypePureActiveObject" implName="org.primordion.xholon.app.Chameleon.XhChameleon"/>
+	
+	<!-- Hypergraph -->
+	<Hyperedge xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.hyprg.Hyperedge"/>
+	
+	<!-- NaturalLanguage -->
+	<GoogleNL xhType="XhtypePureActiveObject" implName="org.primordion.xholon.service.naturallanguage.GoogleNL"/>
+	
+	<!-- NoSql -->
+  <Neo4jClient xhType="XhtypePureActiveObject" implName="org.primordion.xholon.service.nosql.Neo4jClient"/>
+	
+	<!-- OrNode -->
+	<OrNode xhType="XhtypePureContainer" implName="org.primordion.xholon.base.OrNode"/>
+	<OrNodeNext xhType="XhtypePureContainer" implName="org.primordion.xholon.base.OrNodeNext"/>
+	<OrNodeRandom xhType="XhtypePureContainer" implName="org.primordion.xholon.base.OrNodeRandom"/>
+	
+	<!-- PetriNetEntity -->
+	<PetriNet xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.petrinet.PetriNet"/>
+    <PlacePN xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.mech.petrinet.Place"/>
+    <TransitionPN xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.petrinet.Transition"/>
+    <InputArc xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.petrinet.InputArc"/>
+    <OutputArc xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.petrinet.OutputArc"/>
+    <QueueTransitions xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.petrinet.QueueTransitions"/>
+    <AnalysisPetriNet xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.petrinet.AnalysisPetriNet"/>
+    <AnalysisCRN xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.petrinet.crn.AnalysisCRN"/>
+    <AnalysisCat xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.petrinet.cat.AnalysisCat"/>
+    <AnalysisMemComp xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.petrinet.memcomp.AnalysisMemComp"/>
+    <!--<Transitions implName="org.primordion.xholon.base.XholonList"/>
+    <Places implName="org.primordion.xholon.base.XholonList"/>-->
+    <!-- classes for use in a Petri net Grid -->
+    <MovingPlaceBehavior xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.petrinet.grid.MovingBehavior"/>
+    <MovingTransitionBehavior xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.petrinet.grid.MovingBehavior"/>
+    <FiringTransitionBehavior xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.petrinet.grid.FiringTransitionBehavior"/>
+    <QueueNodesInGrid xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.petrinet.grid.QueueNodesInGrid"/>
+    <GridOwner xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.petrinet.grid.GridOwner"/>
+    <ConstantlyStirredPot>
+      <port name="petriNet" connector="#xpointer(ancestor::ReactionNetworkSystem/PetriNet)"/>
+    </ConstantlyStirredPot>
+    <!-- default class for any other PetriNetEntity -->
+    <PetriNetEntity implName="org.primordion.xholon.mech.petrinet.PetriNetEntity"/>
+    <!-- Petri net icons -->
+	<InputArc><Icon>images/PetriNetEntity/arc.png</Icon></InputArc>
+	<OutputArc><Icon>images/PetriNetEntity/arc.png</Icon></OutputArc>
+	<PlacePN><Icon>images/PetriNetEntity/place.png</Icon></PlacePN>
+	<TransitionPN><Icon>images/PetriNetEntity/transition.png</Icon></TransitionPN>
+	
+	<!-- Port -->
+	
+	<!-- Quantity -->
+	<!--<Quantity xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Quantity"/>-->
+	<!--<Quantity xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.service.mathscieng.Quantity"/>-->
+	
+	<!-- Recipe -->
+	<MinecraftStyleRecipeBook  xhType="XhtypePureActiveObject" implName="org.primordion.xholon.service.recipe.MinecraftStyleRecipeBook"/>
+	<JsonRulesEngineRecipeBook  xhType="XhtypePureActiveObject" implName="org.primordion.xholon.service.recipe.JsonRulesEngineRecipeBook"/>
+	<CeptreJsonRulesEngineRecipeBook  xhType="XhtypePureActiveObject" implName="org.primordion.xholon.service.recipe.CeptreJsonRulesEngineRecipeBook"/>
+	
+	<!-- RemoteNode -->
+	<CrossApp xhType="XhtypePureActiveObject" implName="org.primordion.xholon.service.remotenode.CrossApp"/>
+	<MessageChannel xhType="XhtypePureActiveObject" implName="org.primordion.xholon.service.remotenode.MessageChannel"/>
+	<PeerJS xhType="XhtypePureActiveObject" implName="org.primordion.xholon.service.remotenode.PeerJS"/>
+	<PostMessage xhType="XhtypePureActiveObject" implName="org.primordion.xholon.service.remotenode.PostMessage"/>
+	<WebRTC xhType="XhtypePureActiveObject" implName="org.primordion.xholon.service.remotenode.WebRTC"/>
+	
+	<!-- Rest -->
+  <!--<JerseyClient xhType="XhtypePureActiveObject" implName="org.primordion.xholon.service.rest.JerseyClient"/>-->
+	
+	<!-- Role -->
+	<Role xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.Role"/>
+	
+	<!-- Room Entity -->
+  <RoomEntity  xhType="XhtypePureActiveObject" implName="org.primordion.xholon.app.Chameleon.XhChameleon"/>
+  <RoomETrice  xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.room.RoomETrice"/>
+	
+	<!-- Script -->
+	<Script xhType="XhtypePureActiveObject" implName="org.primordion.xholon.base.Behavior_gwtjs"/>
+	<script xhType="XhtypePureActiveObject" implName="org.primordion.xholon.base.Behavior_gwtjs"/>
+	
+	<!-- SpreadsheetEntity -->
+	<SpreadsheetEntity>
+	  <Color>#556B2F</Color> <!-- DarkOliveGreen -->
+	</SpreadsheetEntity>
+	<Workbook xhType="XhtypePureActiveObject" implName="org.primordion.xholon.app.Chameleon.XhChameleon"/>
+	<Spreadsheet xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.spreadsheet.Spreadsheet"/>
+	<SpreadsheetRow xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.spreadsheet.SpreadsheetRow"/>
+	<SpreadsheetCell xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.spreadsheet.SpreadsheetCell">
+	  <Color>#9f9f2d</Color> <!-- Beige #F5F5DC(too light) #9f9f2d(dark)-->
+	</SpreadsheetCell>
+	<SpreadsheetFormula xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.spreadsheet.SpreadsheetFormula"/>
+	<Srw xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.spreadsheet.SpreadsheetRow"/>
+	<Scl xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.spreadsheet.SpreadsheetCell">
+	  <Color>#9f9f2d</Color> <!-- Beige #F5F5DC(too light) #9f9f2d(dark)-->
+	</Scl>
+	<Sfr xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.spreadsheet.SpreadsheetFormula"/>
+	
+	<!-- ScxmlEntity -->
+	<!-- StateMachineEntity -->
+	<Activity><Icon>images/StateMachineEntity/action.png</Icon></Activity>
+	<EntryActivity><Icon>images/StateMachineEntity/action.png</Icon></EntryActivity>
+	<ExitActivity><Icon>images/StateMachineEntity/action.png</Icon></ExitActivity>
+	<DoActivity><Icon>images/StateMachineEntity/action.png</Icon></DoActivity>
+	<PseudostateChoice><Icon>images/StateMachineEntity/choice.png</Icon></PseudostateChoice>
+	<PseudostateDeepHistory><Icon>images/StateMachineEntity/deepHistory.png</Icon></PseudostateDeepHistory>
+	<PseudostateEntryPoint><Icon>images/StateMachineEntity/entryPoint.png</Icon></PseudostateEntryPoint>
+	<PseudostateExitPoint><Icon>images/StateMachineEntity/exitPoint.png</Icon></PseudostateExitPoint>
+	<FinalState><Icon>images/StateMachineEntity/finalState.png</Icon></FinalState>
+	<PseudostateFork><Icon>images/StateMachineEntity/forkJoin.png</Icon></PseudostateFork>
+	<PseudostateJoin><Icon>images/StateMachineEntity/forkJoin.png</Icon></PseudostateJoin>
+	<Guard><Icon>images/StateMachineEntity/guard.png</Icon></Guard>
+	<PseudostateInitial><Icon>images/StateMachineEntity/initialState.png</Icon></PseudostateInitial>
+	<PseudostateJunction><Icon>images/StateMachineEntity/junction.png</Icon></PseudostateJunction>
+	<Region><Icon>images/StateMachineEntity/region.png</Icon></Region>
+	<PseudostateShallowHistory><Icon>images/StateMachineEntity/shallowHistory.png</Icon></PseudostateShallowHistory>
+	<State><Icon>images/StateMachineEntity/state.png</Icon></State>
+	<StateMachine><Icon>images/StateMachineEntity/stateMachine.png</Icon></StateMachine>
+	<PseudostateTerminate><Icon>images/StateMachineEntity/terminate.png</Icon></PseudostateTerminate>
+	<Transition><Icon>images/StateMachineEntity/transition.png</Icon></Transition>
+	<Trigger><Icon>images/StateMachineEntity/trigger.png</Icon></Trigger>
+	
+	<!-- StoryEntity -->
+	<!-- The StoryMechanism can be enabled using script.MechanismEnabler.java -->
+	<!--<StoryEntity>
+	  <Color>Orange</Color>
+	</StoryEntity>
+	<StorySystem xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.story.StorySystem"/>
+	<Screenplay xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.story.Screenplay"/>
+	<Character xhType="XhtypePureActiveObject" implName="org.primordion.xholon.base.Avatar"/>
+  <Narrator xhType="XhtypePureActiveObject" implName="org.primordion.xholon.base.Avatar"/>
+	<Scenes xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.story.Scenes"/>
+	<Director xhType="XhtypePureActiveObject" implName="org.primordion.xholon.mech.story.Director"/>
+	-->
+	
+	<!-- Uid -->
+	<!-- UMLActionEntity -->
+	<!-- UMLActivityEntity -->
+	
+	<!-- Xholonbusapp -->
+	<!--
+	<Mvc/>
+	<Model/>
+	<View/>
+	<Controller xhType="XhtypePureActiveObject"/>
+	<Worker/>
+	<Tablemodel/>
+	<Comboboxmodel/>
+	<Businessdelegate/>
+	<Service/>
+	<Dao/>
+	<Ejb/>
+	-->
+	
+	<!-- XholonBase -->
+	<XholonNull xhType="XhtypePureContainer" implName="org.primordion.xholon.base.XholonNull"/>
+	<MathObject xhType="XhtypeBehFgsCon" implName="org.primordion.xholon.app.Chameleon.XhChameleon"/>
+	
+	<!-- XholonCollection -->
+	<XholonList xhType="XhtypePureContainer" implName="org.primordion.xholon.base.XholonList"/>
+	<XholonMap xhType="XhtypePureContainer" implName="org.primordion.xholon.base.XholonMap"/>
+	<XholonSet xhType="XhtypePureContainer" implName="org.primordion.xholon.base.XholonSet"/>
+	
+	<!-- XholonFramework -->
+	<XholonNode xhType="XhtypePureContainer" implName="org.primordion.xholon.base.XholonNode"/>
+	<Message xhType="XhtypePureContainer" implName="org.primordion.xholon.base.Message"/>
+	
+	<!-- XholonService -->
+	<XholonInternalServices xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.DefaultXholonService"/>
+	<ServiceLocatorService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.ServiceLocatorService"/>
+	<XholonDirectoryService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.XholonDirectoryService"/>
+	<DummyService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.DummyService"/>
+	<TreeProcessorService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.TreeProcessorService"/>
+	<SpringFrameworkService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.SpringFrameworkService"/>
+	<NodeSelectionService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.NodeSelectionService"/>
+	<XholonHelperService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.XholonHelperService"/>
+	<WiringService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.WiringService"/>
+	<ControlService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.ControlService"/>
+	<ScriptService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.ScriptService"/>
+	<CssService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.CssService"/>
+	<GameEngineService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.GameEngineService"/>
+	<NetLogoService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.NetLogoService"/>
+	<SvgViewService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.SvgViewService"/>
+	<GistService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.GistService"/>
+	<TimelineService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.TimelineService"/>
+	<ExternalFormatService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.ExternalFormatService"/>
+	<SearchEngineService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.SearchEngineService"/>
+	<RecordPlaybackService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.RecordPlaybackService"/>
+	<SemanticWebService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.SemanticWebService"/>
+	<SbmlService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.SbmlService"/>
+	<MathSciEngService  xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.MathSciEngService"/>
+	<BlackboardService  xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.BlackboardService"/>
+	<VfsService  xhType="XhtypePurePassiveObject"
+    implName="org.primordion.xholon.service.VfsService"/>
+  <NoSqlService  xhType="XhtypePurePassiveObject"
+    implName="org.primordion.xholon.service.NoSqlService"/>
+  <RestService  xhType="XhtypePurePassiveObject"
+    implName="org.primordion.xholon.service.RestService"/>
+  <BlueprintsService  xhType="XhtypePurePassiveObject"
+    implName="org.primordion.xholon.service.BlueprintsService"/>
+  <XmlDatabaseService  xhType="XhtypePurePassiveObject"
+    implName="org.primordion.xholon.service.XmlDatabaseService"/>
+  <JcrService  xhType="XhtypePurePassiveObject"
+    implName="org.primordion.xholon.service.JcrService"/>
+  <JavaSerializationService  xhType="XhtypePurePassiveObject"
+    implName="org.primordion.xholon.service.JavaSerializationService"/>
+  <BerkeleyDbService  xhType="XhtypePurePassiveObject"
+    implName="org.primordion.xholon.service.BerkeleyDbService"/>
+	<ValidationService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.ValidationService"/>
+	<XmlValidationService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.XmlValidationService"/>
+	<DatabaseService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.DatabaseService"/>
+	<AboutService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.AboutService"/>
+	<MediaService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.MediaService"/>
+	<ChartViewerService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.ChartViewerService"/> <!--org.primordion.xholon.io.ChartViewerJFreeChart-->
+	<GenericViewerService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.GenericViewerService"/>
+	<GraphicalNetworkViewerService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.DefaultXholonService"/>
+	<!--<GraphicalTreeViewerService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.DefaultXholonService"/>--> <!--org.primordion.xholon.io.TreeViewerJung-->
+	<GridViewerService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.DefaultXholonService"/>
+	<!--<HistogramService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.DefaultXholonService"/>--> <!--org.primordion.xholon.io.HistogramViewerJFreeChart-->
+	<LogService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.DefaultXholonService"/>
+	<ReflectionService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.DefaultXholonService"/> <!--org.primordion.xholon.base.ReflectionJavaStandard-->
+	<VrmlService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.DefaultXholonService"/>
+	<Xholon2XmlService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.DefaultXholonService"/> <!--org.primordion.xholon.io.xml.Xholon2Xml-->
+	<XholonCreationService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.XholonCreationService"/> <!--ITreeNodeFactory-->
+	<XmlReaderService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.DefaultXholonService"/>
+	<XmlWriterService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.DefaultXholonService"/>
+	<Xml2XholonService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.DefaultXholonService"/> <!--org.primordion.xholon.io.xml.Xml2Xholon-->
+	<XPathService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.XPathService"/>
+	<XQueryService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.DefaultXholonService"/> <!--org.primordion.xholon.io.xquerygui.XQueryGui-->
+	<XholonInternalService xhType="XhtypePurePassiveObject"
+    implName="org.primordion.xholon.service.DefaultXholonService"/> <!-- default if not otherwise specified -->
+	<MeteorPlatformService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.MeteorPlatformService"/>
+	<RemoteNodeService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.RemoteNodeService"/>
+	<BroadcastService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.BroadcastService"/>
+  <SpreadsheetService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.SpreadsheetService"/>
+	<NaturalLanguageService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.NaturalLanguageService"/>
+	<RecipeService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.RecipeService"/>
+	<WebCryptographyService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.WebCryptographyService"/>
+	<IndexedDBService xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.service.IndexedDBService"/>
+	<Xholon2Svg xhType="XhtypePurePassiveObject"
+		implName="org.primordion.xholon.io.Xholon2Svg"/>
+	
+	<!-- XPath -->
+	<XPath xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.XPath"/>
+	<PcsPath xhType="XhtypePurePassiveObject" implName="org.primordion.xholon.base.PcsPath"/>
+	
+	<!-- SwEntity -->
+	<!--<SwClient xhType="XhtypePureActiveObject" implName="org.primordion.xholon.service.sw.JenaClient"/>-->
+	
+	<!-- FileSystem etc. -->
+	<!--<Directory implName="org.primordion.xholon.mech.filesystem.Directory"/>
+	<File implName="org.primordion.xholon.mech.filesystem.File"/>-->
+	
+</xholonClassDetails>

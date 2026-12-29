@@ -1,0 +1,406 @@
+/* Xholon Runtime Framework - executes event-driven & dynamic applications
+ * Copyright (C) 2026 Ken Webb
+ *
+ * This library is free software; you can redistribute it and/or modify
+ * it under the terms of the GNU Lesser General Public License
+ * as published by the Free Software Foundation; either version 2.1
+ * of the License, or (at your option) any later version.
+ *
+ * This library is distributed in the hope that it will be useful, but
+ * WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Lesser General Public License for more details.
+ *
+ * You should have received a copy of the GNU Lesser General Public
+ * License along with this library; if not, write to the Free Software
+ * Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA 02111-1307  USA
+ */
+
+package org.primordion.ef.other;
+
+import java.util.Date;
+
+import org.primordion.xholon.base.IXholon;
+//import org.primordion.xholon.base.Xholon;
+import org.primordion.xholon.common.mechanism.CeStateMachineEntity;
+import org.primordion.ef.AbstractXholon2ExternalFormat;
+import org.primordion.xholon.service.ef.IXholon2ExternalFormat;
+
+/**
+ * Export a Xholon model in box notation, as used in SICP book, Lisp, Scheme, Logo, etc.
+ * TODO This class does not yet write out any attributes of Xholon nodes.
+ * 
+ * Examples of box notation:
+<pre>
+["One", ["Two", "Three"]]
+
+pair("one", pair(2, 3))
+["one", [2, 3]]
+
+pair("HelloWorldSystem", pair(
+  pair("Hello",
+   pair("World", null)
+  )
+ )
+)
+["HelloWorldSystem", [["Hello", ["World", null]], undefined]]
+
+const fromXh04 = pair("HelloWorldSystem", pair(pair("Hello", "World"), null));
+console.log(xhlambda.boxify(fromXh04));
+["HelloWorldSystem", [["Hello", "World"], null]]
+
+pair("HelloWorldSystem", pair(
+  pair("Hello",
+   pair("World", null)))
+)
+
+???
+["Cytoplasm",
+  [
+    ["Hexokinase",
+    ["PhosphoGlucoIsomerase",
+    ["PhosphoFructokinase",
+    ["Aldolase",
+    ["TriosePhosphateIsomerase",
+    ["Glyceraldehyde_3_phosphateDehydrogenase",
+    ["PhosphoGlycerokinase",
+    ["PhosphoGlyceromutase",
+    ["Enolase",
+    ["PyruvateKinase", null
+    ]]]]]]]]]],
+    ["Cytosol",
+      [
+        ["Glucose",
+        ["Glucose_6_Phosphate",
+        ["Fructose_6_Phosphate",
+        ["Fructose_1x6_Biphosphate",
+        ["DihydroxyacetonePhosphate",
+        ["Glyceraldehyde_3_Phosphate",
+        ["X1x3_BisphosphoGlycerate",
+        ["X3_PhosphoGlycerate",
+        ["X2_PhosphoGlycerate",
+        ["PhosphoEnolPyruvate",
+        ["Pyruvate", null
+        ]]]]]]]]]]],
+        null
+      ]
+    ]
+  ]
+]
+
+["Cytoplasm",
+  [
+    ["Cytosol", 
+      [
+        ["Glucose",
+         ["Glucose_6_Phosphate",
+          ["Fructose_6_Phosphate",
+           ["Fructose_1x6_Biphosphate",
+            ["DihydroxyacetonePhosphate",
+             ["Glyceraldehyde_3_Phosphate",
+              ["X1x3_BisphosphoGlycerate",
+               ["X3_PhosphoGlycerate",
+                ["X2_PhosphoGlycerate",
+                 ["PhosphoEnolPyruvate",
+                  ["Pyruvate", null]
+                 ]
+                ]
+               ]
+              ]
+             ]
+            ]
+           ]
+          ]
+         ]
+        ], null
+      ]    END Cytosol children
+    ],    END Cytosol
+     ["Hexokinase",
+      ["PhosphoGlucoIsomerase",
+       ["PhosphoFructokinase",
+        ["Aldolase",
+         ["TriosePhosphateIsomerase",
+          ["Glyceraldehyde_3_phosphateDehydrogenase",
+           ["PhosphoGlycerokinase",
+            ["PhosphoGlyceromutase",
+             ["Enolase",
+              ["PyruvateKinase", null]
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+  ]    END Cytoplasm children
+]    END Cytoplasm
+
+
+const fromXh01 = pair("Cytoplasm", pair(
+  pair("Cytosol", pair(
+    pair("Glucose",
+     pair("Glucose_6_Phosphate",
+      pair("Fructose_6_Phosphate",
+       pair("Fructose_1x6_Biphosphate",
+        pair("DihydroxyacetonePhosphate",
+         pair("Glyceraldehyde_3_Phosphate",
+          pair("X1x3_BisphosphoGlycerate",
+           pair("X3_PhosphoGlycerate",
+            pair("X2_PhosphoGlycerate",
+             pair("PhosphoEnolPyruvate",
+              pair("Pyruvate", null)
+             )
+            )
+           )
+          )
+         )
+        )
+       )
+      )
+     )
+    )
+   ), null) ???
+   pair("Hexokinase",
+    pair("PhosphoGlucoIsomerase",
+     pair("PhosphoFructokinase",
+      pair("Aldolase",
+       pair("TriosePhosphateIsomerase",
+        pair("Glyceraldehyde_3_phosphateDehydrogenase",
+         pair("PhosphoGlycerokinase",
+          pair("PhosphoGlyceromutase",
+           pair("Enolase",
+            pair("PyruvateKinase", null)
+           )
+          )
+         )
+        )
+       )
+      )
+     )
+    )
+   )
+  )
+ )
+)
+
+// generated by this .java class  2026 Jan 17
+pair("Cytoplasm", pair(
+  pair("Cytosol", pair(
+    pair("Glucose",
+     pair("Glucose_6_Phosphate",
+      pair("Fructose_6_Phosphate",
+       pair("Fructose_1x6_Biphosphate",
+        pair("DihydroxyacetonePhosphate",
+         pair("Glyceraldehyde_3_Phosphate",
+          pair("X1x3_BisphosphoGlycerate",
+           pair("X3_PhosphoGlycerate",
+            pair("X2_PhosphoGlycerate",
+             pair("PhosphoEnolPyruvate",
+              pair("Pyruvate", null))))))))))))
+  
+   pair("Hexokinase",
+    pair("PhosphoGlucoIsomerase",
+     pair("PhosphoFructokinase",
+      pair("Aldolase",
+       pair("TriosePhosphateIsomerase",
+        pair("Glyceraldehyde_3_phosphateDehydrogenase",
+         pair("PhosphoGlycerokinase",
+          pair("PhosphoGlyceromutase",
+           pair("Enolase",
+            pair("PyruvateKinase", null))))))))))))
+)
+
+</pre>
+ *
+ * @author <a href="mailto:ken@primordion.com">Ken Webb</a>
+ * @see <a href="http://www.primordion.com/Xholon">Xholon Project website</a>
+ * @since 0.9.1 (Created on Jan 15, 2026)
+ * @see <a href="http://en.wikipedia.org/wiki/S-expression">S-expression format</a>
+ */
+ 
+ /*
+ TODO 2026 Jan 17
+ - I use a loop to handle child nodes; I should just have each node handle its own immediate nextSibling
+  - this will make it easier to place CLOSE text  ")" or "]"
+ - possible issue with final node in a sequence of siblings; use null  with pair?
+ */
+@SuppressWarnings("serial")
+public class Xholon2BoxNotation extends AbstractXholon2ExternalFormat implements IXholon2ExternalFormat {
+  
+  private String outFileName;
+  private String outPath = "./ef/boxnot/";
+  private String modelName;
+  private IXholon root;
+  private StringBuilder sb;
+  
+  /** Current date and time. */
+  private Date timeNow;
+  private long timeStamp;
+  
+  /** Whether or not to show state machine nodes. */
+  private boolean shouldShowStateMachineEntities = false;
+  
+  /** Template to use when writing out node names. */
+  //protected String nameTemplate = "r:C^^^";
+  //protected String nameTemplate = "^^C^^^"; // don't include role name
+  protected String nameTemplate = "R^^^^^";
+  
+  /** Whether or not to format the output by inserting extra spaces and new lines. */
+  private boolean shouldPrettyPrint = true;
+  
+  /** Use for pretty-printing the output; 50 spaces. */
+  private String indentstr = "                                                  ";
+  
+  static String OPEN = "pair("; // "[" or "pair("
+  static String CLOSE = ")"; // "]" or ")"
+
+  /**
+   * Constructor.
+   */
+  public Xholon2BoxNotation() {}
+  
+	@Override
+	public String getVal_String() {
+	  return sb.toString();
+	}
+	
+  /*
+   * @see org.primordion.xholon.io.IXholon2ExternalFormat#initialize(java.lang.String, java.lang.String, org.primordion.xholon.base.IXholon)
+   */
+  public boolean initialize(String mmFileName, String modelName, IXholon root) {
+    timeNow = new Date();
+    timeStamp = timeNow.getTime();
+    if (mmFileName == null) {
+      this.outFileName = outPath + root.getXhcName() + "_" + root.getId() + "_" + timeStamp + ".boxnot";
+    }
+    else {
+      this.outFileName = mmFileName;
+    }
+    this.modelName = modelName;
+    this.root = root;
+    return true;
+  }
+  
+  /*
+   * @see org.primordion.xholon.io.IXholon2ExternalFormat#writeAll()
+   */
+  public void writeAll() {
+    sb = new StringBuilder();
+    if (shouldPrettyPrint) {sb.append("\n");}
+    writeNode(root, 0); // root is level 0
+    sb.append(CLOSE).append("\n"); // the final ] is missing, so add it here for now
+    writeToTarget(sb.toString(), outFileName, outPath, root);
+  }
+  
+  /**
+   * Write one node, and its child nodes.
+   * @param node The current node in the Xholon hierarchy.
+   * @param level Current level in the hierarchy.
+   */
+  protected void writeNode(IXholon node, int level) {
+    // only show state machine nodes if should show them, or if root is a StateMachineCE
+    if ((node.getXhcId() == CeStateMachineEntity.StateMachineCE)
+        && (shouldShowStateMachineEntities == false)
+        && (level > 0)) {
+      return;
+    }
+    String tab = "";
+    if (shouldPrettyPrint) {
+      tab = indentstr;
+      if (level < indentstr.length()) {
+        tab = indentstr.substring(0, level);
+      }
+    }
+    String nodeName = node.getName(nameTemplate);
+    sb.append(tab);
+    sb.append(OPEN).append('"').append(nodeName).append('"').append(",");
+    
+    // children
+    if (node.hasChildNodes()) {
+      sb.append(" ").append(OPEN).append("\n");
+      String endBracks = "";
+      IXholon childNode = node.getFirstChild();
+      int childLevel = level+2;
+      while (childNode != null) {
+        // child nodes are all siblings of each other
+        endBracks = endBracks + CLOSE;
+        writeNode(childNode, childLevel++);
+        childNode = childNode.getNextSibling();
+        if (childNode != null) {
+          if (shouldPrettyPrint) {sb.append("\n");}
+          else {sb.append(" ");};
+        }
+      }
+      
+      // TODO optionally append a trailing comma after endBracks: I am trying that below
+      // maybe only append comma if node.hasSibling() == true
+      sb
+      .append(" null")
+      .append(CLOSE)
+      .append(endBracks)
+      .append(",") // this causes boxify to truncate each result sometimes
+      .append("\n")
+      .append(tab);
+    } // end children
+  }
+  
+  public String getOutFileName() {
+    return outFileName;
+  }
+
+  public void setOutFileName(String outFileName) {
+    this.outFileName = outFileName;
+  }
+
+  public String getModelName() {
+    return modelName;
+  }
+
+  public void setModelName(String modelName) {
+    this.modelName = modelName;
+  }
+
+  public IXholon getRoot() {
+    return root;
+  }
+
+  public void setRoot(IXholon root) {
+    this.root = root;
+  }
+
+  public boolean isShouldShowStateMachineEntities() {
+    return shouldShowStateMachineEntities;
+  }
+
+  public void setShouldShowStateMachineEntities(
+      boolean shouldShowStateMachineEntities) {
+    this.shouldShowStateMachineEntities = shouldShowStateMachineEntities;
+  }
+  
+  public String getNameTemplate() {
+    return nameTemplate;
+  }
+
+  public void setNameTemplate(String nameTemplate) {
+    this.nameTemplate = nameTemplate;
+  }
+
+  public String getOutPath() {
+    return outPath;
+  }
+
+  public void setOutPath(String outPath) {
+    this.outPath = outPath;
+  }
+  
+  public boolean isShouldPrettyPrint() {
+    return shouldPrettyPrint;
+  }
+
+  public void setShouldPrettyPrint(boolean shouldPrettyPrint) {
+    this.shouldPrettyPrint = shouldPrettyPrint;
+  }
+
+}

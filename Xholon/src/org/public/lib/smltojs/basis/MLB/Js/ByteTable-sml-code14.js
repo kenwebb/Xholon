@@ -1,0 +1,14 @@
+if ((typeof(basis$0ByteTable$1$14)) == "undefined") {basis$0ByteTable$1$14 = {};
+};
+(function(){basis$0ByteTable$1$14.array_to_table$2319 = function(a$2322){return SmlPrims.charArrayToString(a$2322);
+};
+basis$0ByteTable$1$14.sub_unsafe$2323 = function(v$2368,v$2369){return v$2368.charCodeAt(v$2369);
+};
+basis$0ByteTable$1$14.fromList$2330 = function(es$2333){return SmlPrims.implode(es$2333);
+};
+basis$0ByteTable$1$14.concat$2334 = function(vs$2337){return SmlPrims.concat(vs$2337);
+};
+basis$0ByteTable$1$14.length$2338 = function(t$2341){return t$2341.length;
+};
+return 0;
+})();

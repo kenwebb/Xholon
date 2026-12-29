@@ -1,0 +1,668 @@
+/* Xholon Runtime Framework - executes event-driven & dynamic applications
+ * Copyright (C) 2026 Ken Webb
+ *
+ * This library is free software; you can redistribute it and/or modify
+ * it under the terms of the GNU Lesser General Public License
+ * as published by the Free Software Foundation; either version 2.1
+ * of the License, or (at your option) any later version.
+ *
+ * This library is distributed in the hope that it will be useful, but
+ * WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU
+ * Lesser General Public License for more details.
+ *
+ * You should have received a copy of the GNU Lesser General Public
+ * License along with this library; if not, write to the Free Software
+ * Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA 02111-1307  USA
+ */
+
+package org.primordion.ef.other;
+
+import java.util.Date;
+
+import org.primordion.xholon.base.IXholon;
+//import org.primordion.xholon.base.Xholon;
+import org.primordion.xholon.common.mechanism.CeStateMachineEntity;
+import org.primordion.ef.AbstractXholon2ExternalFormat;
+import org.primordion.xholon.service.ef.IXholon2ExternalFormat;
+
+/**
+ * Export a Xholon model in box notation, as used in SICP book, Lisp, Scheme, Logo, etc.
+ * TODO This class does not yet write out any attributes of Xholon nodes.
+ * 
+ * Examples of box notation:
+<pre>
+["One", ["Two", "Three"]]
+
+pair("one", pair(2, 3))
+["one", [2, 3]]
+
+pair("HelloWorldSystem", pair(
+  pair("Hello",
+   pair("World", null)
+  )
+ )
+)
+["HelloWorldSystem", [["Hello", ["World", null]], undefined]]
+
+const fromXh04 = pair("HelloWorldSystem", pair(pair("Hello", "World"), null));
+console.log(xhlambda.boxify(fromXh04));
+["HelloWorldSystem", [["Hello", "World"], null]]
+
+pair("HelloWorldSystem", pair(
+  pair("Hello",
+   pair("World", null)))
+)
+
+???
+["Cytoplasm",
+  [
+    ["Hexokinase",
+    ["PhosphoGlucoIsomerase",
+    ["PhosphoFructokinase",
+    ["Aldolase",
+    ["TriosePhosphateIsomerase",
+    ["Glyceraldehyde_3_phosphateDehydrogenase",
+    ["PhosphoGlycerokinase",
+    ["PhosphoGlyceromutase",
+    ["Enolase",
+    ["PyruvateKinase", null
+    ]]]]]]]]]],
+    ["Cytosol",
+      [
+        ["Glucose",
+        ["Glucose_6_Phosphate",
+        ["Fructose_6_Phosphate",
+        ["Fructose_1x6_Biphosphate",
+        ["DihydroxyacetonePhosphate",
+        ["Glyceraldehyde_3_Phosphate",
+        ["X1x3_BisphosphoGlycerate",
+        ["X3_PhosphoGlycerate",
+        ["X2_PhosphoGlycerate",
+        ["PhosphoEnolPyruvate",
+        ["Pyruvate", null
+        ]]]]]]]]]]],
+        null
+      ]
+    ]
+  ]
+]
+
+["Cytoplasm",
+  [
+    ["Cytosol", 
+      [
+        ["Glucose",
+         ["Glucose_6_Phosphate",
+          ["Fructose_6_Phosphate",
+           ["Fructose_1x6_Biphosphate",
+            ["DihydroxyacetonePhosphate",
+             ["Glyceraldehyde_3_Phosphate",
+              ["X1x3_BisphosphoGlycerate",
+               ["X3_PhosphoGlycerate",
+                ["X2_PhosphoGlycerate",
+                 ["PhosphoEnolPyruvate",
+                  ["Pyruvate", null]
+                 ]
+                ]
+               ]
+              ]
+             ]
+            ]
+           ]
+          ]
+         ]
+        ], null
+      ]    END Cytosol children
+    ],    END Cytosol
+     ["Hexokinase",
+      ["PhosphoGlucoIsomerase",
+       ["PhosphoFructokinase",
+        ["Aldolase",
+         ["TriosePhosphateIsomerase",
+          ["Glyceraldehyde_3_phosphateDehydrogenase",
+           ["PhosphoGlycerokinase",
+            ["PhosphoGlyceromutase",
+             ["Enolase",
+              ["PyruvateKinase", null]
+             ]
+            ]
+           ]
+          ]
+         ]
+        ]
+       ]
+      ]
+     ]
+  ]    END Cytoplasm children
+]    END Cytoplasm
+
+
+const fromXh01 = pair("Cytoplasm", pair(
+  pair("Cytosol", pair(
+    pair("Glucose",
+     pair("Glucose_6_Phosphate",
+      pair("Fructose_6_Phosphate",
+       pair("Fructose_1x6_Biphosphate",
+        pair("DihydroxyacetonePhosphate",
+         pair("Glyceraldehyde_3_Phosphate",
+          pair("X1x3_BisphosphoGlycerate",
+           pair("X3_PhosphoGlycerate",
+            pair("X2_PhosphoGlycerate",
+             pair("PhosphoEnolPyruvate",
+              pair("Pyruvate", null)
+             )
+            )
+           )
+          )
+         )
+        )
+       )
+      )
+     )
+    )
+   ), null) ???
+   pair("Hexokinase",
+    pair("PhosphoGlucoIsomerase",
+     pair("PhosphoFructokinase",
+      pair("Aldolase",
+       pair("TriosePhosphateIsomerase",
+        pair("Glyceraldehyde_3_phosphateDehydrogenase",
+         pair("PhosphoGlycerokinase",
+          pair("PhosphoGlyceromutase",
+           pair("Enolase",
+            pair("PyruvateKinase", null)
+           )
+          )
+         )
+        )
+       )
+      )
+     )
+    )
+   )
+  )
+ )
+)
+
+// generated by this .java class  2026 Jan 17
+pair("Cytoplasm", pair(
+  pair("Cytosol", pair(
+    pair("Glucose",
+     pair("Glucose_6_Phosphate",
+      pair("Fructose_6_Phosphate",
+       pair("Fructose_1x6_Biphosphate",
+        pair("DihydroxyacetonePhosphate",
+         pair("Glyceraldehyde_3_Phosphate",
+          pair("X1x3_BisphosphoGlycerate",
+           pair("X3_PhosphoGlycerate",
+            pair("X2_PhosphoGlycerate",
+             pair("PhosphoEnolPyruvate",
+              pair("Pyruvate", null))))))))))))
+  
+   pair("Hexokinase",
+    pair("PhosphoGlucoIsomerase",
+     pair("PhosphoFructokinase",
+      pair("Aldolase",
+       pair("TriosePhosphateIsomerase",
+        pair("Glyceraldehyde_3_phosphateDehydrogenase",
+         pair("PhosphoGlycerokinase",
+          pair("PhosphoGlyceromutase",
+           pair("Enolase",
+            pair("PyruvateKinase", null))))))))))))
+)
+
+</pre>
+ *
+ * @author <a href="mailto:ken@primordion.com">Ken Webb</a>
+ * @see <a href="http://www.primordion.com/Xholon">Xholon Project website</a>
+ * @since 0.9.1 (Created on Jan 15, 2026)
+ * @see <a href="http://en.wikipedia.org/wiki/S-expression">S-expression format</a>
+ */
+ 
+ /*
+ TODO 2026 Jan 17
+ - I use a loop to handle child nodes; I should just have each node handle its own immediate nextSibling
+  - this will make it easier to place CLOSE text  ")" or "]"
+ - possible issue with final node in a sequence of siblings; use null  with pair?
+ */
+@SuppressWarnings("serial")
+public class Xholon2BoxNotation extends AbstractXholon2ExternalFormat implements IXholon2ExternalFormat {
+  
+  private String outFileName;
+  private String outPath = "./ef/boxnot/";
+  private String modelName;
+  private IXholon root;
+  private StringBuilder sb;
+  
+  /** Current date and time. */
+  private Date timeNow;
+  private long timeStamp;
+  
+  /** Whether or not to show state machine nodes. */
+  private boolean shouldShowStateMachineEntities = false;
+  
+  /** Template to use when writing out node names. */
+  //protected String nameTemplate = "r:C^^^";
+  //protected String nameTemplate = "^^C^^^"; // don't include role name
+  protected String nameTemplate = "R^^^^^";
+  
+  /** Whether or not to format the output by inserting extra spaces and new lines. */
+  private boolean shouldPrettyPrint = true;
+  
+  /** Use for pretty-printing the output; 50 spaces. */
+  private String indentstr = "                                                  ";
+  
+  static String OPEN = "pair("; // "[" or "pair("
+  static String CLOSE = ")"; // "]" or ")"
+
+  /**
+   * Constructor.
+   */
+  public Xholon2BoxNotation() {}
+  
+	@Override
+	public String getVal_String() {
+	  return sb.toString();
+	}
+	
+  /*
+   * @see org.primordion.xholon.io.IXholon2ExternalFormat#initialize(java.lang.String, java.lang.String, org.primordion.xholon.base.IXholon)
+   */
+  public boolean initialize(String mmFileName, String modelName, IXholon root) {
+    timeNow = new Date();
+    timeStamp = timeNow.getTime();
+    if (mmFileName == null) {
+      this.outFileName = outPath + root.getXhcName() + "_" + root.getId() + "_" + timeStamp + ".boxnot";
+    }
+    else {
+      this.outFileName = mmFileName;
+    }
+    this.modelName = modelName;
+    this.root = root;
+    return true;
+  }
+  
+  /*
+   * @see org.primordion.xholon.io.IXholon2ExternalFormat#writeAll()
+   */
+  public void writeAll() {
+    //testPair();
+    //testFuncs();
+    sb = new StringBuilder();
+    if (shouldPrettyPrint) {sb.append("\n");}
+    writeNode(root, 0); // root is level 0
+    sb.append(CLOSE).append("\n"); // the final ] is missing, so add it here for now
+    writeToTarget(sb.toString(), outFileName, outPath, root);
+  }
+  
+  /**
+   * Write one node, and its child nodes.
+   * @param node The current node in the Xholon hierarchy.
+   * @param level Current level in the hierarchy.
+   */
+  protected void writeNode(IXholon node, int level) {
+    // only show state machine nodes if should show them, or if root is a StateMachineCE
+    if ((node.getXhcId() == CeStateMachineEntity.StateMachineCE)
+        && (shouldShowStateMachineEntities == false)
+        && (level > 0)) {
+      return;
+    }
+    String tab = "";
+    if (shouldPrettyPrint) {
+      tab = indentstr;
+      if (level < indentstr.length()) {
+        tab = indentstr.substring(0, level);
+      }
+    }
+    String nodeName = node.getName(nameTemplate);
+    sb.append(tab);
+    sb.append(OPEN).append('"').append(nodeName).append('"').append(",");
+    
+    // children
+    if (node.hasChildNodes()) {
+      sb.append(" ").append(OPEN).append("\n");
+      String endBracks = "";
+      IXholon childNode = node.getFirstChild();
+      int childLevel = level+2;
+      while (childNode != null) {
+        // child nodes are all siblings of each other
+        endBracks = endBracks + CLOSE;
+        writeNode(childNode, childLevel++);
+        childNode = childNode.getNextSibling();
+        if (childNode != null) {
+          if (shouldPrettyPrint) {sb.append("\n");}
+          else {sb.append(" ");};
+        }
+      }
+      
+      // TODO optionally append a trailing comma after endBracks: I am trying that below
+      // maybe only append comma if node.hasSibling() == true
+      sb
+      .append(" null")
+      .append(CLOSE)
+      .append(endBracks)
+      .append(",") // this causes boxify to truncate each result sometimes
+      .append("\n")
+      .append(tab);
+    } // end children
+  }
+  
+  /**
+   * Build a nested array given a root node.
+   * @param node the root of a Xholon subtree
+   * @return a JSO  ex: ["HelloWorld", ["Hello", "World"]]
+   */
+  protected native Object buildJsoNestedArray(IXholon node) /*-{
+    // TODO
+    return [node.name()];
+  }-*/;
+  
+  /**
+   * maybe have just a single function, with String func that names the JS function to run
+   * use functions from my Lambda workbook
+   * list 
+   * some possible input params:
+   * String str, String jsonStr, Object obj, Object jso, IXholon node, IXholon root, IApplication app, boolean b, int x,
+   * JavaScriptObject json
+   * @param array or args or JSON
+   */
+  //protected native String list(Object arrobj) /*-{
+  protected native void testFuncs() /*-{
+    // [ERROR] Line 369: identifier is a reserved word  const
+    // arrow functions can't be used in GWT
+    
+    //const pair = (x, y) => m => m(x, y); // OK
+    
+    // NO
+    //var pair = function(x, y) {
+    //  return (function(m) {
+    //    return m(x,y);
+    //  });
+    //};
+    //console.log("pair:", pair(1,2));
+    
+    function pair(x, y) {
+      return {
+        head: function() {return x},
+        tail: function() {return y}
+      };
+    }
+    console.log(typeof pair);
+
+    //const pairGM = x => y => m => m(x, y)
+    
+    //const list = arr => arr.length > 0 ? pair(arr.pop(), list(arr)) : null
+    var list = function(arr) {
+      return arr.length > 0
+        ? pair(arr.pop(), list(arr))
+        : null;
+    };
+    
+    //const listArgs = (...args) => list(args.reverse())
+    //var listArgs = (...args) => list(args.reverse()); // syntax error on ...
+    var listArgs = function(a,b,c,d,e,f,g,h,i,j,k,l,m,n,o,p,q,r,s,t,u,v,w,x,y,z) {
+      var arr = Array.from(arguments).reverse();
+      //var arr = [];
+      //if (z) {arr.push(z)};
+      return list(arr);
+    };
+    console.log("listArgs:", "TODO test listArgs()");
+    
+    //const head = z => z((p, q) => p) // OK
+    // NO
+    //var head = function(z) {
+    //  return function(p, q) {
+    //    return p;
+    //  }
+    //};
+    
+    function head(p) {
+      //return p.head ? p.head() : "head";
+      if (p === null) {
+        return "headpnull";
+      }
+      if (p.head === null) {
+        return "headno";
+      }
+      return p.head();
+    }
+
+    var pair01 = pair("un","deux");
+    console.log("head:", head(pair01));
+    
+    // in Dev Tools: console.log(temp1(22, 333)); // 333
+    
+    //const tail = z => z((p, q) => q) // OK
+    // NO
+    //var tail = function(z) {
+    //  return function(p, q) {
+    //    return q;
+    //  }
+    //};
+    
+    function tail(p) {
+       //return p.tail ? p.tail() : "tail";
+      if (p === null) {
+        return "tailpnull";
+      }
+      if (p.tail === null) {
+        return "tailno";
+      }
+      return p.tail();
+    }
+    
+    console.log("tail:", tail(pair01));
+
+    var list01 = list(["b","c","d"].reverse());
+    console.log("list:", list01);
+    console.log("head", head(list01)); // should be "b"
+    console.log("head(tail", head(tail(list01))); // should be "c"
+    console.log("head(tail(tail", head(tail(tail(list01)))); // should be "d"
+
+    //const display = x => console.log(x)
+    var display = function(x) {
+      console.log(x);
+    };
+    display("testing display()");
+    display(head(list01));
+    
+    //const boxify = pr => typeof pr === "function" ? "[" + boxify(head(pr)) + ", " + boxify(tail(pr)) + "]" : JSON.stringify(pr)
+    // Array.isArray(value)
+    var boxify = function(pr) {
+      return typeof pr === "object"
+        ? "[" + boxify(head(pr)) + ", " + boxify(tail(pr)) + "]"
+        : typeof pr === "function"
+        ? "function"
+        : pr === null
+        ? "null"
+        : JSON.stringify(pr);
+    };
+    console.log(boxify(list01));
+    
+    var boxifyNO = function(thing) {
+      switch (typeof thing) {
+      case "object":
+        if (thing === null) {
+          return "null";
+        }
+        else {
+          return "[" + boxify(head(thing)) + ", " + boxify(tail(thing)) + "]";
+        }
+      case "function":
+        return "function";
+      case "string":
+        return thing;
+      case "number":
+        return thing;
+      default:
+        return "what";
+      }
+    };
+    
+    var list02 = list(["b","c","d", [1,2,3], [9,8]].reverse());
+    console.log(boxify(list02));
+    
+    //const append = (list1, list2) => is_null(list1) ? list2 : pair(head(list1), append(tail(list1), list2))
+    
+    //const is_null = thing => thing === null
+    
+    //const length = (items, count = 0) => is_null(items) ? count : length(tail(items), count + 1)
+    
+    //const reverse = (lst, acc = null) => is_null(lst) ? acc : reverse(tail(lst), pair(head(lst), acc))
+    
+    return "testFuncs() TODO";
+  }-*/; // END testFuncs()
+  
+  /* ------------------------------------
+  /* Jan 23
+  var paira = (x, y) => m => m(x, y);
+var pairb = function(x, y) {
+  return function(m) {
+    return m(x,y);
+  };
+};
+console.log("paira:", paira(1,2));
+console.log("pairb:", pairb(1,2));
+
+var heada = z => z((p, q) => p);
+var headb = function(z) {
+  return function(p, q) {
+    return p;
+  };
+};
+var pair01 = paira("un","deux");
+console.log("heada:", heada(pair01));
+//console.log("head2:", heada(4444, 55555)); // error
+
+var pair02 = pairb("trois","quatre");
+console.log("headb", headb(pair02));
+
+var taila = z => z((p, q) => q)
+var tailb = function(z) {
+  return function(p, q) {
+    return q;
+  };
+};
+console.log("taila:", taila(pair01));
+//console.log("tail2:", taila(4444, 55555)); // error
+console.log("tailb:", tailb(pair02)); // the tailb function
+
+console.log("combo:", taila(pair02)); // quatre
+
+  */
+  // -----------------------------------------------------
+  
+  protected native Object pair(Object x, Object y) /*-{
+    //var pairr = (x, y) => m => m(x, y); // syntax error
+    // const "identifier is a reserved word"
+    var pair = function(x, y) {
+      return (function(m) {
+        return m(x,y);
+      });
+      return null;
+    };
+    return pair(x, y);
+    //return null;
+  }-*/;
+  
+  protected void testPair() {
+    String one = "One";
+    String two = "Two";
+    Object three = pair(one, two);
+    consoleLog(three); // outputs a function, that I don't yet know how to use
+  }
+  
+  public native void consoleLog(Object obj) /*-{
+    console.log(obj);
+  }-*/;
+  
+  protected native Object makeArray(IXholon node) /*-{
+
+//  var mno = node => {
+//  const one = node.xhc().name();
+//  const two = node.childrenAsArray();
+//  if (two.length === 0) {
+//    return one;
+//  } else {
+//    const three = two.map((item) => mno(item));
+//    return [one, three];
+//  }
+//}
+//console.log(JSON.stringify(mno(root), null, 2));
+
+// also works
+//var mno = node => node.first() == null
+//  ? node.xhc().name()
+//  : [node.xhc().name(), node.childrenAsArray().map((item) => mno(item))]
+
+// this works in Dev Tools for all Xholon models (so far)
+// in some cases there are redundant bracket pairs  TODO fix this
+//var mno = node => node.first() == null
+//  ? node.xhc().name()
+//  : [node.xhc().name(), node.childrenAsArray().map((item) => mno(item))]
+//var out01 = mno(xh.root());
+//var out02 = JSON.stringify(out01, null, 2);
+//console.log(out02);
+//return out02;
+return null;
+  }-*/;
+  
+  public String getOutFileName() {
+    return outFileName;
+  }
+
+  public void setOutFileName(String outFileName) {
+    this.outFileName = outFileName;
+  }
+
+  public String getModelName() {
+    return modelName;
+  }
+
+  public void setModelName(String modelName) {
+    this.modelName = modelName;
+  }
+
+  public IXholon getRoot() {
+    return root;
+  }
+
+  public void setRoot(IXholon root) {
+    this.root = root;
+  }
+
+  public boolean isShouldShowStateMachineEntities() {
+    return shouldShowStateMachineEntities;
+  }
+
+  public void setShouldShowStateMachineEntities(
+      boolean shouldShowStateMachineEntities) {
+    this.shouldShowStateMachineEntities = shouldShowStateMachineEntities;
+  }
+  
+  public String getNameTemplate() {
+    return nameTemplate;
+  }
+
+  public void setNameTemplate(String nameTemplate) {
+    this.nameTemplate = nameTemplate;
+  }
+
+  public String getOutPath() {
+    return outPath;
+  }
+
+  public void setOutPath(String outPath) {
+    this.outPath = outPath;
+  }
+  
+  public boolean isShouldPrettyPrint() {
+    return shouldPrettyPrint;
+  }
+
+  public void setShouldPrettyPrint(boolean shouldPrettyPrint) {
+    this.shouldPrettyPrint = shouldPrettyPrint;
+  }
+
+}

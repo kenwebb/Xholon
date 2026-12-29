@@ -1,0 +1,11 @@
+if ((typeof(basis$0OS$1)) == "undefined") {basis$0OS$1 = {};
+};
+(function(){basis$0OS$1.en$SysErr$48 = new String("SysErr");
+basis$0OS$1.errorMsg$49 = function(x$52){return x$52;
+};
+basis$0OS$1.errorName$53 = function(x$56){return x$56;
+};
+basis$0OS$1.syserror$57 = function(v$59){return [1];
+};
+return 0;
+})();

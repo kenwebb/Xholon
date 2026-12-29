@@ -1,0 +1,586 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<XholonMechanism xmlns="http://www.primordion.com/namespace/XholonMechanism" id="2000000">
+	<XhMechanisms/>
+	<XholonMechanisms/>
+	<UserMechanisms/>
+	<UserMechanism/>
+	
+<!-- represents Annotation nodes -->
+<Annotation xmlns="http://www.primordion.com/namespace/Annotation" id="1010000"/>
+
+<!-- represents instances of the Java Attribute class and its subclasses -->
+<Attribute xmlns="http://www.primordion.com/namespace/Attribute"
+		xmlns:attr="http://www.primordion.com/namespace/Attribute"
+		id="1002200">
+	<Attribute_attribute/>
+	<Attribute_boolean/>
+	<Attribute_byte/>
+	<Attribute_char/>
+	<Attribute_double/>
+	<Attribute_float/>
+	<Attribute_int/>
+	<Attribute_long/>
+	<Attribute_Object/>
+	<Attribute_short/>
+	<Attribute_String/>
+	
+	<Attribute_arrayboolean/>
+	<Attribute_arraybyte/>
+	<Attribute_arraychar/>
+	<Attribute_arraydouble/>
+	<Attribute_arrayfloat/>
+	<Attribute_arrayint/>
+	<Attribute_arraylong/>
+	<Attribute_arrayObject/>
+	<Attribute_arrayshort/>
+	<Attribute_arrayString/>
+	
+	<Attribute_List/>
+	<Attribute_Map/>
+	<Attribute_Set/>
+	
+	<!-- duplicate prefixed set, to distinguish from swat: -->
+	<attr:Attribute_boolean/>
+	<attr:Attribute_byte/>
+	<attr:Attribute_char/>
+	<attr:Attribute_double/>
+	<attr:Attribute_float/>
+	<attr:Attribute_int/>
+	<attr:Attribute_long/>
+	<attr:Attribute_Object/>
+	<attr:Attribute_short/>
+	<attr:Attribute_String/>
+	
+</Attribute>
+
+<!-- Avatar -->
+<Avatar xmlns="http://www.primordion.com/namespace/Avatar" id="1014400"/>
+<Chatbot xmlns="http://www.primordion.com/namespace/Chatbot" id="1014401"/>
+<Sprite xmlns="http://www.primordion.com/namespace/Avatar" id="1014402"/>
+<Stage xmlns="http://www.primordion.com/namespace/Avatar" id="1014403"/>
+
+<!-- UML Behavior entities -->
+<Behavior xmlns="http://www.primordion.com/namespace/Behavior" id="1001200">
+	<OpaqueBehavior/>
+	<!-- StateMachine defined in StateMachineEntity.xml -->
+	<!-- UMLActivity defined in UMLActivityEntity.xml; Activity defined in StateMachineEntity.xml -->
+	<!-- this is also used in conjunction with Behavior_gwtjs.java -->
+</Behavior>
+
+<!-- BehaviorTreeEntity -->
+<BehaviorTreeEntity xmlns="http://www.primordion.com/namespace/BehaviorTreeEntity" id="1016400">
+	<!--<BehaviorTree/> use RootBT as root of the entire subtree -->
+	<RootBT/>
+	<CompositeBT>
+	  <SequenceBT/>
+	  <SelectorBT/> <!--FallbackBT-->
+	  <ParallelBT/>
+	</CompositeBT>
+	<DecoratorBT>
+	  <InverterBT/>
+	  <!-- others -->
+	</DecoratorBT>
+	<LeafBT>
+	  <ActionBT/>
+	  <ConditionBT/>
+	  <!-- the following three, unconditionally return a constant value in their tick() method -->
+	  <SuccessBT/>
+	  <FailureBT/>
+	  <RunningBT/>
+	</LeafBT>
+</BehaviorTreeEntity>
+
+<!-- Bigraph -->
+<BigraphEntity xmlns="http://www.primordion.com/namespace/BigraphEntity" id="1013100" superClass="XholonMechanism">
+  
+  <!-- optional root node -->
+  <BigraphicalReactiveSystem/>
+  
+  <!-- optional containers -->
+  <Bigraphs/>
+  <Bigraph/>
+  <PlaceGraph/>
+  <LinkGraph/>
+  
+  <!-- used in reaction rules -->
+  <ReactionRulesBG/>
+  <ReactionRuleBG/>
+  <Redex/>
+  <Reactum/>
+  
+  <!-- nodes -->
+  <PlaceBG>
+    <RootBG/> <!-- or RegionBG, an outer context -->
+    <NodeBG/>
+  </PlaceBG>
+  <SiteBG/>
+  
+  <LinkBG>
+    <HyperedgeBG/> <!-- or EdgeBG -->
+    <OuterNameBG/>
+  </LinkBG>
+  
+  <PointBG>
+    <PortBG/>
+    <InnerNameBG/>
+  </PointBG>
+  
+  <ControlBG/>
+  
+  <ComposerBG/> <!-- composes 2 bigraphs to produce a resulting bigraph -->
+  
+</BigraphEntity>
+
+<!-- represents instances of the Java BusApp classes -->
+<BusApp xmlns="http://www.primordion.com/namespace/BusApp" id="1003200">
+	
+	<AppClientMVC/>
+	
+	<!-- client -->
+	<AppClientModel/>
+	<AppClientView/>
+	<AppClientController/>
+	<AppClientWorker/>
+	
+	<!-- common -->
+	<AppClientBusinessDelegate/>
+	<BusAppService/>
+	<BusAppDao/>
+	
+	<!-- server -->
+	<BusAppEjb/>
+	
+</BusApp>
+
+<!-- Category Theory -->
+<CatTheory xmlns="http://www.primordion.com/namespace/CatTheory" id="1015900">
+  <CatAql/>
+  <CatOpDsl/>
+</CatTheory>
+
+<!-- represents the top level Control structure -->
+<Control xmlns="http://www.primordion.com/namespace/Control" id="1002000">
+	<Application/> <!-- set privately by xholons that implement IApplication -->
+</Control>
+
+<!-- This can be used as part of an Inheritance Hierarchy.
+Uses IDs in range 1004200 - 1004299 .
+Data Flow Diagram entities
+see notes in my notebook - Oct 3, 2008 +
+-->
+<DfdEntity xmlns="http://www.primordion.com/namespace/DfdEntity" id="1004200">
+	<DfdExternalEntity/>
+	<DfdDataFlow/>
+	<DfdProcess/>
+	<DfdDataStore/>
+	<!-- Containers for collections of DFD entities -->
+	<DfdContainer>
+		<DfdExternalEntities/>
+		<DfdDataFlows/>
+		<DfdProcesses/>
+		<DfdDataStores/>
+	</DfdContainer>
+</DfdEntity>
+
+<!-- Gexf GEXF -->
+<gexf xmlns="http://www.primordion.com/namespace/gexf" id="1014900">
+  <attributeGEXF/>
+  <attributes/>
+  <attvalue/>
+  <attvalues/>
+  <edge/>
+  <edges/>
+  <graph/>
+  <node/>
+  <nodes/>
+</gexf>
+<default superClass="Attribute_Object"/>
+
+<!-- Hypergraph -->
+<HypergraphEntity xmlns="http://www.primordion.com/namespace/Hypergraph" id="1016200">
+  <Hyperedge/>
+  <!-- TODO subclasses of Hyperedge? -->
+</HypergraphEntity>
+
+<!-- Represents Listener nodes. -->
+<Listener xmlns="http://www.primordion.com/namespace/Listener" id="1010300">
+	<ListenerList/> <!-- a list of listeners -->
+</Listener>
+
+<!-- NaturalLanguage - concrete classes managed by the NaturalLanguageService -->
+<NaturalLanguage xmlns="http://www.primordion.com/namespace/NaturalLanguage" id="1014800">
+  <GoogleNL/>
+  <OpenCalais/>
+  <Sentimood/>
+  <SentiEmoLex/>
+</NaturalLanguage>
+
+<!--
+This can be used as part of an Inheritance Hierarchy.
+Uses IDs in range 1014000 - 1014099
+-->
+<NoSql xmlns="http://www.primordion.com/namespace/NoSql" id="1014000">
+  <NoSqlClient/> <!-- a generic client -->
+  <Neo4jClient/> <!-- a Neo4j specific client -->
+</NoSql>
+
+<!-- represents instances of the Java OrNode class -->
+<OrNode xmlns="http://www.primordion.com/namespace/OrNode" id="1003000">
+  <OrNodeNext/>
+  <OrNodeRandom/>
+</OrNode>
+
+<!-- Petri net (place/transition net)
+Chemical Reaction Network (CRN)
+This can be used as part of an Inheritance Hierarchy.
+Uses IDs in range 1013000 - 1013099 .
+
+(1) http://en.wikipedia.org/wiki/Petri_net
+(2) http://www.informatik.uni-hamburg.de/TGI/PetriNets/classification/
+(3) http://www.chbmeng.ohio-state.edu/~feinberg/LecturesOnReactionNetworks/
+-->
+<PetriNetEntity xmlns="http://www.primordion.com/namespace/PetriNetEntity" id="1013000" superClass="XholonMechanism">
+  
+  <!-- optional root node -->
+  <PetriNet/>
+  
+  <!-- Place
+  A Xholon pure passive object.
+  A place can be an input place, an output place, or both at the same time.
+  A place contains tokens.
+  Places are also called states.
+  Places contain tokens.
+  -->
+  <PlacePN>
+    <!-- "Level 1 places which can represent boolean values,
+          i.e., a place is marked by at most one unstructured token."[2] -->
+    <PlaceBoolean/>
+    <!-- "Level 2 places which can represent integer values,
+          i.e., a place is marked by a number of unstructured tokens.[2] " -->
+    <PlaceInteger/>
+    <!-- "Level 3 places which can represent high-level values,
+          i.e., a place is marked by a multi-set of structured tokens.[2] " -->
+    <PlaceStructured/>
+    <Species/> <!-- CRN -->
+  </PlacePN>
+  
+  <!-- Transition
+  A Xholon pure active object.
+  -->
+  <TransitionPN>
+    <Reaction/> <!-- CRN -->
+  </TransitionPN>
+  
+  <!--  Q object to allow transitions to be randomly shuffled and invoked --> -->
+  <QueueTransitions/>
+  
+  <!-- Arc
+  Arcs connect places and transitions (input arcs), and transitions and places (output arcs).
+  -->
+  <ArcPN>
+    <InputArc/>
+    <OutputArc/>
+  </ArcPN>
+  
+  <!-- collections -->
+  <Transitions childSuperClass="TransitionPN">
+    <Reactions childSuperClass="Reaction"/>
+  </Transitions>
+  <Places childSuperClass="PlacePN">
+    <Speciez childSuperClass="Species"/>
+  </Places>
+  <InputArcs/>
+  <OutputArcs/>
+  
+  <!-- Analyse and Report -->
+  <AnalysisPN> <!-- abstract Analysis XholonClass -->
+    <AnalysisPetriNet/> <!-- analysis for Petri nets -->
+    <AnalysisCRN/> <!-- analysis for Chemical Reaction Networks -->
+    <AnalysisCat/> <!-- analysis for mathematical Categories -->
+    <AnalysisMemComp/> <!-- analysis for Membrane Computing -->
+  </AnalysisPN>
+  
+  <!-- classes for use in a Grid -->
+  <PneBehavior>
+    <PlaceBehavior>
+      <MovingPlaceBehavior/>
+    </PlaceBehavior>
+    <TransitionBehavior>
+      <MovingTransitionBehavior/>
+      <FiringTransitionBehavior/>
+    </TransitionBehavior>
+  </PneBehavior>
+  <QueueNodesInGrid/>
+  <GridOwner>
+    <ConstantlyStirredPot/> <!-- CRN -->
+  </GridOwner>
+  
+  <!-- a universal container, based on Kleijn Membrane Systems paper -->
+  <MembranePN/>
+  
+</PetriNetEntity>
+
+<!-- represents instances of the Java Port class -->
+<Port xmlns="http://www.primordion.com/namespace/Port" id="1000100"/>
+
+<!-- concrete classes managed by the RemoteNodeService. -->
+<RemoteNode xmlns="http://www.primordion.com/namespace/RemoteNode" id="1014500">
+  <CrossApp/>
+  <MessageChannel/>
+  <PeerJS/>
+  <PostMessage/>
+  <WebRTC/>
+</RemoteNode>
+
+<!-- Represents Role nodes. Can be used to store a Xholon roleName. -->
+<Role xmlns="http://www.primordion.com/namespace/Role" id="1010100"/>
+
+<!-- Recipe -->
+<RecipeEntity xmlns="http://www.primordion.com/namespace/Recipe" id="1016300">
+  <RecipeBook>
+    <MinecraftStyleRecipeBook/> <!-- Minecraft-style recipe book; it uses JSON records with ingredients and results -->
+    <JsonRulesEngineRecipeBook/>
+    <CeptreJsonRulesEngineRecipeBook/>
+  </RecipeBook>
+</RecipeEntity>
+
+<!-- Room Entity - Real-time Object-Oriented Modeling -->
+<RoomEntity xmlns="http://www.primordion.com/namespace/RoomEntity" id="1016000">
+  <RoomETrice/>
+</RoomEntity>
+
+<!-- Represents simple Script nodes. -->
+<Script xmlns="http://www.primordion.com/namespace/Script" id="1014300">
+  <script/>
+</Script>
+
+<!--
+This can be used as part of an Inheritance Hierarchy.
+Uses IDs in range 1014600 - 1014699
+-->
+<SpreadsheetEntity xmlns="http://www.primordion.com/namespace/SpreadsheetEntity" id="1014600">
+  <Workbook/> <!-- an optional workbook contains one or more spreadsheets -->
+  <Spreadsheet/> <!-- the spreadsheet itself -->
+  <SpreadsheetRow/> <!-- a row in a spreadsheet -->
+  <SpreadsheetCell/> <!-- a cell in a spreadsheet -->
+  <SpreadsheetFormula/> <!-- a cell formula in a spreadsheet -->
+  <Srw/> <!-- a row in a spreadsheet; short name -->
+  <Scl/> <!-- a cell in a spreadsheet; short name -->
+  <Sfr/> <!-- a cell formula in a spreadsheet; short name -->
+</SpreadsheetEntity>
+
+<!-- This can be used as part of an Inheritance Hierarchy.
+Uses IDs in range 1000000 - 1000099 .
+-->
+<StateMachineEntity xmlns="http://www.primordion.com/namespace/StateMachineEntity" id="1000000">
+	<StateMachine/>
+	<Region/>
+	<Vertex>
+		<ConnectionPointReference/>
+		<State>
+			<FinalState/>
+		</State>
+		<Pseudostate>
+			<PseudostateTerminate/>
+			<PseudostateShallowHistory/>
+			<PseudostateJunction/>
+			<PseudostateJoin/>
+			<PseudostateInitial/>
+			<PseudostateFork/>
+			<PseudostateExitPoint/>
+			<PseudostateEntryPoint/>
+			<PseudostateDeepHistory/>
+			<PseudostateChoice/>
+		</Pseudostate>
+	</Vertex>
+	<Trigger/>
+	<Transition>
+		<!-- Transition and TransitionExternal are synonymous -->
+		<TransitionExternal/>
+		<TransitionInternal/>
+		<TransitionLocal/>
+	</Transition>
+	<Activity/>
+	<Guard/>
+	<EntryActivity/>
+	<ExitActivity/>
+	<DoActivity/>
+	<DeferrableTrigger/> <!-- an association of State -->
+	<Target/> <!-- the target of a transition -->
+</StateMachineEntity>
+
+<!--
+This can be used as part of an Inheritance Hierarchy.
+Uses IDs in range 1014700 - 1014799
+Story - a movie, tv show, novel, children's story, etc.
+The StoryMechanism can be enabled using script.MechanismEnabler.java
+-->
+<!--<StoryEntity xmlns="http://www.primordion.com/namespace/Story" id="1014700">
+  <StorySystem/>
+  <Screenplay/>
+  <Story/>
+  <Scene/>
+  <Scenes/>
+  <AvatarScript/>
+  <SceneLocation/>
+  <Character>
+    <Protagonist/>
+    <Antagonist/>
+  </Character>
+  <Characters/>
+  <Narrator/>
+  <Director/>
+</StoryEntity>-->
+
+<!-- SubtreesEntity -->
+<SubtreesEntity xmlns="http://www.primordion.com/namespace/SubtreesEntity" id="1016500">
+  <BehaviorsST/>
+  <InventoryST/>
+  <ToolsST/>
+  <!-- Other subclasses can be defined by apps, code, etc. By convention, they should end in "ST". ex: <TestST superClass="SubtreesEntity"/> -->
+</SubtreesEntity>
+
+<!-- Represents Uid nodes. Can be used to store a Xholon uid. -->
+<Uid xmlns="http://www.primordion.com/namespace/Uid" id="1010200"/>
+
+<XholonBase xmlns="http://www.primordion.com/namespace/XholonBase" id="1016100">
+	<XholonNull/>
+	<MathObject/> <!-- specifically for use with xh.xhmath, but can be used anywhere -->
+</XholonBase>
+
+<!-- represents instances of the Java XholonList class -->
+<XholonCollection xmlns="http://www.primordion.com/namespace/XholonCollection" id="1004100">
+	<XholonList/>
+	<XholonMap/>
+	<XholonSet/>
+</XholonCollection>
+
+<!-- This can be used as part of an Inheritance Hierarchy.
+Uses IDs in range 1011200 - 1011299 .
+These XholonClasses represent Xholon framework Java classes,
+that are not otherwise defined as XholonClasses.
+All of these Java classes implement IXholon.
+-->
+<XholonFramework xmlns="http://www.primordion.com/namespace/XholonFramework" id="1011200">
+	<InheritanceHierarchy/>
+	<TreeNodeFactory/>
+	<Queue/>
+	<SynchronizedQueue/>
+	<XholonNode/>
+	<Message/>
+</XholonFramework>
+
+
+
+<!-- These are internal services that are part of the Xholon infrastructure.
+A service is different from a mechanism.
+However, a service may make use of a mechanism.
+Typically, a service implementation is instantiated dynamically using Class.forName() .
+Typically, a service is a stateless singleton.
+A typical service has:
+- a factory class that creates a singleton or instances of some interface
+- an interface class
+- one or more concrete classes that implement the interface
+-->
+<XholonService xmlns="http://www.primordion.com/namespace/XholonService" id="1010700">
+	<XholonInternalService>
+		<ServiceLocatorService/>
+		<XholonDirectoryService/> <!-- singleton created using instance() -->
+		<DummyService/>
+		<TreeProcessorService/>
+		<AboutService/>
+		<ChartViewerService/>
+		<SpringFrameworkService/>
+		<NodeSelectionService/>
+		<XholonHelperService/>
+		<WiringService/>
+		<ControlService/>
+		<ScriptService/>
+		<CssService/>
+		<MediaService/>
+		<GameEngineService/>
+		<NetLogoService/>
+		<SvgViewService/>
+		<GistService/>
+		<ExternalFormatService/>
+		<SearchEngineService/>
+		<RecordPlaybackService/>
+		<SemanticWebService/>
+		<SbmlService/>
+		<MathSciEngService/>
+		<BlackboardService/>
+		
+		<VfsService/> <!-- new service Dec 14 2012 - see notebook -->
+		
+		<!-- new services Dec 23 2012 - see notebook -->
+		<NoSqlService/> <!-- especially Graph databases such as Neo4j -->
+		<RestService/> <!-- Jersey, XholonRest -->
+		<BlueprintsService/> <!-- Blueprints and related products like Gremlin -->
+		
+		<!-- possible new services Jan 5 2013 - see notebook -->
+		<XmlDatabaseService/> <!-- BaseX, eXist -->
+		<JcrService/> <!-- Jackrabbit -->
+		<JavaSerializationService/> <!-- java.io.Serialization, kryo -->
+		
+		<!-- new service February 6, 2013 - see notebook -->
+		<BerkeleyDbService/> <!-- Oracle BerkeleyDB Java Edition -->
+		
+		<TimelineService/> <!-- Jan 5, 2014 -->
+		
+		<ValidationService/>
+		<XmlValidationService/>
+		<DatabaseService/> <!-- relational/SQL databases -->
+		
+		<GenericViewerService/>
+		<!-- the following will probably all be done by GenericViewerService -->
+		<GridViewerService/>
+		<VrmlService/>
+		<GraphicalNetworkViewerService/> <!-- too complex to do with the GenericViewerService -->
+		
+		<LogService/>
+		<ReflectionService/> <!-- ReflectionFactory -->
+		<Xholon2XmlService/>
+		<XholonCreationService/> <!-- ITreeNodeFactory -->
+		<XmlReaderService/>
+		<XmlWriterService/>
+		<Xml2XholonService/>
+		<XPathService/>
+		<XQueryService/>
+		<MeteorPlatformService/>
+		<RemoteNodeService/>
+		<BroadcastService/>
+		<SpreadsheetService/>
+		<NaturalLanguageService/>
+		<RecipeService/>
+		
+		<!-- HTML5 capabilities not provided by other Xholon services; typically each of these services is provided by a separate .js file -->
+		<HTML5Service>
+		  <WebCryptographyService/>
+		  <IndexedDBService/>
+		</HTML5Service>
+		
+		<!-- others, plus anything else in Xholon that can be a service -->
+		<Xholon2Svg/>
+		<Xholon2Properties/>
+		<!-- etc. -->
+		
+	</XholonInternalService>
+	<XholonInternalServices/>
+	<XholonUserService/>
+	<XholonUserServices/>
+	
+	<!--
+	A IXholon class that can be used to represent a child of a XholonService,
+	where the child is one implementation of that service.
+	-->
+	<XholonServiceImpl/>
+	
+</XholonService>
+
+<!-- Represents the single XPath node. -->
+<XPath xmlns="http://www.primordion.com/namespace/XPath" id="1010800">
+	<PcsPath/>
+</XPath>
+
+</XholonMechanism>
