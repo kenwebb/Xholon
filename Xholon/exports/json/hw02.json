@@ -1,0 +1,24 @@
+{
+  "HelloWorldSystem": {
+    "State": "0",
+    "Annotation": {
+      "Text": "Hello and World cooperate to create Hello World!"
+    },
+    "Hello": {
+      "port": {
+        "name": "port",
+        "index": "0",
+        "connector": "#xpointer(//World[@id='3'])"
+      },
+      "State": "0"
+    },
+    "World": {
+      "port": {
+        "name": "port",
+        "index": "0",
+        "connector": "#xpointer(//Hello[@id='2'])"
+      },
+      "State": "0"
+    }
+  }
+}

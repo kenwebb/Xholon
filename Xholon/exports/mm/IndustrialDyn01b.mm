@@ -1,0 +1,119 @@
+<map version="freeplane 1.7.0">
+<!--To view this file, download free mind mapping software Freeplane from http://freeplane.sourceforge.net -->
+<node TEXT="Figure_15-1" FOLDED="false" ID="54" CREATED="1731069330487" MODIFIED="1731070432274"><hook NAME="MapStyle" zoom="1.5">
+    <properties edgeColorConfiguration="#808080ff,#ff0000ff,#0000ffff,#00ff00ff,#ff00ffff,#00ffffff,#7c0000ff,#00007cff,#007c00ff,#7c007cff,#007c7cff,#7c7c00ff" fit_to_viewport="false"/>
+
+<map_styles>
+<stylenode LOCALIZED_TEXT="styles.root_node" STYLE="oval" UNIFORM_SHAPE="true" VGAP_QUANTITY="24.0 pt">
+<font SIZE="24"/>
+<stylenode LOCALIZED_TEXT="styles.predefined" POSITION="right" STYLE="bubble">
+<stylenode LOCALIZED_TEXT="default" ICON_SIZE="12.0 pt" COLOR="#000000" STYLE="fork">
+<font NAME="SansSerif" SIZE="10" BOLD="false" ITALIC="false"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="defaultstyle.details"/>
+<stylenode LOCALIZED_TEXT="defaultstyle.attributes">
+<font SIZE="9"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="defaultstyle.note" COLOR="#000000" BACKGROUND_COLOR="#ffffff" TEXT_ALIGN="LEFT"/>
+<stylenode LOCALIZED_TEXT="defaultstyle.floating">
+<edge STYLE="hide_edge"/>
+<cloud COLOR="#f0f0f0" SHAPE="ROUND_RECT"/>
+</stylenode>
+</stylenode>
+<stylenode LOCALIZED_TEXT="styles.user-defined" POSITION="right" STYLE="bubble">
+<stylenode LOCALIZED_TEXT="styles.topic" COLOR="#18898b" STYLE="fork">
+<font NAME="Liberation Sans" SIZE="10" BOLD="true"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="styles.subtopic" COLOR="#cc3300" STYLE="fork">
+<font NAME="Liberation Sans" SIZE="10" BOLD="true"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="styles.subsubtopic" COLOR="#669900">
+<font NAME="Liberation Sans" SIZE="10" BOLD="true"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="styles.important">
+<icon BUILTIN="yes"/>
+</stylenode>
+</stylenode>
+<stylenode LOCALIZED_TEXT="styles.AutomaticLayout" POSITION="right" STYLE="bubble">
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level.root" COLOR="#000000" STYLE="oval" SHAPE_HORIZONTAL_MARGIN="10.0 pt" SHAPE_VERTICAL_MARGIN="10.0 pt">
+<font SIZE="18"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,1" COLOR="#0033ff">
+<font SIZE="16"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,2" COLOR="#00b439">
+<font SIZE="14"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,3" COLOR="#990000">
+<font SIZE="12"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,4" COLOR="#111111">
+<font SIZE="10"/>
+</stylenode>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,5"/>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,6"/>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,7"/>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,8"/>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,9"/>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,10"/>
+<stylenode LOCALIZED_TEXT="AutomaticLayout.level,11"/>
+</stylenode>
+</stylenode>
+</map_styles>
+</hook>
+<hook NAME="accessories/plugins/AutomaticLayout.properties" VALUE="ALL"/>
+<node TEXT="Factory" POSITION="right" ID="55" CREATED="1731069330487" MODIFIED="1731070028853">
+<node TEXT="Factory lead time delay" ID="56" CREATED="1731069330487" MODIFIED="1731070028853">
+<arrowlink SHAPE="CUBIC_CURVE" COLOR="#6666ff" WIDTH="2" TRANSPARENCY="255" FONT_SIZE="9" FONT_FAMILY="SansSerif" DESTINATION="58" MIDDLE_LABEL="mfwinv" STARTINCLINATION="40;0;" ENDINCLINATION="40;0;" STARTARROW="NONE" ENDARROW="DEFAULT"/>
+</node>
+</node>
+<node TEXT="Factory warehouse" POSITION="right" ID="57" CREATED="1731069330487" MODIFIED="1731070028853">
+<node TEXT="Inventory" ID="58" CREATED="1731069330487" MODIFIED="1731070028853">
+<arrowlink SHAPE="CUBIC_CURVE" COLOR="#6666ff" WIDTH="2" TRANSPARENCY="255" FONT_SIZE="9" FONT_FAMILY="SansSerif" DESTINATION="61" MIDDLE_LABEL="mshdel" STARTINCLINATION="133;0;" ENDINCLINATION="40;0;" STARTARROW="NONE" ENDARROW="DEFAULT"/>
+</node>
+<node TEXT="Order decision and delay" ID="59" CREATED="1731069330487" MODIFIED="1731070028853">
+<arrowlink SHAPE="CUBIC_CURVE" COLOR="#6666ff" WIDTH="2" TRANSPARENCY="255" FONT_SIZE="9" FONT_FAMILY="SansSerif" DESTINATION="56" MIDDLE_LABEL="ofcdel" STARTINCLINATION="95;0;" ENDINCLINATION="40;0;" STARTARROW="NONE" ENDARROW="DEFAULT"/>
+</node>
+<node TEXT="Order filling delay" ID="60" CREATED="1731069330487" MODIFIED="1731070028853">
+<arrowlink SHAPE="CUBIC_CURVE" COLOR="#6666ff" WIDTH="2" TRANSPARENCY="255" FONT_SIZE="9" FONT_FAMILY="SansSerif" DESTINATION="59" MIDDLE_LABEL="ofwdel" STARTINCLINATION="48;0;" ENDINCLINATION="48;0;" STARTARROW="NONE" ENDARROW="DEFAULT"/>
+</node>
+</node>
+<node TEXT="Shipping delay" POSITION="right" ID="61" CREATED="1731069330487" MODIFIED="1731070028854">
+<arrowlink SHAPE="CUBIC_CURVE" COLOR="#6666ff" WIDTH="2" TRANSPARENCY="255" FONT_SIZE="9" FONT_FAMILY="SansSerif" DESTINATION="64" MIDDLE_LABEL="mdsinv" STARTINCLINATION="40;0;" ENDINCLINATION="83;0;" STARTARROW="NONE" ENDARROW="DEFAULT"/>
+</node>
+<node TEXT="Mail delay" POSITION="right" ID="62" CREATED="1731069330487" MODIFIED="1731070028854">
+<arrowlink SHAPE="CUBIC_CURVE" COLOR="#6666ff" WIDTH="2" TRANSPARENCY="255" FONT_SIZE="9" FONT_FAMILY="SansSerif" DESTINATION="60" MIDDLE_LABEL="ofwdel" STARTINCLINATION="40;0;" ENDINCLINATION="195;0;" STARTARROW="NONE" ENDARROW="DEFAULT"/>
+</node>
+<node TEXT="Distributers" POSITION="right" ID="63" CREATED="1731069330487" MODIFIED="1731070028854">
+<node TEXT="Inventory" ID="64" CREATED="1731069330487" MODIFIED="1731070028854">
+<arrowlink SHAPE="CUBIC_CURVE" COLOR="#6666ff" WIDTH="2" TRANSPARENCY="255" FONT_SIZE="9" FONT_FAMILY="SansSerif" DESTINATION="68" MIDDLE_LABEL="mshdel" STARTINCLINATION="115;0;" ENDINCLINATION="40;0;" STARTARROW="NONE" ENDARROW="DEFAULT"/>
+</node>
+<node TEXT="Order decision and delay" ID="65" CREATED="1731069330487" MODIFIED="1731070028854">
+<arrowlink SHAPE="CUBIC_CURVE" COLOR="#6666ff" WIDTH="2" TRANSPARENCY="255" FONT_SIZE="9" FONT_FAMILY="SansSerif" DESTINATION="62" MIDDLE_LABEL="omldel" STARTINCLINATION="194;0;" ENDINCLINATION="40;0;" STARTARROW="NONE" ENDARROW="DEFAULT"/>
+</node>
+<node TEXT="Order filling delay" ID="66" CREATED="1731069330487" MODIFIED="1731070028854">
+<arrowlink SHAPE="CUBIC_CURVE" COLOR="#6666ff" WIDTH="2" TRANSPARENCY="255" FONT_SIZE="9" FONT_FAMILY="SansSerif" DESTINATION="65" MIDDLE_LABEL="odsdel" STARTINCLINATION="48;0;" ENDINCLINATION="48;0;" STARTARROW="NONE" ENDARROW="DEFAULT"/>
+</node>
+</node>
+<node TEXT="Mail delay" POSITION="right" ID="67" CREATED="1731069330487" MODIFIED="1731070028854">
+<arrowlink SHAPE="CUBIC_CURVE" COLOR="#6666ff" WIDTH="2" TRANSPARENCY="255" FONT_SIZE="9" FONT_FAMILY="SansSerif" DESTINATION="66" MIDDLE_LABEL="odsdel" STARTINCLINATION="40;0;" ENDINCLINATION="147;0;" STARTARROW="NONE" ENDARROW="DEFAULT"/>
+</node>
+<node TEXT="Shipping delay" POSITION="right" ID="68" CREATED="1731069330487" MODIFIED="1731070028855">
+<arrowlink SHAPE="CUBIC_CURVE" COLOR="#6666ff" WIDTH="2" TRANSPARENCY="255" FONT_SIZE="9" FONT_FAMILY="SansSerif" DESTINATION="72" MIDDLE_LABEL="mrtinv" STARTINCLINATION="40;0;" ENDINCLINATION="85;0;" STARTARROW="NONE" ENDARROW="DEFAULT"/>
+</node>
+<node TEXT="Retailers" POSITION="right" ID="69" CREATED="1731069330487" MODIFIED="1731070028855">
+<node TEXT="Order decision and delay" ID="70" CREATED="1731069330487" MODIFIED="1731070028855">
+<arrowlink SHAPE="CUBIC_CURVE" COLOR="#6666ff" WIDTH="2" TRANSPARENCY="255" FONT_SIZE="9" FONT_FAMILY="SansSerif" DESTINATION="67" MIDDLE_LABEL="omldel" STARTINCLINATION="175;0;" ENDINCLINATION="40;0;" STARTARROW="NONE" ENDARROW="DEFAULT"/>
+</node>
+<node TEXT="Order filling delay" ID="71" CREATED="1731069330487" MODIFIED="1731070028855">
+<arrowlink SHAPE="CUBIC_CURVE" COLOR="#6666ff" WIDTH="2" TRANSPARENCY="255" FONT_SIZE="9" FONT_FAMILY="SansSerif" DESTINATION="70" MIDDLE_LABEL="ortdel" STARTINCLINATION="48;0;" ENDINCLINATION="48;0;" STARTARROW="NONE" ENDARROW="DEFAULT"/>
+</node>
+<node TEXT="Inventory" ID="72" CREATED="1731069330487" MODIFIED="1731070028855">
+<arrowlink SHAPE="CUBIC_CURVE" COLOR="#6666ff" WIDTH="2" TRANSPARENCY="255" FONT_SIZE="9" FONT_FAMILY="SansSerif" DESTINATION="73" MIDDLE_LABEL="mcust" STARTINCLINATION="91;0;" ENDINCLINATION="40;0;" STARTARROW="NONE" ENDARROW="DEFAULT"/>
+</node>
+</node>
+<node TEXT="Customers" POSITION="right" ID="73" CREATED="1731069330487" MODIFIED="1731070028856">
+<arrowlink SHAPE="CUBIC_CURVE" COLOR="#6666ff" WIDTH="2" TRANSPARENCY="255" FONT_SIZE="9" FONT_FAMILY="SansSerif" DESTINATION="71" MIDDLE_LABEL="ortdel" STARTINCLINATION="40;0;" ENDINCLINATION="144;0;" STARTARROW="NONE" ENDARROW="DEFAULT"/>
+</node>
+</node>
+</map>

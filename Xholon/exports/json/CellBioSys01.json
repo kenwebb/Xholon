@@ -1,0 +1,137 @@
+{
+  "ExtraCellularSpace": {
+    "ExtraCellularSolution": {
+      "Glucose": {
+        "pheneVal": "100000"
+      }
+    },
+    "EukaryoticCell": {
+      "CellMembrane": {
+        "CellBilayer": {
+          "port": {
+            "name": "port",
+            "index": "4",
+            "connector": "#xpointer(//Glucose[@id='8'])"
+          }
+        }
+      },
+      "Cytoplasm": {
+        "Cytosol": {
+          "Glucose": {
+            "pheneVal": "100000"
+          },
+          "Glucose_6_Phosphate": {
+            "pheneVal": "100000"
+          },
+          "Fructose_6_Phosphate": {
+            "pheneVal": "100000"
+          },
+          "Fructose_1x6_Biphosphate": {
+            "pheneVal": "100000"
+          },
+          "DihydroxyacetonePhosphate": {
+            "pheneVal": "100000"
+          },
+          "Glyceraldehyde_3_Phosphate": {
+            "pheneVal": "100000"
+          },
+          "X1x3_BisphosphoGlycerate": {
+            "pheneVal": "100000"
+          },
+          "X3_PhosphoGlycerate": {
+            "pheneVal": "100000"
+          },
+          "X2_PhosphoGlycerate": {
+            "pheneVal": "100000"
+          },
+          "PhosphoEnolPyruvate": {
+            "pheneVal": "100000"
+          },
+          "Pyruvate": {
+            "pheneVal": "100000"
+          }
+        },
+        "Hexokinase": {
+          "port": {
+            "name": "port",
+            "index": "3",
+            "connector": "#xpointer(//Glucose_6_Phosphate[@id='9'])"
+          },
+          "pheneVal": "1"
+        },
+        "PhosphoGlucoIsomerase": {
+          "port": {
+            "name": "port",
+            "index": "3",
+            "connector": "#xpointer(//Fructose_6_Phosphate[@id='10'])"
+          },
+          "pheneVal": "1"
+        },
+        "PhosphoFructokinase": {
+          "port": {
+            "name": "port",
+            "index": "3",
+            "connector": "#xpointer(//Fructose_1x6_Biphosphate[@id='11'])"
+          },
+          "pheneVal": "1"
+        },
+        "Aldolase": {
+          "port": {
+            "name": "port",
+            "index": "4",
+            "connector": "#xpointer(//DihydroxyacetonePhosphate[@id='12'])"
+          },
+          "pheneVal": "1"
+        },
+        "TriosePhosphateIsomerase": {
+          "port": {
+            "name": "port",
+            "index": "3",
+            "connector": "#xpointer(//Glyceraldehyde_3_Phosphate[@id='13'])"
+          },
+          "pheneVal": "1"
+        },
+        "Glyceraldehyde_3_phosphateDehydrogenase": {
+          "port": {
+            "name": "port",
+            "index": "3",
+            "connector": "#xpointer(//X1x3_BisphosphoGlycerate[@id='14'])"
+          },
+          "pheneVal": "1"
+        },
+        "PhosphoGlycerokinase": {
+          "port": {
+            "name": "port",
+            "index": "3",
+            "connector": "#xpointer(//X3_PhosphoGlycerate[@id='15'])"
+          },
+          "pheneVal": "1"
+        },
+        "PhosphoGlyceromutase": {
+          "port": {
+            "name": "port",
+            "index": "3",
+            "connector": "#xpointer(//X2_PhosphoGlycerate[@id='16'])"
+          },
+          "pheneVal": "1"
+        },
+        "Enolase": {
+          "port": {
+            "name": "port",
+            "index": "3",
+            "connector": "#xpointer(//PhosphoEnolPyruvate[@id='17'])"
+          },
+          "pheneVal": "1"
+        },
+        "PyruvateKinase": {
+          "port": {
+            "name": "port",
+            "index": "3",
+            "connector": "#xpointer(//Pyruvate[@id='18'])"
+          },
+          "pheneVal": "1"
+        }
+      }
+    }
+  }
+}

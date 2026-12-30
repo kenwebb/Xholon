@@ -1,0 +1,12 @@
+graph G {
+  a [label="" shape="point"]
+  b [label="" shape="point"]
+  c [label="" shape="point"]
+  HW -- H
+  HW -- HW
+  H -- a
+  H -- W
+  W -- b
+  W -- c
+}
+
