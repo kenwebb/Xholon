@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Schelling Segregation module.
+Ken Webb
+May 18, 2019
+Implement Thomas Schelling's famous Segregation model, as a Xholon module.
+Be able to drag this into a running instance of the Island Game version 5.
+
+I spent some time looking at the Journal of Artificial Societies and Social Simulation.
+http://jasss.soc.surrey.ac.uk/JASSS.html
+
+I noticed that there have been several articles on the Schelling Model of Segregation. It's a very simple but effective model.
+
+The Schelling Model of Ethnic Residential Dynamics: Beyond the Integrated - Segregated Dichotomy of Patterns
+http://jasss.soc.surrey.ac.uk/15/1/6.html
+
+From Schelling to Schools: A Comparison of a Model of Residential Segregation with a Model of School Segregation
+http://jasss.soc.surrey.ac.uk/17/1/5.html
+
+Combining Segregation and Integration: Schelling Model Dynamics for Heterogeneous Population
+http://jasss.soc.surrey.ac.uk/18/4/15.html
+
+Axiomatic Theory and Simulation: A Philosophy of Science Perspective on Schelling's Segregation Model
+http://jasss.soc.surrey.ac.uk/20/1/10.html
+
+Thomas C. Schelling and James M. Sakoda:The Intellectual, Technical,and Social History of a Model
+http://jasss.soc.surrey.ac.uk/20/3/15/15.pdf
+
+Other References
+(1) https://en.wikipedia.org/wiki/Thomas_Schelling
+
+(2) http://netlogoweb.org/launch#http://netlogoweb.org/assets/modelslib/Sample%20Models/Social%20Science/Segregation.nlogo
+    I will re-implement this NetLogo version of the Schelling model.
+    The size is 51 x 51.
+
+-->
+<XholonModule>
+  <XholonMap>
+  
+    <Attribute_String roleName="ih"><![CDATA[
+<_-.XholonClass>
+  <!-- An individual person, an agent in an agent-based modeling (ABM) system. -->
+  <Individual superClass="Script"/>
+</_-.XholonClass>
+    ]]></Attribute_String>
+    
+    <!-- Individual color and behavior -->
+    <Attribute_String roleName="cd"><![CDATA[
+<xholonClassDetails>
+  <Individual xhType="XhtypePureActiveObject">
+    <Color>black</Color>
+    <DefaultContent>
+var individual, direction, timestep, beh = {
+postConfigure: function() {
+  individual = this.cnode;
+  direction = Math.floor(Math.random() * 4); // a grid cell may ref 4 or 8 other cells
+  if (individual.parent().port(7)) {
+    direction = Math.floor(Math.random() * 8);
+  }
+  timestep = $wnd.xh.param("TimeStep"); // Individual should only move once per timestep
+  $wnd.console.log(individual.name() + " " + this.toString());
+},
+
+act: function() {
+  var timestepNew = $wnd.xh.param("TimeStep");
+  if (timestepNew != timestep) {
+    this.move();
+    timestep = timestepNew;
+  }
+},
+
+move: function() {
+  var destination = individual.parent().port(direction);
+  if (destination) {
+    destination.append(individual.remove());
+  }
+},
+
+toString: function() {
+  return "direction:" + direction;
+}
+
+}
+//# sourceURL=Individualbehavior.js
+  </DefaultContent>
+  </Individual>
+</xholonClassDetails>
+    ]]></Attribute_String>
+    
+    <Attribute_String roleName="csh"><![CDATA[
+<_-.csh>
+  <Individual multiplicity="10"/>
+</_-.csh>
+    ]]></Attribute_String>
+    
+  </XholonMap>
+</XholonModule>

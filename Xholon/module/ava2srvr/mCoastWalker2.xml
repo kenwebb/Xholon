@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Xholon Avatar that walks or swims along the Coast within the Island Game world,
+always moving in a consistent direction,
+so that eventually it should return to its starting point.
+Ken Webb
+November 13, 2021
+~/gwtspace/Xholon/Xholon/module/ava2srv/mCoastWalker.xml
+based on mAva2SrvPostNesw.xml and mBeachComber.xml
+See Xholon workbook: Express - web framework for node
+Copy and paste, or drag, this entire text into a running Xholon app.
+November 14, 2021
+Added a check for network errors, and set a timer for recovery if there is a network error.
+ - for example, if I stop and later restart the node server.
+
+28 Mar 2023
+- this version uses GET instead of POST for routes '/walk' and '/swim'
+-->
+<XholonModule>
+  <XholonMap>
+  
+    <Attribute_String roleName="ih"><![CDATA[
+<_-.XholonClass>
+  <CoastWalker superClass="Avatar"/>
+  <Talk2ServerCW superClass="Script"/>
+</_-.XholonClass>
+    ]]></Attribute_String>
+    
+    <Attribute_String roleName="cd"><![CDATA[
+<xholonClassDetails>
+  <CoastWalker><Color>magenta</Color></CoastWalker>
+  
+  <Talk2ServerCW><DefaultContent>
+const REQ_REMOTE = true;
+const SIGNAL_TIMEOUT = -1; // see xholon base/ISignal.java
+//console.log("cd Talk2ServerCW");
+var me, ava, request, headingArr, jstimeout, url, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  //console.log(me);
+  ava = me.parent().parent();
+  if (!ava["subtrees"]) {
+    ava.action("param subtrees true");
+  }
+  ava.action("param transcript false");
+  //console.log(ava);
+  //console.log(ava.travel);
+  // http://192.168.1.17:3000/add/8/93  Raspberry Pi Zero 2 W
+  url = [`http://127.0.0.1:3000/${ava.travel}`, `http://192.168.0.39:3000/${ava.travel}`,
+		`http://192.168.1.10:3000/${ava.travel}`, `http://192.168.1.14:3000/${ava.travel}`,
+		`https://www.primordion.com/cwalker/${ava.travel}`, `https://primordion.com/cwalker/${ava.travel}`,
+		`http://localhost:3000/${ava.travel}`];
+  headingArr = ["n", "e", "s", "w"];
+  jstimeout = null;
+  me.msg(101, "0");
+  //console.log(ava.unveil);
+  //console.log(ava.travel);
+},
+processReceivedMessage(msg) {
+  this.doRequest(this.prepData(ava.parent(), msg.data));
+},
+prepData: function(pava, heading) {
+    // me=CoastCell&amp;n=CoastCell&amp;e=LandCell&amp;s=CoastCell&amp;w=OceanCell&amp;heading=n
+    return `?me=${pava.xhc().name()}&amp;n=${pava.port(0).xhc().name()}&amp;e=${pava.port(1).xhc().name()}&amp;s=${pava.port(2).xhc().name()}&amp;w=${pava.port(3).xhc().name()}&amp;heading=${headingArr[heading]}`;
+},
+doRequest: function(jso) {
+  request = new Request(url[3] + jso);
+  if (REQ_REMOTE) {
+    this.doRequestRemote(jso);
+  }
+  else {
+    this.doRequestLocal(jso);
+  }
+},
+doRequestRemote: function(jso) {
+  //console.log(request);
+  fetch(request, {
+    method: 'GET',
+    headers: {
+      'Content-Type': 'text/html',
+      'Access-Control-Allow-Origin': 'http://127.0.0.1'
+    }
+  })
+  .then((res) => {
+    if (!res.ok) {
+      throw new Error('Network response was not OK');
+    }
+    return res.text();
+  })
+  .then((responseText) => { // responseText is a Number without quotes, for example: 1
+    this.moveto(responseText);
+    me.msg(101, responseText);
+    return null;
+  })
+  .catch(error => {
+    console.error('There has been a problem with your fetch operation:', error);
+    jstimeout = setTimeout(() => {
+      //console.log("timeout has expired");
+      me.msg(SIGNAL_TIMEOUT, "0");
+    }, 10*1000);
+  })
+},
+doRequestLocal: function(obj) {
+  // TODO this should be the same code used in the Server functions.js
+},
+moveto: function(direction) {
+  ava.action("go " + direction); // go 0|1|2|3  OK
+  if (ava.unveil === "true") {
+    ava.parent().incognita = null;
+  }
+}
+}
+//# sourceURL=Talk2ServerCWbehavior.js
+  </DefaultContent></Talk2ServerCW>
+  
+</xholonClassDetails>
+    ]]></Attribute_String>
+    
+    <Attribute_String roleName="csh"><![CDATA[
+<_-.csh>
+  <!-- I can create additional instances of CoastWalker, by dragging in just the following subtree -->
+  <CoastWalker unveil="true" travel="walk"> <!-- walk|swim -->
+    <BehaviorsST>
+      <Talk2ServerCW/>
+    </BehaviorsST>
+  </CoastWalker>
+</_-.csh>
+    ]]></Attribute_String>
+    
+  </XholonMap>
+</XholonModule>

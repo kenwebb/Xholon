@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Xholon Avatar that talks to a NPM Express (or any other) Server.
+Ken Webb
+October 27, 2021
+~/gwtspace/Xholon/Xholon/module/moduleAvatar2Server.xml
+See Xholon workbook: Express - web framework for node
+Copy and paste, or drag, this entire text into a running Xholon app.
+
+I was able to drag this module into the PhysicalSystem node of the running Express application.
+ - it worked!
+
+It also works if I drag this module to the Castaway's current Cell, in:
+https://www.primordion.com/Xholon/gwt/Xholon.html?app=24a2abddbdc3eb068d6f5d9f59af9964&src=gist&gui=none
+Island B5
+TestAvatar moves around randomly.
+
+See also:
+- my notebook: October 21/25, 2021
+- Xholon workbook: Express - web framework for node  3ede7991936fe5281657c494f8a92caf
+- NPM Express project: ~/nodespace/express01$ node app.js
+-->
+<XholonModule>
+  <XholonMap>
+  
+    <Attribute_String roleName="ih"><![CDATA[
+<_-.XholonClass>
+  <Ten/>
+  <Eleven/>
+  <Twelve/>
+  
+  <TestAvatar superClass="Avatar"/>
+  <Talk2Server superClass="Script"/>
+</_-.XholonClass>
+    ]]></Attribute_String>
+    
+    <Attribute_String roleName="cd"><![CDATA[
+<xholonClassDetails>
+  <Ten><Color>red</Color></Ten>
+  <Eleven><Color>orange</Color></Eleven>
+  <Twelve><Color>yellow</Color></Twelve>
+  
+  <TestAvatar><Color>blue</Color></TestAvatar>
+  
+  <Talk2Server><DefaultContent>
+var me, ava, request, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  ava = me.parent().parent();
+  if (!ava["subtrees"]) {
+    ava.action("param subtrees true");
+  }
+  const url = ["http://localhost:3000/moveto", "http://192.168.0.39:3000/moveto"];
+  request = new Request(url[0], {method: 'GET'});
+},
+act: function() {
+  //me.println(me.name() + " " + ava.name() + " " + ava.parent().name());
+  fetch(request)
+  .then((res) => res.text())
+  .then((responseText) => this.moveto(responseText));
+},
+moveto: function(direction) {
+  //me.println(me.name() + " " + direction);
+  ava.action("go " + direction); // go 0|1|2|3  OK
+  //ava.action("go port" + direction);
+}
+}
+//# sourceURL=Talk2Serverbehavior.js
+  </DefaultContent></Talk2Server>
+  
+</xholonClassDetails>
+    ]]></Attribute_String>
+    
+    <Attribute_String roleName="csh"><![CDATA[
+<_-.csh>
+  <Ten roleName="Десять" energy="10"/>
+  <Eleven roleName="Одиннадцать" energy="11"/>
+  <Twelve roleName="Двенадцать" energy="12"/>
+  
+  <!-- I can create additional instances of TestAvatar, by dragging in just the following subtree -->
+  <TestAvatar>
+    <BehaviorsST>
+      <Talk2Server/>
+    </BehaviorsST>
+  </TestAvatar>
+</_-.csh>
+    ]]></Attribute_String>
+    
+  </XholonMap>
+</XholonModule>

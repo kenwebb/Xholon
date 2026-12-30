@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Xholon Avatar that moves within the Island Game world, always staying within the current stretch of coast.
+Ken Webb
+November 12, 2021
+~/gwtspace/Xholon/Xholon/module/ava2srv/mBeachComber.xml
+based on mAva2SrvPostNesw.xml
+See Xholon workbook: Express - web framework for node
+Copy and paste, or drag, this entire text into a running Xholon app.
+-->
+<XholonModule>
+  <XholonMap>
+  
+    <Attribute_String roleName="ih"><![CDATA[
+<_-.XholonClass>
+  <BeachComber superClass="Avatar"/>
+  <Talk2Server superClass="Script"/>
+</_-.XholonClass>
+    ]]></Attribute_String>
+    
+    <Attribute_String roleName="cd"><![CDATA[
+<xholonClassDetails>
+  <BeachComber><Color>purple</Color></BeachComber>
+  
+  <Talk2Server><DefaultContent>
+const REQ_REMOTE = true;
+var me, ava, request, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  ava = me.parent().parent();
+  if (!ava["subtrees"]) {
+    ava.action("param subtrees true");
+  }
+  ava.action("param transcript false");
+  const url = ["http://127.0.0.1:3000/bchcmr", "http://192.168.0.39:3000/bchcmr"];
+  request = new Request(url[0]);
+  me.msg(101, "Sending me ...");
+},
+processReceivedMessage(msg) {
+  this.doRequest(this.prepData(ava.parent()));
+},
+prepData: function(pava) {
+  return {
+    me: pava.xhc().name(),
+    n: pava.port(0).xhc().name(),
+    e: pava.port(1).xhc().name(),
+    s: pava.port(2).xhc().name(),
+    w: pava.port(3).xhc().name()
+  }
+},
+doRequest: function(jso) {
+  if (REQ_REMOTE) {
+    this.doRequestRemote(jso);
+  }
+  else {
+    this.doRequestLocal(jso);
+  }
+},
+doRequestRemote: function(jso) {
+  fetch(request, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify(jso)
+  })
+  .then((res) => res.text())
+  .then((responseText) => {
+    this.moveto(responseText);
+    me.msg(101, "Sending me againR ...");
+    return null;
+  });
+},
+doRequestLocal: function(obj) {
+  // this is the same code used in the Server functions.js
+  const arr = Object.entries(obj).reduce((prev, curr) => {
+    if ((curr[0] !== "me") &amp;&amp; (curr[1] === "CoastCell")) {
+      prev.push(curr[0])
+    }
+    return prev
+  }, [])
+  const random = max => () => Math.floor(Math.random() * max)
+  const moveto = arr[random(arr.length)()]
+  const movetoNum = moveto === "n" ? 0
+    : moveto === "e" ? 1
+    : moveto === "s" ? 2
+    : 3
+  this.moveto(movetoNum);
+  me.msg(101, "Sending me againL ...");
+},
+moveto: function(direction) {
+  ava.action("go " + direction); // go 0|1|2|3  OK
+}
+}
+//# sourceURL=Talk2Serverbehavior.js
+  </DefaultContent></Talk2Server>
+  
+</xholonClassDetails>
+    ]]></Attribute_String>
+    
+    <Attribute_String roleName="csh"><![CDATA[
+<_-.csh>
+  <!-- I can create additional instances of BeachComber, by dragging in just the following subtree -->
+  <BeachComber>
+    <BehaviorsST>
+      <Talk2Server/>
+    </BehaviorsST>
+  </BeachComber>
+</_-.csh>
+    ]]></Attribute_String>
+    
+  </XholonMap>
+</XholonModule>

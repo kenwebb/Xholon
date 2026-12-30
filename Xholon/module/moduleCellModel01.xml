@@ -1,0 +1,846 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XholonModule>
+  <XholonMap>
+   <Attribute_String roleName="ih"><![CDATA[
+<_-.XholonClass>
+
+<XholonClass id="0">
+  <StructuredClassifier id="1" implName="org.primordion.cellontro.app.XhCell">
+    <LifeTheUniverseAndEverything id="2" implName="org.primordion.cellontro.app.XhCell"></LifeTheUniverseAndEverything>
+  </StructuredClassifier>
+  <Chromosome id="3" implName="org.primordion.cellontro.app.XhCell"></Chromosome>
+  <Enzyme id="4" implName="org.primordion.cellontro.app.XhCell">
+    <Sucrase id="5" implName="org.primordion.cellontro.app.XhCell"></Sucrase>
+    <Acetylcholinesterase id="6" implName="org.primordion.cellontro.app.XhCell"></Acetylcholinesterase>
+    <Triose_P_Isomerase id="7" implName="org.primordion.cellontro.app.XhCell"></Triose_P_Isomerase>
+    <Phosphatidic_Acid_Phosphatase id="8" implName="org.primordion.cellontro.app.XhCell"></Phosphatidic_Acid_Phosphatase>
+    <GlycolysisEnzyme id="9" implName="org.primordion.cellontro.app.XhCell">
+      <Hexokinase id="10" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+        <port name="port" index="P_SM_SUB1" connector="ancestor::Cytoplasm/Cytosol/Glucose"></port>
+        <port name="port" index="P_SM_PRD1" connector="ancestor::Cytoplasm/Cytosol/Glucose_6_Phosphate"></port>
+      </Hexokinase>
+      <PhosphoGlucoIsomerase id="11" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+        <port name="port" index="P_SM_SUB1" connector="ancestor::Cytoplasm/Cytosol/Glucose_6_Phosphate"></port>
+        <port name="port" index="P_SM_PRD1" connector="ancestor::Cytoplasm/Cytosol/Fructose_6_Phosphate"></port>
+      </PhosphoGlucoIsomerase>
+      <PhosphoFructokinase id="12" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+        <port name="port" index="P_SM_SUB1" connector="ancestor::Cytoplasm/Cytosol/Fructose_6_Phosphate"></port>
+        <port name="port" index="P_SM_PRD1" connector="ancestor::Cytoplasm/Cytosol/Fructose_1x6_Biphosphate"></port>
+      </PhosphoFructokinase>
+      <Aldolase id="13" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+        <port name="port" index="P_SM_SUB1" connector="ancestor::Cytoplasm/Cytosol/Fructose_1x6_Biphosphate"></port>
+        <port name="port" index="P_SM_PRD1" connector="ancestor::Cytoplasm/Cytosol/Glyceraldehyde_3_Phosphate"></port>
+        <port name="port" index="P_SM_PRD2" connector="ancestor::Cytoplasm/Cytosol/DihydroxyacetonePhosphate"></port>
+      </Aldolase>
+      <TriosePhosphateIsomerase id="14" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+        <port name="port" index="P_SM_SUB1" connector="ancestor::Cytoplasm/Cytosol/DihydroxyacetonePhosphate"></port>
+        <port name="port" index="P_SM_PRD1" connector="ancestor::Cytoplasm/Cytosol/Glyceraldehyde_3_Phosphate"></port>
+      </TriosePhosphateIsomerase>
+      <Glyceraldehyde_3_phosphateDehydrogenase id="15" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+        <port name="port" index="P_SM_SUB1" connector="ancestor::Cytoplasm/Cytosol/Glyceraldehyde_3_Phosphate"></port>
+        <port name="port" index="P_SM_PRD1" connector="ancestor::Cytoplasm/Cytosol/X1x3_BisphosphoGlycerate"></port>
+      </Glyceraldehyde_3_phosphateDehydrogenase>
+      <PhosphoGlycerokinase id="16" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+        <port name="port" index="P_SM_SUB1" connector="ancestor::Cytoplasm/Cytosol/X1x3_BisphosphoGlycerate"></port>
+        <port name="port" index="P_SM_PRD1" connector="ancestor::Cytoplasm/Cytosol/X3_PhosphoGlycerate"></port>
+      </PhosphoGlycerokinase>
+      <PhosphoGlyceromutase id="17" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+        <port name="port" index="P_SM_SUB1" connector="ancestor::Cytoplasm/Cytosol/X3_PhosphoGlycerate"></port>
+        <port name="port" index="P_SM_PRD1" connector="ancestor::Cytoplasm/Cytosol/X2_PhosphoGlycerate"></port>
+      </PhosphoGlyceromutase>
+      <Enolase id="18" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+        <port name="port" index="P_SM_SUB1" connector="ancestor::Cytoplasm/Cytosol/X2_PhosphoGlycerate"></port>
+        <port name="port" index="P_SM_PRD1" connector="ancestor::Cytoplasm/Cytosol/PhosphoEnolPyruvate"></port>
+      </Enolase>
+      <PyruvateKinase id="19" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+        <port name="port" index="P_SM_SUB1" connector="ancestor::Cytoplasm/Cytosol/PhosphoEnolPyruvate"></port>
+        <port name="port" index="P_SM_PRD1" connector="ancestor::Cytoplasm/Cytosol/Pyruvate"></port>
+      </PyruvateKinase>
+      <PyruvateDecarboxylase id="20" implName="org.primordion.cellontro.app.XhCell"></PyruvateDecarboxylase>
+      <LactateDehydrogenase id="21" implName="org.primordion.cellontro.app.XhCell"></LactateDehydrogenase>
+      <AlcoholDehydrogenase id="22" implName="org.primordion.cellontro.app.XhCell"></AlcoholDehydrogenase>
+      <PyruvateCarboxylase id="23" implName="org.primordion.cellontro.app.XhCell"></PyruvateCarboxylase>
+      <PhosphoenolPyruvateCarboxykinase id="24" implName="org.primordion.cellontro.app.XhCell"></PhosphoenolPyruvateCarboxykinase>
+      <Fructose_1x6_bisphosphatase id="25" implName="org.primordion.cellontro.app.XhCell"></Fructose_1x6_bisphosphatase>
+      <Glucose_6_phosphatase id="26" implName="org.primordion.cellontro.app.XhCell"></Glucose_6_phosphatase>
+    </GlycolysisEnzyme>
+    <TcaEnzyme id="27" implName="org.primordion.cellontro.app.XhCell">
+      <PyruvateDehydrogenase id="28" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+        <port name="port" index="P_SM_SUB1" connector="ancestor::Matrix/Matrixsol/Pyruvate"></port>
+        <port name="port" index="P_SM_PRD1" connector="ancestor::Matrix/Matrixsol/AcetylCoA"></port>
+      </PyruvateDehydrogenase>
+      <CitrateSynthase id="29" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+        <port name="port" index="P_SM_SUB1" connector="ancestor::Matrix/Matrixsol/AcetylCoA"></port>
+        <port name="port" index="P_SM_SUB2" connector="ancestor::Matrix/Matrixsol/Oxaloacetate"></port>
+        <port name="port" index="P_SM_PRD1" connector="ancestor::Matrix/Matrixsol/Citrate"></port>
+      </CitrateSynthase>
+      <Aconitase id="30" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+        <port name="port" index="P_SM_SUB1" connector="ancestor::Matrix/Matrixsol/Citrate"></port>
+        <port name="port" index="P_SM_PRD1" connector="ancestor::Matrix/Matrixsol/Isocitrate"></port>
+      </Aconitase>
+      <IsocitrateDehydrogenase id="31" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+        <port name="port" index="P_SM_SUB1" connector="ancestor::Matrix/Matrixsol/Isocitrate"></port>
+        <port name="port" index="P_SM_PRD1" connector="ancestor::Matrix/Matrixsol/A_Ketoglutarate"></port>
+      </IsocitrateDehydrogenase>
+      <A_KetoglutarateDehydrogenase id="32" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+        <port name="port" index="P_SM_SUB1" connector="ancestor::Matrix/Matrixsol/A_Ketoglutarate"></port>
+        <port name="port" index="P_SM_PRD1" connector="ancestor::Matrix/Matrixsol/SuccinylCoa"></port>
+      </A_KetoglutarateDehydrogenase>
+      <SuccinylCoASynthetase id="33" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+        <port name="port" index="P_SM_SUB1" connector="ancestor::Matrix/Matrixsol/SuccinylCoa"></port>
+        <port name="port" index="P_SM_PRD1" connector="ancestor::Matrix/Matrixsol/Succinate"></port>
+      </SuccinylCoASynthetase>
+      <SuccinateDehydrogenase id="34" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+        <port name="port" index="P_SM_SUB1" connector="ancestor::Matrix/Matrixsol/Succinate"></port>
+        <port name="port" index="P_SM_PRD1" connector="ancestor::Matrix/Matrixsol/Fumarate"></port>
+      </SuccinateDehydrogenase>
+      <FumarateHydratase id="35" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+        <port name="port" index="P_SM_SUB1" connector="ancestor::Matrix/Matrixsol/Fumarate"></port>
+        <port name="port" index="P_SM_PRD1" connector="ancestor::Matrix/Matrixsol/Malate"></port>
+      </FumarateHydratase>
+      <MalateDehydrogenase id="36" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+        <port name="port" index="P_SM_SUB1" connector="ancestor::Matrix/Matrixsol/Malate"></port>
+        <port name="port" index="P_SM_PRD1" connector="ancestor::Matrix/Matrixsol/Oxaloacetate"></port>
+      </MalateDehydrogenase>
+    </TcaEnzyme>
+    <RcsEnzyme id="37" implName="org.primordion.cellontro.app.XhCell">
+      <GPase id="38" implName="org.primordion.cellontro.app.XhCell"></GPase>
+      <PKinase id="39" implName="org.primordion.cellontro.app.XhCell"></PKinase>
+      <PPhosphatase id="40" implName="org.primordion.cellontro.app.XhCell"></PPhosphatase>
+    </RcsEnzyme>
+  </Enzyme>
+  <GPaseSystem id="41" implName="org.primordion.cellontro.app.XhCell"></GPaseSystem>
+  <EukaryoticCell id="42" implName="org.primordion.cellontro.app.XhCell">
+    <AstrocyteCellBody id="43" implName="org.primordion.cellontro.app.XhCell"></AstrocyteCellBody>
+    <Erythrocyte id="44" implName="org.primordion.cellontro.app.XhCell"></Erythrocyte>
+    <MucosalCell id="45" implName="org.primordion.cellontro.app.XhCell"></MucosalCell>
+    <MuscleCellBody id="46" implName="org.primordion.cellontro.app.XhCell"></MuscleCellBody>
+    <NeuronCellBody id="47" implName="org.primordion.cellontro.app.XhCell"></NeuronCellBody>
+  </EukaryoticCell>
+  <LipidBilayer id="48" implName="org.primordion.cellontro.app.XhCell">
+    <AxonBilayer id="49" implName="org.primordion.cellontro.app.XhCell"></AxonBilayer>
+    <CellBilayer id="50" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+      <port name="port" index="P_SM_EXT1" connector="ancestor::ExtraCellularSpace/ExtraCellularSolution/Glucose"></port>
+      <port name="port" index="P_SM_INT1" connector="ancestor::EukaryoticCell/Cytoplasm/Cytosol/Glucose"></port>
+      <port name="port" index="P_SM_EXT2" connector="ancestor::ExtraCellularSpace/ExtraCellularSolution/Water"></port>
+      <port name="port" index="P_SM_INT2" connector="ancestor::EukaryoticCell/Cytoplasm/Cytosol/Water"></port>
+    </CellBilayer>
+    <DendriteBilayer id="51" implName="org.primordion.cellontro.app.XhCell"></DendriteBilayer>
+    <EndosomeBilayer id="52" implName="org.primordion.cellontro.app.XhCell"></EndosomeBilayer>
+    <ErBilayer id="53" implName="org.primordion.cellontro.app.XhCell"></ErBilayer>
+    <GolgiBilayer id="54" implName="org.primordion.cellontro.app.XhCell"></GolgiBilayer>
+    <MitochondrialInnerBilayer id="55" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+      <port name="port" index="P_SM_EXT1" connector="ancestor::MitochondrialDualMembrane/descendant::MitochondrialIntermembranesol/Water"></port>
+      <port name="port" index="P_SM_INT1" connector="ancestor::Mitochondrion/Matrix/Matrixsol/Water"></port>
+    </MitochondrialInnerBilayer>
+    <MitochondrialOuterBilayer id="56" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+      <port name="port" index="P_SM_EXT1" connector="ancestor::Cytoplasm/Cytosol/Pyruvate"></port>
+      <port name="port" index="P_SM_INT1" connector="ancestor::MitochondrialDualMembrane/descendant::MitochondrialIntermembranesol/Pyruvate"></port>
+    </MitochondrialOuterBilayer>
+    <NuclearInnerBilayer id="57" implName="org.primordion.cellontro.app.XhCell"></NuclearInnerBilayer>
+    <NuclearOuterBilayer id="58" implName="org.primordion.cellontro.app.XhCell"></NuclearOuterBilayer>
+    <SynapticVesicleBilayer id="59" implName="org.primordion.cellontro.app.XhCell"></SynapticVesicleBilayer>
+    <TerminalButtonBilayer id="60" implName="org.primordion.cellontro.app.XhCell"></TerminalButtonBilayer>
+  </LipidBilayer>
+  <LipidDisintegration id="61" implName="org.primordion.cellontro.app.XhCell"></LipidDisintegration>
+  <Membrane id="62" implName="org.primordion.cellontro.app.XhCell">
+    <AxonMembrane id="63" implName="org.primordion.cellontro.app.XhCell"></AxonMembrane>
+    <CellMembrane id="64" implName="org.primordion.cellontro.app.XhCell">
+      <MucosalCellMembrane id="65" implName="org.primordion.cellontro.app.XhCell"></MucosalCellMembrane>
+    </CellMembrane>
+    <DendriteMembrane id="66" implName="org.primordion.cellontro.app.XhCell"></DendriteMembrane>
+    <EndosomeMembrane id="67" implName="org.primordion.cellontro.app.XhCell"></EndosomeMembrane>
+    <ErMembrane id="68" implName="org.primordion.cellontro.app.XhCell"></ErMembrane>
+    <GolgiMembrane id="69" implName="org.primordion.cellontro.app.XhCell"></GolgiMembrane>
+    <MitochondrialInnerMembrane id="70" implName="org.primordion.cellontro.app.XhCell"></MitochondrialInnerMembrane>
+    <MitochondrialOuterMembrane id="71" implName="org.primordion.cellontro.app.XhCell"></MitochondrialOuterMembrane>
+    <NuclearInnerMembrane id="72" implName="org.primordion.cellontro.app.XhCell"></NuclearInnerMembrane>
+    <NuclearOuterMembrane id="73" implName="org.primordion.cellontro.app.XhCell"></NuclearOuterMembrane>
+    <SynapticVesicleMembrane id="74" implName="org.primordion.cellontro.app.XhCell"></SynapticVesicleMembrane>
+    <TerminalButtonMembrane id="75" implName="org.primordion.cellontro.app.XhCell"></TerminalButtonMembrane>
+  </Membrane>
+  <MitochondrialDualMembrane id="76" implName="org.primordion.cellontro.app.XhCell"></MitochondrialDualMembrane>
+  <Mitochondrion id="77" implName="org.primordion.cellontro.app.XhCell"></Mitochondrion>
+  <Nucleus id="78" implName="org.primordion.cellontro.app.XhCell"></Nucleus>
+  <Polysaccharide id="79" implName="org.primordion.cellontro.app.XhCell">
+    <Glycogen id="80" implName="org.primordion.cellontro.app.XhCell"></Glycogen>
+  </Polysaccharide>
+  <SmallMolecule id="81" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell">
+    <Glucose id="82" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Glucose>
+    <Sucrose id="83" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Sucrose>
+    <CarbonDioxide id="84" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></CarbonDioxide>
+    <Oxygen id="85" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Oxygen>
+    <Solvent id="86" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell">
+      <Water id="87" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Water>
+    </Solvent>
+    <Ion id="88" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell">
+      <H id="89" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></H>
+      <Ca id="90" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Ca>
+      <K id="91" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></K>
+      <Na id="92" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Na>
+    </Ion>
+    <Pyruvate id="93" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Pyruvate>
+    <Acetate id="94" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Acetate>
+    <Choline id="95" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Choline>
+    <Neurotransmitter id="96" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell">
+      <Glutamate id="97" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Glutamate>
+    </Neurotransmitter>
+    <DihydroxyacetonePhosphate id="98" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></DihydroxyacetonePhosphate>
+    <Fructose_1x6_Biphosphate id="99" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Fructose_1x6_Biphosphate>
+    <Fructose_2x6_Biphosphate id="100" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Fructose_2x6_Biphosphate>
+    <Fructose_6_Phosphate id="101" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Fructose_6_Phosphate>
+    <Galactose_1_Phosphate id="102" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Galactose_1_Phosphate>
+    <Glucose_1_Phosphate id="103" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Glucose_1_Phosphate>
+    <Glucose_6_Phosphate id="104" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Glucose_6_Phosphate>
+    <Glyceraldehyde_3_Phosphate id="105" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Glyceraldehyde_3_Phosphate>
+    <GlycerolPhosphate id="106" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></GlycerolPhosphate>
+    <Mannose_6_Phosphate id="107" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Mannose_6_Phosphate>
+    <PhosphoEnolPyruvate id="108" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></PhosphoEnolPyruvate>
+    <UDP_Galactose id="109" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></UDP_Galactose>
+    <UDP_Glucose id="110" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></UDP_Glucose>
+    <X1x3_BisphosphoGlycerate id="111" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></X1x3_BisphosphoGlycerate>
+    <X2_PhosphoGlycerate id="112" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></X2_PhosphoGlycerate>
+    <X3_PhosphoGlycerate id="113" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></X3_PhosphoGlycerate>
+    <A_Ketoglutarate id="114" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></A_Ketoglutarate>
+    <AcetylCoA id="115" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></AcetylCoA>
+    <Citrate id="116" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Citrate>
+    <Fumarate id="117" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Fumarate>
+    <Isocitrate id="118" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Isocitrate>
+    <Malate id="119" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Malate>
+    <Oxaloacetate id="120" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Oxaloacetate>
+    <SuccinylCoa id="121" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></SuccinylCoa>
+    <Succinate id="122" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Succinate>
+    <Ethanolamine id="123" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Ethanolamine>
+    <Phosphatidic_Acid id="124" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Phosphatidic_Acid>
+    <Lipid id="125" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell">
+      <PE_InVicinity id="126" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></PE_InVicinity>
+      <Phosphatidyl_Ethanolamine id="127" xhType="XhtypePurePassiveObject" implName="org.primordion.cellontro.app.XhCell"></Phosphatidyl_Ethanolamine>
+    </Lipid>
+  </SmallMolecule>
+  <Solution id="128" implName="org.primordion.cellontro.app.XhCell">
+    <CellularSolution id="129" implName="org.primordion.cellontro.app.XhCell">
+      <Cytosol id="130" implName="org.primordion.cellontro.app.XhCell"></Cytosol>
+      <EndosomeFluid id="131" implName="org.primordion.cellontro.app.XhCell"></EndosomeFluid>
+      <ErFluid id="132" implName="org.primordion.cellontro.app.XhCell"></ErFluid>
+      <ExtraCellularSolution id="133" implName="org.primordion.cellontro.app.XhCell"></ExtraCellularSolution>
+      <GolgiFluid id="134" implName="org.primordion.cellontro.app.XhCell"></GolgiFluid>
+      <Matrixsol id="135" implName="org.primordion.cellontro.app.XhCell"></Matrixsol>
+      <MitochondrialIntermembranesol id="136" implName="org.primordion.cellontro.app.XhCell"></MitochondrialIntermembranesol>
+      <Nucleosol id="137" implName="org.primordion.cellontro.app.XhCell"></Nucleosol>
+      <SynapticCleftFluid id="138" implName="org.primordion.cellontro.app.XhCell"></SynapticCleftFluid>
+      <SynapticVesicleFluid id="139" implName="org.primordion.cellontro.app.XhCell"></SynapticVesicleFluid>
+      <TerminalButtonFluid id="140" implName="org.primordion.cellontro.app.XhCell"></TerminalButtonFluid>
+    </CellularSolution>
+    <GaseousSolution id="141" implName="org.primordion.cellontro.app.XhCell"></GaseousSolution>
+  </Solution>
+  <TransportProtein id="142" implName="org.primordion.cellontro.app.XhCell">
+    <PyruvateTransporter id="143" xhType="XhtypePureActiveObject" implName="org.primordion.cellontro.app.XhCell">
+      <port name="port" index="P_SM_EXT1" connector="ancestor::MitochondrialDualMembrane/descendant::MitochondrialIntermembranesol/Pyruvate"></port>
+      <port name="port" index="P_SM_INT1" connector="ancestor::Mitochondrion/Matrix/Matrixsol/Pyruvate"></port>
+    </PyruvateTransporter>
+    <SucroseTransporter id="144" implName="org.primordion.cellontro.app.XhCell"></SucroseTransporter>
+  </TransportProtein>
+  <BloodVessel id="145" implName="org.primordion.cellontro.app.XhCell">
+    <Artery id="146" implName="org.primordion.cellontro.app.XhCell">
+      <SpinalArtery id="147" implName="org.primordion.cellontro.app.XhCell"></SpinalArtery>
+    </Artery>
+    <Capillary id="148" implName="org.primordion.cellontro.app.XhCell"></Capillary>
+    <Vein id="149" implName="org.primordion.cellontro.app.XhCell">
+      <SpinalVein id="150" implName="org.primordion.cellontro.app.XhCell"></SpinalVein>
+    </Vein>
+  </BloodVessel>
+  <Astrocyte id="151" implName="org.primordion.cellontro.app.XhCell"></Astrocyte>
+  <Atmosphere id="152" implName="org.primordion.cellontro.app.XhCell"></Atmosphere>
+  <AttributeMp id="153" implName="org.primordion.cellontro.app.XhCell">
+    <MembranePotential id="154" implName="org.primordion.cellontro.app.XhCell"></MembranePotential>
+  </AttributeMp>
+  <Axon id="155" implName="org.primordion.cellontro.app.XhCell"></Axon>
+  <AxonHillock id="156" implName="org.primordion.cellontro.app.XhCell"></AxonHillock>
+  <AxonSegment id="157" implName="org.primordion.cellontro.app.XhCell"></AxonSegment>
+  <BodyOfWater id="158" implName="org.primordion.cellontro.app.XhCell"></BodyOfWater>
+  <NervousSystemEntity id="159" implName="org.primordion.cellontro.app.XhCell">
+    <Brain id="160" implName="org.primordion.cellontro.app.XhCell"></Brain>
+    <CentralNervousSystem id="161" implName="org.primordion.cellontro.app.XhCell"></CentralNervousSystem>
+    <CerebralCortex id="162" implName="org.primordion.cellontro.app.XhCell"></CerebralCortex>
+    <Cerebrum id="163" implName="org.primordion.cellontro.app.XhCell"></Cerebrum>
+    <Diencephalon id="164" implName="org.primordion.cellontro.app.XhCell"></Diencephalon>
+    <DorsalHornLeft id="165" implName="org.primordion.cellontro.app.XhCell"></DorsalHornLeft>
+    <DorsalHornRight id="166" implName="org.primordion.cellontro.app.XhCell"></DorsalHornRight>
+    <DorsalRootGanglion id="167" implName="org.primordion.cellontro.app.XhCell"></DorsalRootGanglion>
+    <ForeBrain id="168" implName="org.primordion.cellontro.app.XhCell"></ForeBrain>
+    <HindBrain id="169" implName="org.primordion.cellontro.app.XhCell"></HindBrain>
+    <HypoThalamus id="170" implName="org.primordion.cellontro.app.XhCell"></HypoThalamus>
+    <LateralGeniculateNucleus id="171" implName="org.primordion.cellontro.app.XhCell"></LateralGeniculateNucleus>
+    <MidBrain id="172" implName="org.primordion.cellontro.app.XhCell"></MidBrain>
+    <MotorCortex id="173" implName="org.primordion.cellontro.app.XhCell"></MotorCortex>
+    <PeripheralNervousSystem id="174" implName="org.primordion.cellontro.app.XhCell"></PeripheralNervousSystem>
+    <PrimaryVisualCortex id="175" implName="org.primordion.cellontro.app.XhCell"></PrimaryVisualCortex>
+    <Retina id="176" implName="org.primordion.cellontro.app.XhCell"></Retina>
+    <RetinaConesAndRods id="177" implName="org.primordion.cellontro.app.XhCell"></RetinaConesAndRods>
+    <SpinalCord id="178" implName="org.primordion.cellontro.app.XhCell"></SpinalCord>
+    <SpinalCordRegion id="179" implName="org.primordion.cellontro.app.XhCell">
+      <SpinalCordCervicalRegion id="180" implName="org.primordion.cellontro.app.XhCell"></SpinalCordCervicalRegion>
+      <SpinalCordCoccygealRegion id="181" implName="org.primordion.cellontro.app.XhCell"></SpinalCordCoccygealRegion>
+      <SpinalCordLumbarRegion id="182" implName="org.primordion.cellontro.app.XhCell"></SpinalCordLumbarRegion>
+      <SpinalCordSacralRegion id="183" implName="org.primordion.cellontro.app.XhCell"></SpinalCordSacralRegion>
+      <SpinalCordThoracicRegion id="184" implName="org.primordion.cellontro.app.XhCell"></SpinalCordThoracicRegion>
+    </SpinalCordRegion>
+    <Thalamus id="185" implName="org.primordion.cellontro.app.XhCell"></Thalamus>
+    <VentralHornLeft id="186" implName="org.primordion.cellontro.app.XhCell"></VentralHornLeft>
+    <VentralHornRight id="187" implName="org.primordion.cellontro.app.XhCell"></VentralHornRight>
+  </NervousSystemEntity>
+  <CirculatorySystem id="188" implName="org.primordion.cellontro.app.XhCell"></CirculatorySystem>
+  <Colon id="189" implName="org.primordion.cellontro.app.XhCell"></Colon>
+  <TranscriptionFactorR id="190" implName="org.primordion.cellontro.app.XhCell">
+    <Ctf id="191" implName="org.primordion.cellontro.app.XhCell"></Ctf>
+    <Sp1 id="192" implName="org.primordion.cellontro.app.XhCell"></Sp1>
+  </TranscriptionFactorR>
+  <Dendrite id="193" implName="org.primordion.cellontro.app.XhCell"></Dendrite>
+  <Dendrites id="194" implName="org.primordion.cellontro.app.XhCell"></Dendrites>
+  <DigestedFood id="195" implName="org.primordion.cellontro.app.XhCell"></DigestedFood>
+  <DigestiveSystem id="196" implName="org.primordion.cellontro.app.XhCell"></DigestiveSystem>
+  <Dna id="197" implName="org.primordion.cellontro.app.XhCell"></Dna>
+  <CelestialBody id="198" implName="org.primordion.cellontro.app.XhCell">
+    <Earth id="199" implName="org.primordion.cellontro.app.XhCell"></Earth>
+    <Sun id="200" implName="org.primordion.cellontro.app.XhCell"></Sun>
+  </CelestialBody>
+  <EndoplasmicReticulum id="201" implName="org.primordion.cellontro.app.XhCell">
+    <RoughEr id="202" implName="org.primordion.cellontro.app.XhCell"></RoughEr>
+    <SmoothEr id="203" implName="org.primordion.cellontro.app.XhCell"></SmoothEr>
+  </EndoplasmicReticulum>
+  <Endosome id="204" implName="org.primordion.cellontro.app.XhCell"></Endosome>
+  <EnclosedSpace id="205" implName="org.primordion.cellontro.app.XhCell">
+    <CellularSpace id="206" implName="org.primordion.cellontro.app.XhCell">
+      <CisternalSpace id="207" implName="org.primordion.cellontro.app.XhCell"></CisternalSpace>
+      <Cytoplasm id="208" implName="org.primordion.cellontro.app.XhCell"></Cytoplasm>
+      <EndosomeSpace id="209" implName="org.primordion.cellontro.app.XhCell"></EndosomeSpace>
+      <GolgiSpace id="210" implName="org.primordion.cellontro.app.XhCell"></GolgiSpace>
+      <Matrix id="211" implName="org.primordion.cellontro.app.XhCell"></Matrix>
+      <MitochondrialIntermembraneSpace id="212" implName="org.primordion.cellontro.app.XhCell"></MitochondrialIntermembraneSpace>
+      <Nucleoplasm id="213" implName="org.primordion.cellontro.app.XhCell"></Nucleoplasm>
+      <SynapticVesicleSpace id="214" implName="org.primordion.cellontro.app.XhCell"></SynapticVesicleSpace>
+      <TerminalButtonPlasm id="215" implName="org.primordion.cellontro.app.XhCell"></TerminalButtonPlasm>
+    </CellularSpace>
+    <SynapticCleft id="216" implName="org.primordion.cellontro.app.XhCell"></SynapticCleft>
+    <BloodPlasma id="217" implName="org.primordion.cellontro.app.XhCell"></BloodPlasma>
+    <BoneMarrow id="218" implName="org.primordion.cellontro.app.XhCell"></BoneMarrow>
+    <ExtraCellularSpace id="219" implName="org.primordion.cellontro.app.XhCell"></ExtraCellularSpace>
+  </EnclosedSpace>
+  <Esophagus id="220" implName="org.primordion.cellontro.app.XhCell"></Esophagus>
+  <Eye id="221" implName="org.primordion.cellontro.app.XhCell"></Eye>
+  <Fibril id="222" implName="org.primordion.cellontro.app.XhCell"></Fibril>
+  <Food id="223" implName="org.primordion.cellontro.app.XhCell"></Food>
+  <Sensor id="224" implName="org.primordion.cellontro.app.XhCell">
+    <FreeNerveEnding id="225" implName="org.primordion.cellontro.app.XhCell"></FreeNerveEnding>
+    <MechanoReceptor id="226" implName="org.primordion.cellontro.app.XhCell"></MechanoReceptor>
+    <PhotoReceptor id="227" implName="org.primordion.cellontro.app.XhCell">
+      <ConeOuterSegment id="228" implName="org.primordion.cellontro.app.XhCell"></ConeOuterSegment>
+    </PhotoReceptor>
+  </Sensor>
+  <Gaia id="229" implName="org.primordion.cellontro.app.XhCell">
+    <SimpleEcology id="230" implName="org.primordion.cellontro.app.XhCell"></SimpleEcology>
+    <SingleCell id="231" implName="org.primordion.cellontro.app.XhCell"></SingleCell>
+  </Gaia>
+  <GolgiComplex id="232" implName="org.primordion.cellontro.app.XhCell"></GolgiComplex>
+  <GolgiSaccule id="233" implName="org.primordion.cellontro.app.XhCell"></GolgiSaccule>
+  <Granule id="234" implName="org.primordion.cellontro.app.XhCell"></Granule>
+  <Heart id="235" implName="org.primordion.cellontro.app.XhCell"></Heart>
+  <Animal id="236" implName="org.primordion.cellontro.app.XhCell">
+    <HumanBeing id="237" implName="org.primordion.cellontro.app.XhCell"></HumanBeing>
+  </Animal>
+  <Land id="238" implName="org.primordion.cellontro.app.XhCell"></Land>
+  <LargeIntestine id="239" implName="org.primordion.cellontro.app.XhCell"></LargeIntestine>
+  <Atrium id="240" implName="org.primordion.cellontro.app.XhCell">
+    <LeftAtrium id="241" implName="org.primordion.cellontro.app.XhCell"></LeftAtrium>
+    <RightAtrium id="242" implName="org.primordion.cellontro.app.XhCell"></RightAtrium>
+  </Atrium>
+  <Ventricle id="243" implName="org.primordion.cellontro.app.XhCell">
+    <LeftVentricle id="244" implName="org.primordion.cellontro.app.XhCell"></LeftVentricle>
+    <RightVentricle id="245" implName="org.primordion.cellontro.app.XhCell"></RightVentricle>
+  </Ventricle>
+  <Plant id="246" implName="org.primordion.cellontro.app.XhCell">
+    <Lettuce id="247" implName="org.primordion.cellontro.app.XhCell"></Lettuce>
+  </Plant>
+  <Lung id="248" implName="org.primordion.cellontro.app.XhCell"></Lung>
+  <MRna id="249" implName="org.primordion.cellontro.app.XhCell"></MRna>
+  <MotorEndPlate id="250" implName="org.primordion.cellontro.app.XhCell"></MotorEndPlate>
+  <Mouth id="251" implName="org.primordion.cellontro.app.XhCell"></Mouth>
+  <Muscle id="252" implName="org.primordion.cellontro.app.XhCell"></Muscle>
+  <MuscleFiber id="253" implName="org.primordion.cellontro.app.XhCell"></MuscleFiber>
+  <NervousSystem id="254" implName="org.primordion.cellontro.app.XhCell"></NervousSystem>
+  <Neuron id="255" implName="org.primordion.cellontro.app.XhCell">
+    <CentralNeuron id="256" implName="org.primordion.cellontro.app.XhCell">
+      <AfferentCentralNeuron id="257" implName="org.primordion.cellontro.app.XhCell">
+        <BipolarCell id="258" implName="org.primordion.cellontro.app.XhCell"></BipolarCell>
+        <GanglionCell id="259" implName="org.primordion.cellontro.app.XhCell"></GanglionCell>
+      </AfferentCentralNeuron>
+      <EfferentCentralNeuron id="260" implName="org.primordion.cellontro.app.XhCell"></EfferentCentralNeuron>
+      <InterNeuron id="261" implName="org.primordion.cellontro.app.XhCell">
+        <SpinalInterNeuron id="262" implName="org.primordion.cellontro.app.XhCell"></SpinalInterNeuron>
+      </InterNeuron>
+    </CentralNeuron>
+    <MotorNeuron id="263" implName="org.primordion.cellontro.app.XhCell"></MotorNeuron>
+    <SensoryReceptorNeuron id="264" implName="org.primordion.cellontro.app.XhCell">
+      <FreeNerveEndingNeuron id="265" implName="org.primordion.cellontro.app.XhCell"></FreeNerveEndingNeuron>
+      <MechanoReceptorNeuron id="266" implName="org.primordion.cellontro.app.XhCell"></MechanoReceptorNeuron>
+      <PhotoReceptorNeuron id="267" implName="org.primordion.cellontro.app.XhCell">
+        <Cone id="268" implName="org.primordion.cellontro.app.XhCell"></Cone>
+        <Rod id="269" implName="org.primordion.cellontro.app.XhCell"></Rod>
+      </PhotoReceptorNeuron>
+    </SensoryReceptorNeuron>
+  </Neuron>
+  <NeuronCapillaryConnector id="270" implName="org.primordion.cellontro.app.XhCell"></NeuronCapillaryConnector>
+  <NeuronCapillaryConnectors id="271" implName="org.primordion.cellontro.app.XhCell"></NeuronCapillaryConnectors>
+  <LgNeuroreceptor id="272" implName="org.primordion.cellontro.app.XhCell">
+    <NmdaReceptor id="273" implName="org.primordion.cellontro.app.XhCell"></NmdaReceptor>
+  </LgNeuroreceptor>
+  <NuclearEnvelope id="274" implName="org.primordion.cellontro.app.XhCell"></NuclearEnvelope>
+  <NuclearLamina id="275" implName="org.primordion.cellontro.app.XhCell"></NuclearLamina>
+  <NuclearPore id="276" implName="org.primordion.cellontro.app.XhCell"></NuclearPore>
+  <NuclearPoreAqueousChannel id="277" implName="org.primordion.cellontro.app.XhCell"></NuclearPoreAqueousChannel>
+  <Nucleolus id="278" implName="org.primordion.cellontro.app.XhCell"></Nucleolus>
+  <OrganicMatter id="279" implName="org.primordion.cellontro.app.XhCell"></OrganicMatter>
+  <Rectum id="280" implName="org.primordion.cellontro.app.XhCell"></Rectum>
+  <RegulatoryComplex id="281" implName="org.primordion.cellontro.app.XhCell"></RegulatoryComplex>
+  <Ribosome id="282" implName="org.primordion.cellontro.app.XhCell"></Ribosome>
+  <RnaPolymerase id="283" implName="org.primordion.cellontro.app.XhCell">
+    <RnaPolymeraseI id="284" implName="org.primordion.cellontro.app.XhCell"></RnaPolymeraseI>
+    <RnaPolymeraseII id="285" implName="org.primordion.cellontro.app.XhCell"></RnaPolymeraseII>
+  </RnaPolymerase>
+  <Rock id="286" implName="org.primordion.cellontro.app.XhCell"></Rock>
+  <SkeletalMuscleCell id="287" implName="org.primordion.cellontro.app.XhCell"></SkeletalMuscleCell>
+  <SmallIntestine id="288" implName="org.primordion.cellontro.app.XhCell"></SmallIntestine>
+  <Soil id="289" implName="org.primordion.cellontro.app.XhCell"></Soil>
+  <SolarSystem id="290" implName="org.primordion.cellontro.app.XhCell"></SolarSystem>
+  <Stomach id="291" implName="org.primordion.cellontro.app.XhCell"></Stomach>
+  <Synapses id="292" implName="org.primordion.cellontro.app.XhCell"></Synapses>
+  <Vesicle id="293" implName="org.primordion.cellontro.app.XhCell">
+    <SynapticVesicle id="294" implName="org.primordion.cellontro.app.XhCell"></SynapticVesicle>
+  </Vesicle>
+  <VesFusionProtein id="295" implName="org.primordion.cellontro.app.XhCell">
+    <Synaptotagmin id="296" implName="org.primordion.cellontro.app.XhCell"></Synaptotagmin>
+  </VesFusionProtein>
+  <TerminalButton id="297" implName="org.primordion.cellontro.app.XhCell"></TerminalButton>
+  <TerminalButtons id="298" implName="org.primordion.cellontro.app.XhCell"></TerminalButtons>
+  <TranscriptionFactorB id="299" implName="org.primordion.cellontro.app.XhCell">
+    <TfIID id="300" implName="org.primordion.cellontro.app.XhCell"></TfIID>
+  </TranscriptionFactorB>
+  <TranscriptionFactorBPassive id="301" implName="org.primordion.cellontro.app.XhCell">
+    <TfIIB id="302" implName="org.primordion.cellontro.app.XhCell"></TfIIB>
+    <TfIIE id="303" implName="org.primordion.cellontro.app.XhCell"></TfIIE>
+    <TfIIF id="304" implName="org.primordion.cellontro.app.XhCell"></TfIIF>
+    <TfIIH id="305" implName="org.primordion.cellontro.app.XhCell"></TfIIH>
+  </TranscriptionFactorBPassive>
+  <TheArrowOfTime id="306" implName="org.primordion.cellontro.app.XhCell"></TheArrowOfTime>
+  <TranscriptionComplex id="307" implName="org.primordion.cellontro.app.XhCell">
+    <TranscriptionComplexII id="308" implName="org.primordion.cellontro.app.XhCell"></TranscriptionComplexII>
+    <TranscriptionComplexIII id="309" implName="org.primordion.cellontro.app.XhCell"></TranscriptionComplexIII>
+  </TranscriptionComplex>
+  <Transporter id="310" implName="org.primordion.cellontro.app.XhCell"></Transporter>
+  <VoltageGatedChannel id="311" implName="org.primordion.cellontro.app.XhCell">
+    <VoltageGatedCaChannel id="312" implName="org.primordion.cellontro.app.XhCell"></VoltageGatedCaChannel>
+  </VoltageGatedChannel>
+  <ACarbon id="313" implName="org.primordion.cellontro.app.XhCell"></ACarbon>
+  <AminoAcid id="314" implName="org.primordion.cellontro.app.XhCell"></AminoAcid>
+  <Ala id="315" implName="org.primordion.cellontro.app.XhCell"></Ala>
+  <Arg id="316" implName="org.primordion.cellontro.app.XhCell"></Arg>
+  <Asn id="317" implName="org.primordion.cellontro.app.XhCell"></Asn>
+  <Asp id="318" implName="org.primordion.cellontro.app.XhCell"></Asp>
+  <Cys id="319" implName="org.primordion.cellontro.app.XhCell"></Cys>
+  <Gln id="320" implName="org.primordion.cellontro.app.XhCell"></Gln>
+  <Glu id="321" implName="org.primordion.cellontro.app.XhCell"></Glu>
+  <Gly id="322" implName="org.primordion.cellontro.app.XhCell"></Gly>
+  <His id="323" implName="org.primordion.cellontro.app.XhCell"></His>
+  <Ile id="324" implName="org.primordion.cellontro.app.XhCell"></Ile>
+  <Leu id="325" implName="org.primordion.cellontro.app.XhCell"></Leu>
+  <Lys id="326" implName="org.primordion.cellontro.app.XhCell"></Lys>
+  <Met id="327" implName="org.primordion.cellontro.app.XhCell"></Met>
+  <Phe id="328" implName="org.primordion.cellontro.app.XhCell"></Phe>
+  <Pro id="329" implName="org.primordion.cellontro.app.XhCell"></Pro>
+  <Ser id="330" implName="org.primordion.cellontro.app.XhCell"></Ser>
+  <Thr id="331" implName="org.primordion.cellontro.app.XhCell"></Thr>
+  <Trp id="332" implName="org.primordion.cellontro.app.XhCell"></Trp>
+  <Tyr id="333" implName="org.primordion.cellontro.app.XhCell"></Tyr>
+  <Val id="334" implName="org.primordion.cellontro.app.XhCell"></Val>
+  <AminoAcidPalette id="335" implName="org.primordion.cellontro.app.XhCell"></AminoAcidPalette>
+  <AminoGroup id="336" implName="org.primordion.cellontro.app.XhCell"></AminoGroup>
+  <AnchorProtein id="337" implName="org.primordion.cellontro.app.XhCell"></AnchorProtein>
+  <Archebacteria id="338" implName="org.primordion.cellontro.app.XhCell"></Archebacteria>
+  <AstrocyteFoot id="339" implName="org.primordion.cellontro.app.XhCell"></AstrocyteFoot>
+  <AstrocyteFootCapillary id="340" implName="org.primordion.cellontro.app.XhCell"></AstrocyteFootCapillary>
+  <AstrocyteFootNeuron id="341" implName="org.primordion.cellontro.app.XhCell"></AstrocyteFootNeuron>
+  <AstrocyteWithInnards id="342" implName="org.primordion.cellontro.app.XhCell"></AstrocyteWithInnards>
+  <AxonSegmentSplitter id="343" implName="org.primordion.cellontro.app.XhCell"></AxonSegmentSplitter>
+  <Base id="344" implName="org.primordion.cellontro.app.XhCell"></Base>
+  <Purine id="345" implName="org.primordion.cellontro.app.XhCell"></Purine>
+  <Adenine id="346" implName="org.primordion.cellontro.app.XhCell"></Adenine>
+  <Guanine id="347" implName="org.primordion.cellontro.app.XhCell"></Guanine>
+  <Pyrimidine id="348" implName="org.primordion.cellontro.app.XhCell"></Pyrimidine>
+  <Cytosine id="349" implName="org.primordion.cellontro.app.XhCell"></Cytosine>
+  <Thymine id="350" implName="org.primordion.cellontro.app.XhCell"></Thymine>
+  <Uracil id="351" implName="org.primordion.cellontro.app.XhCell"></Uracil>
+  <BaseSugar id="352" implName="org.primordion.cellontro.app.XhCell"></BaseSugar>
+  <Deoxyribose id="353" implName="org.primordion.cellontro.app.XhCell"></Deoxyribose>
+  <Ribose id="354" implName="org.primordion.cellontro.app.XhCell"></Ribose>
+  <BovineRibonuclease id="355" implName="org.primordion.cellontro.app.XhCell"></BovineRibonuclease>
+  <BovineRibonucleaseMolecule id="356" implName="org.primordion.cellontro.app.XhCell"></BovineRibonucleaseMolecule>
+  <BovineRibonucleaseWithAaActors id="357" implName="org.primordion.cellontro.app.XhCell"></BovineRibonucleaseWithAaActors>
+  <CarboxylGroup id="358" implName="org.primordion.cellontro.app.XhCell"></CarboxylGroup>
+  <CellWall id="359" implName="org.primordion.cellontro.app.XhCell"></CellWall>
+  <Chloroplast id="360" implName="org.primordion.cellontro.app.XhCell"></Chloroplast>
+  <ChloroplastDualMembrane id="361" implName="org.primordion.cellontro.app.XhCell"></ChloroplastDualMembrane>
+  <ChloroplastIntermembraneSpace id="362" implName="org.primordion.cellontro.app.XhCell"></ChloroplastIntermembraneSpace>
+  <Cisternae id="363" implName="org.primordion.cellontro.app.XhCell"></Cisternae>
+  <ConfigurationAgent id="364" implName="org.primordion.cellontro.app.XhCell"></ConfigurationAgent>
+  <CytoSkeleton id="365" implName="org.primordion.cellontro.app.XhCell"></CytoSkeleton>
+  <DnaTest1 id="366" implName="org.primordion.cellontro.app.XhCell"></DnaTest1>
+  <Page320Kinase id="367" implName="org.primordion.cellontro.app.XhCell"></Page320Kinase>
+  <Page320Phosphatase id="368" implName="org.primordion.cellontro.app.XhCell"></Page320Phosphatase>
+  <Pfk_2 id="369" implName="org.primordion.cellontro.app.XhCell"></Pfk_2>
+  <Eubacteria id="370" implName="org.primordion.cellontro.app.XhCell"></Eubacteria>
+  <Eukaryote id="371" implName="org.primordion.cellontro.app.XhCell"></Eukaryote>
+  <Filament id="372" implName="org.primordion.cellontro.app.XhCell"></Filament>
+  <IntermediateFilament id="373" implName="org.primordion.cellontro.app.XhCell"></IntermediateFilament>
+  <MicroFilament id="374" implName="org.primordion.cellontro.app.XhCell"></MicroFilament>
+  <Glucagon id="375" implName="org.primordion.cellontro.app.XhCell"></Glucagon>
+  <Glycerol id="376" implName="org.primordion.cellontro.app.XhCell"></Glycerol>
+  <Glycolipid id="377" implName="org.primordion.cellontro.app.XhCell"></Glycolipid>
+  <Granum id="378" implName="org.primordion.cellontro.app.XhCell"></Granum>
+  <Heat id="379" implName="org.primordion.cellontro.app.XhCell"></Heat>
+  <Heme id="380" implName="org.primordion.cellontro.app.XhCell"></Heme>
+  <Hemoglobin id="381" implName="org.primordion.cellontro.app.XhCell"></Hemoglobin>
+  <HemoglobinMolecule id="382" implName="org.primordion.cellontro.app.XhCell"></HemoglobinMolecule>
+  <HydrogenAtom id="383" implName="org.primordion.cellontro.app.XhCell"></HydrogenAtom>
+  <InorganicPrecursor id="384" implName="org.primordion.cellontro.app.XhCell"></InorganicPrecursor>
+  <InternalSpace id="385" implName="org.primordion.cellontro.app.XhCell"></InternalSpace>
+  <LysosomeSpace id="386" implName="org.primordion.cellontro.app.XhCell"></LysosomeSpace>
+  <PerinuclearSpace id="387" implName="org.primordion.cellontro.app.XhCell"></PerinuclearSpace>
+  <PeroxisomeSpace id="388" implName="org.primordion.cellontro.app.XhCell"></PeroxisomeSpace>
+  <SecretoryVesicleSpace id="389" implName="org.primordion.cellontro.app.XhCell"></SecretoryVesicleSpace>
+  <AmpaKainateReceptor id="390" implName="org.primordion.cellontro.app.XhCell"></AmpaKainateReceptor>
+  <GabaAReceptor id="391" implName="org.primordion.cellontro.app.XhCell"></GabaAReceptor>
+  <NicotinicAChReceptor id="392" implName="org.primordion.cellontro.app.XhCell"></NicotinicAChReceptor>
+  <ChloroplastBilayer id="393" implName="org.primordion.cellontro.app.XhCell"></ChloroplastBilayer>
+  <LysosomeBilayer id="394" implName="org.primordion.cellontro.app.XhCell"></LysosomeBilayer>
+  <PeroxisomeBilayer id="395" implName="org.primordion.cellontro.app.XhCell"></PeroxisomeBilayer>
+  <SecretoryVesicleBilayer id="396" implName="org.primordion.cellontro.app.XhCell"></SecretoryVesicleBilayer>
+  <VacuoleBilayer id="397" implName="org.primordion.cellontro.app.XhCell"></VacuoleBilayer>
+  <LipidLayer id="398" implName="org.primordion.cellontro.app.XhCell"></LipidLayer>
+  <LipidNonPolarTail id="399" implName="org.primordion.cellontro.app.XhCell"></LipidNonPolarTail>
+  <LipidPolarHead id="400" implName="org.primordion.cellontro.app.XhCell"></LipidPolarHead>
+  <Lysosome id="401" implName="org.primordion.cellontro.app.XhCell"></Lysosome>
+  <ChloroplastMembrane id="402" implName="org.primordion.cellontro.app.XhCell"></ChloroplastMembrane>
+  <LysosomeMembrane id="403" implName="org.primordion.cellontro.app.XhCell"></LysosomeMembrane>
+  <PeroxisomeMembrane id="404" implName="org.primordion.cellontro.app.XhCell"></PeroxisomeMembrane>
+  <SecretoryVesicleMembrane id="405" implName="org.primordion.cellontro.app.XhCell"></SecretoryVesicleMembrane>
+  <VacuoleMembrane id="406" implName="org.primordion.cellontro.app.XhCell"></VacuoleMembrane>
+  <MicroTubule id="407" implName="org.primordion.cellontro.app.XhCell"></MicroTubule>
+  <MRnaTest1 id="408" implName="org.primordion.cellontro.app.XhCell"></MRnaTest1>
+  <MyelinCell id="409" implName="org.primordion.cellontro.app.XhCell"></MyelinCell>
+  <Oligodendrocyte id="410" implName="org.primordion.cellontro.app.XhCell"></Oligodendrocyte>
+  <SchwannCell id="411" implName="org.primordion.cellontro.app.XhCell"></SchwannCell>
+  <CeliacGanglion id="412" implName="org.primordion.cellontro.app.XhCell"></CeliacGanglion>
+  <Cerebellum id="413" implName="org.primordion.cellontro.app.XhCell"></Cerebellum>
+  <InferiorMesentericGanglion id="414" implName="org.primordion.cellontro.app.XhCell"></InferiorMesentericGanglion>
+  <Medulla id="415" implName="org.primordion.cellontro.app.XhCell"></Medulla>
+  <ParasymOrganGanglion id="416" implName="org.primordion.cellontro.app.XhCell"></ParasymOrganGanglion>
+  <Pons id="417" implName="org.primordion.cellontro.app.XhCell"></Pons>
+  <SympatheticChain id="418" implName="org.primordion.cellontro.app.XhCell"></SympatheticChain>
+  <SympatheticChainGanglion id="419" implName="org.primordion.cellontro.app.XhCell"></SympatheticChainGanglion>
+  <VentralHornParasym id="420" implName="org.primordion.cellontro.app.XhCell"></VentralHornParasym>
+  <VentralHornSym id="421" implName="org.primordion.cellontro.app.XhCell"></VentralHornSym>
+  <NervousSystemModel id="422" implName="org.primordion.cellontro.app.XhCell"></NervousSystemModel>
+  <MeissnerCorpuscleNeuron id="423" implName="org.primordion.cellontro.app.XhCell"></MeissnerCorpuscleNeuron>
+  <MerkelsDiskNeuron id="424" implName="org.primordion.cellontro.app.XhCell"></MerkelsDiskNeuron>
+  <MuscleSpindleNeuron id="425" implName="org.primordion.cellontro.app.XhCell"></MuscleSpindleNeuron>
+  <PacinianCorpuscleNeuron id="426" implName="org.primordion.cellontro.app.XhCell"></PacinianCorpuscleNeuron>
+  <RuffinisCorpuscleNeuron id="427" implName="org.primordion.cellontro.app.XhCell"></RuffinisCorpuscleNeuron>
+  <NeuronSystem1 id="428" implName="org.primordion.cellontro.app.XhCell"></NeuronSystem1>
+  <Nucleoid id="429" implName="org.primordion.cellontro.app.XhCell"></Nucleoid>
+  <Nucleotide id="430" implName="org.primordion.cellontro.app.XhCell"></Nucleotide>
+  <DnaNucleotide id="431" implName="org.primordion.cellontro.app.XhCell"></DnaNucleotide>
+  <DAmp id="432" implName="org.primordion.cellontro.app.XhCell"></DAmp>
+  <DCmp id="433" implName="org.primordion.cellontro.app.XhCell"></DCmp>
+  <DGmp id="434" implName="org.primordion.cellontro.app.XhCell"></DGmp>
+  <DTmp id="435" implName="org.primordion.cellontro.app.XhCell"></DTmp>
+  <RnaNucleotide id="436" implName="org.primordion.cellontro.app.XhCell"></RnaNucleotide>
+  <Amp id="437" implName="org.primordion.cellontro.app.XhCell"></Amp>
+  <Cmp id="438" implName="org.primordion.cellontro.app.XhCell"></Cmp>
+  <Gmp id="439" implName="org.primordion.cellontro.app.XhCell"></Gmp>
+  <Ump id="440" implName="org.primordion.cellontro.app.XhCell"></Ump>
+  <Palmitate id="441" implName="org.primordion.cellontro.app.XhCell"></Palmitate>
+  <Peroxisome id="442" implName="org.primordion.cellontro.app.XhCell"></Peroxisome>
+  <PhosphateGroup id="443" implName="org.primordion.cellontro.app.XhCell"></PhosphateGroup>
+  <Phospholipid id="444" implName="org.primordion.cellontro.app.XhCell"></Phospholipid>
+  <variousPhospholipidSubclasses id="445" implName="org.primordion.cellontro.app.XhCell"></variousPhospholipidSubclasses>
+  <PolyPeptide id="446" implName="org.primordion.cellontro.app.XhCell"></PolyPeptide>
+  <BovineRibonucleasePP id="447" implName="org.primordion.cellontro.app.XhCell"></BovineRibonucleasePP>
+  <HemoglobinPPa id="448" implName="org.primordion.cellontro.app.XhCell"></HemoglobinPPa>
+  <HemoglobinPPb id="449" implName="org.primordion.cellontro.app.XhCell"></HemoglobinPPb>
+  <Prion id="450" implName="org.primordion.cellontro.app.XhCell"></Prion>
+  <Prokaryote id="451" implName="org.primordion.cellontro.app.XhCell"></Prokaryote>
+  <ProkaryoticCell id="452" implName="org.primordion.cellontro.app.XhCell"></ProkaryoticCell>
+  <RGroup id="453" implName="org.primordion.cellontro.app.XhCell"></RGroup>
+  <RgAla id="454" implName="org.primordion.cellontro.app.XhCell"></RgAla>
+  <RgArg id="455" implName="org.primordion.cellontro.app.XhCell"></RgArg>
+  <RgAsn id="456" implName="org.primordion.cellontro.app.XhCell"></RgAsn>
+  <RgAsp id="457" implName="org.primordion.cellontro.app.XhCell"></RgAsp>
+  <RgCys id="458" implName="org.primordion.cellontro.app.XhCell"></RgCys>
+  <RgGln id="459" implName="org.primordion.cellontro.app.XhCell"></RgGln>
+  <RgGlu id="460" implName="org.primordion.cellontro.app.XhCell"></RgGlu>
+  <RgGly id="461" implName="org.primordion.cellontro.app.XhCell"></RgGly>
+  <RgHis id="462" implName="org.primordion.cellontro.app.XhCell"></RgHis>
+  <RgIle id="463" implName="org.primordion.cellontro.app.XhCell"></RgIle>
+  <RgLeu id="464" implName="org.primordion.cellontro.app.XhCell"></RgLeu>
+  <RgLys id="465" implName="org.primordion.cellontro.app.XhCell"></RgLys>
+  <RgMet id="466" implName="org.primordion.cellontro.app.XhCell"></RgMet>
+  <RgPhe id="467" implName="org.primordion.cellontro.app.XhCell"></RgPhe>
+  <RgPro id="468" implName="org.primordion.cellontro.app.XhCell"></RgPro>
+  <RgSer id="469" implName="org.primordion.cellontro.app.XhCell"></RgSer>
+  <RgThr id="470" implName="org.primordion.cellontro.app.XhCell"></RgThr>
+  <RgTrp id="471" implName="org.primordion.cellontro.app.XhCell"></RgTrp>
+  <RgTyr id="472" implName="org.primordion.cellontro.app.XhCell"></RgTyr>
+  <RgVal id="473" implName="org.primordion.cellontro.app.XhCell"></RgVal>
+  <RRna id="474" implName="org.primordion.cellontro.app.XhCell"></RRna>
+  <RingSubunit id="475" implName="org.primordion.cellontro.app.XhCell"></RingSubunit>
+  <RnaPolymeraseIII id="476" implName="org.primordion.cellontro.app.XhCell"></RnaPolymeraseIII>
+  <MeissnerCorpuscle id="477" implName="org.primordion.cellontro.app.XhCell"></MeissnerCorpuscle>
+  <MerkelsDisk id="478" implName="org.primordion.cellontro.app.XhCell"></MerkelsDisk>
+  <MuscleSpindle id="479" implName="org.primordion.cellontro.app.XhCell"></MuscleSpindle>
+  <PacinianCorpuscle id="480" implName="org.primordion.cellontro.app.XhCell"></PacinianCorpuscle>
+  <RuffinisCorpuscle id="481" implName="org.primordion.cellontro.app.XhCell"></RuffinisCorpuscle>
+  <RodOuterSegment id="482" implName="org.primordion.cellontro.app.XhCell"></RodOuterSegment>
+  <ChloroplastFluid id="483" implName="org.primordion.cellontro.app.XhCell"></ChloroplastFluid>
+  <LysosomeFluid id="484" implName="org.primordion.cellontro.app.XhCell"></LysosomeFluid>
+  <PerinuclearFluid id="485" implName="org.primordion.cellontro.app.XhCell"></PerinuclearFluid>
+  <PeroxisomeFluid id="486" implName="org.primordion.cellontro.app.XhCell"></PeroxisomeFluid>
+  <SecretoryVesicleFluid id="487" implName="org.primordion.cellontro.app.XhCell"></SecretoryVesicleFluid>
+  <Sphingolipid id="488" implName="org.primordion.cellontro.app.XhCell"></Sphingolipid>
+  <Spoke id="489" implName="org.primordion.cellontro.app.XhCell"></Spoke>
+  <Steroid id="490" implName="org.primordion.cellontro.app.XhCell"></Steroid>
+  <Cholesterol id="491" implName="org.primordion.cellontro.app.XhCell"></Cholesterol>
+  <SteroidHormone id="492" implName="org.primordion.cellontro.app.XhCell"></SteroidHormone>
+  <Androgen id="493" implName="org.primordion.cellontro.app.XhCell"></Androgen>
+  <Testosterone id="494" implName="org.primordion.cellontro.app.XhCell"></Testosterone>
+  <Estrogen id="495" implName="org.primordion.cellontro.app.XhCell"></Estrogen>
+  <Estradiol id="496" implName="org.primordion.cellontro.app.XhCell"></Estradiol>
+  <Progesterone id="497" implName="org.primordion.cellontro.app.XhCell"></Progesterone>
+  <StromaLamellae id="498" implName="org.primordion.cellontro.app.XhCell"></StromaLamellae>
+  <TRna id="499" implName="org.primordion.cellontro.app.XhCell"></TRna>
+  <Thylakoid id="500" implName="org.primordion.cellontro.app.XhCell"></Thylakoid>
+  <TranscriptionComplexI id="501" implName="org.primordion.cellontro.app.XhCell"></TranscriptionComplexI>
+  <Triglyceride id="502" implName="org.primordion.cellontro.app.XhCell"></Triglyceride>
+  <Vacuole id="503" implName="org.primordion.cellontro.app.XhCell"></Vacuole>
+  <SecretoryVesicle id="504" implName="org.primordion.cellontro.app.XhCell"></SecretoryVesicle>
+  <Viroid id="505" implName="org.primordion.cellontro.app.XhCell"></Viroid>
+  <Virus id="506" implName="org.primordion.cellontro.app.XhCell"></Virus>
+  <VoltageGatedKChannel id="507" implName="org.primordion.cellontro.app.XhCell"></VoltageGatedKChannel>
+  <VoltageGatedNaChannel id="508" implName="org.primordion.cellontro.app.XhCell"></VoltageGatedNaChannel>
+</XholonClass>
+</_-.XholonClass>
+    ]]></Attribute_String> <!-- end of ih -->
+    
+    <Attribute_String roleName="cd">
+    <!-- TODO for now, the cd content is being written to a separate tab called "cd" -->
+    <![CDATA[
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Cellontro cellontro/Cell ClassDetails_BioSystems_Jul03.xml -->
+<xholonClassDetails>
+	<Hexokinase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Glucose)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Glucose_6_Phosphate)"/>
+		<attribute name="geneVal" index="0" value="1500"/>
+		<attribute name="geneVal" index="1" value="100"/>
+	</Hexokinase>
+	<PhosphoGlucoIsomerase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Glucose_6_Phosphate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Fructose_6_Phosphate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="10"/>
+	</PhosphoGlucoIsomerase>
+	<PhosphoFructokinase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Fructose_6_Phosphate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Fructose_1x6_Biphosphate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="40"/>
+	</PhosphoFructokinase>
+	<Aldolase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Fructose_1x6_Biphosphate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Glyceraldehyde_3_Phosphate)"/>
+		<port name="port" index="P_SM_PRD2" connector="#xpointer(ancestor::Cytoplasm/Cytosol/DihydroxyacetonePhosphate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="70"/>
+	</Aldolase>
+	<TriosePhosphateIsomerase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/DihydroxyacetonePhosphate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Glyceraldehyde_3_Phosphate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="400"/>
+	</TriosePhosphateIsomerase>
+	<Glyceraldehyde_3_phosphateDehydrogenase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Glyceraldehyde_3_Phosphate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/X1x3_BisphosphoGlycerate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="300"/>
+	</Glyceraldehyde_3_phosphateDehydrogenase>
+	<PhosphoGlycerokinase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/X1x3_BisphosphoGlycerate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/X3_PhosphoGlycerate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="300"/>
+	</PhosphoGlycerokinase>
+	<PhosphoGlyceromutase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/X3_PhosphoGlycerate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/X2_PhosphoGlycerate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="500"/>
+	</PhosphoGlyceromutase>
+	<Enolase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/X2_PhosphoGlycerate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/PhosphoEnolPyruvate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="150"/>
+	</Enolase>
+	<PyruvateKinase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/PhosphoEnolPyruvate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Pyruvate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="180"/>
+	</PyruvateKinase>
+	<PyruvateDehydrogenase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Matrix/Matrixsol/Pyruvate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Matrix/Matrixsol/AcetylCoA)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="1000"/>
+	</PyruvateDehydrogenase>
+	<CitrateSynthase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Matrix/Matrixsol/AcetylCoA)"/>
+		<port name="port" index="P_SM_SUB2" connector="#xpointer(ancestor::Matrix/Matrixsol/Oxaloacetate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Matrix/Matrixsol/Citrate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="900"/>
+	</CitrateSynthase>
+	<Aconitase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Matrix/Matrixsol/Citrate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Matrix/Matrixsol/Isocitrate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="800"/>
+	</Aconitase>
+	<IsocitrateDehydrogenase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Matrix/Matrixsol/Isocitrate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Matrix/Matrixsol/A_Ketoglutarate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="700"/>
+	</IsocitrateDehydrogenase>
+	<A_KetoglutarateDehydrogenase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Matrix/Matrixsol/A_Ketoglutarate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Matrix/Matrixsol/SuccinylCoa)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="600"/>
+	</A_KetoglutarateDehydrogenase>
+	<SuccinylCoASynthetase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Matrix/Matrixsol/SuccinylCoa)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Matrix/Matrixsol/Succinate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="500"/>
+	</SuccinylCoASynthetase>
+	<SuccinateDehydrogenase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Matrix/Matrixsol/Succinate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Matrix/Matrixsol/Fumarate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="400"/>
+	</SuccinateDehydrogenase>
+	<FumarateHydratase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Matrix/Matrixsol/Fumarate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Matrix/Matrixsol/Malate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="300"/>
+	</FumarateHydratase>
+	<MalateDehydrogenase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Matrix/Matrixsol/Malate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Matrix/Matrixsol/Oxaloacetate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="200"/>
+	</MalateDehydrogenase>
+	<CellBilayer xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_EXT1" connector="#xpointer(ancestor::ExtraCellularSpace/ExtraCellularSolution/Glucose)"/>
+		<port name="port" index="P_SM_INT1" connector="#xpointer(ancestor::EukaryoticCell/Cytoplasm/Cytosol/Glucose)"/>
+		<port name="port" index="P_SM_EXT2" connector="#xpointer(ancestor::ExtraCellularSpace/ExtraCellularSolution/Water)"/>
+		<port name="port" index="P_SM_INT2" connector="#xpointer(ancestor::EukaryoticCell/Cytoplasm/Cytosol/Water)"/>
+		<attribute name="geneVal" index="0" value="0"/>
+	</CellBilayer>
+	<MitochondrialOuterBilayer xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_EXT1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Pyruvate)"/>
+		<port name="port" index="P_SM_INT1" connector="#xpointer(ancestor::MitochondrialDualMembrane/descendant::MitochondrialIntermembranesol/Pyruvate)"/>
+		<attribute name="geneVal" index="0" value="10"/>
+	</MitochondrialOuterBilayer>
+	<MitochondrialInnerBilayer xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_EXT1" connector="#xpointer(ancestor::MitochondrialDualMembrane/descendant::MitochondrialIntermembranesol/Water)"/>
+		<port name="port" index="P_SM_INT1" connector="#xpointer(ancestor::Mitochondrion/Matrix/Matrixsol/Water)"/>
+		<attribute name="geneVal" index="0" value="10"/>
+	</MitochondrialInnerBilayer>
+	<PyruvateTransporter xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_EXT1" connector="#xpointer(ancestor::MitochondrialDualMembrane/descendant::MitochondrialIntermembranesol/Pyruvate)"/>
+		<port name="port" index="P_SM_INT1" connector="#xpointer(ancestor::Mitochondrion/Matrix/Matrixsol/Pyruvate)"/>
+		<attribute name="geneVal" index="0" value="10"/>
+	</PyruvateTransporter>
+	<Enzyme><Icon>images/Cellontro/enzyme.png</Icon></Enzyme>
+	<LipidBilayer><Icon>images/Cellontro/bilayer.png</Icon></LipidBilayer>
+	<EnclosedSpace><Icon>images/Cellontro/container.png</Icon></EnclosedSpace>
+	<Membrane><Icon>images/Cellontro/container.png</Icon></Membrane>
+	<EukaryoticCell><Icon>images/Cellontro/container.png</Icon></EukaryoticCell>
+	<SmallMolecule xhType="XhtypePurePassiveObject">
+		<Icon>images/Cellontro/substrate.png</Icon>
+	</SmallMolecule>
+	<CellularSolution xhType="XhtypePureContainer">
+		<Icon>images/Cellontro/container.png</Icon>
+	</CellularSolution>
+	<XholonClass xhType="XhtypePureContainer">
+	</XholonClass>
+</xholonClassDetails>
+    ]]></Attribute_String> <!-- end of cd -->
+    
+    <Attribute_String roleName="csh"><![CDATA[
+<_-.csh>
+
+<ExtraCellularSpace>
+  <ExtraCellularSolution>
+    <Glucose pheneVal="100000"></Glucose>
+  </ExtraCellularSolution>
+  <EukaryoticCell>
+    <CellMembrane>
+      <CellBilayer></CellBilayer>
+    </CellMembrane>
+    <Cytoplasm>
+      <Cytosol>
+        <Glucose pheneVal="100000"></Glucose>
+        <Glucose_6_Phosphate pheneVal="100000"></Glucose_6_Phosphate>
+        <Fructose_6_Phosphate pheneVal="100000"></Fructose_6_Phosphate>
+        <Fructose_1x6_Biphosphate pheneVal="100000"></Fructose_1x6_Biphosphate>
+        <DihydroxyacetonePhosphate pheneVal="100000"></DihydroxyacetonePhosphate>
+        <Glyceraldehyde_3_Phosphate pheneVal="100000"></Glyceraldehyde_3_Phosphate>
+        <X1x3_BisphosphoGlycerate pheneVal="100000"></X1x3_BisphosphoGlycerate>
+        <X3_PhosphoGlycerate pheneVal="100000"></X3_PhosphoGlycerate>
+        <X2_PhosphoGlycerate pheneVal="100000"></X2_PhosphoGlycerate>
+        <PhosphoEnolPyruvate pheneVal="100000"></PhosphoEnolPyruvate>
+        <Pyruvate pheneVal="100000"></Pyruvate>
+      </Cytosol>
+      <Hexokinase pheneVal="1"></Hexokinase>
+      <PhosphoGlucoIsomerase pheneVal="1"></PhosphoGlucoIsomerase>
+      <PhosphoFructokinase pheneVal="1"></PhosphoFructokinase>
+      <Aldolase pheneVal="1"></Aldolase>
+      <TriosePhosphateIsomerase pheneVal="1"></TriosePhosphateIsomerase>
+      <Glyceraldehyde_3_phosphateDehydrogenase pheneVal="1"></Glyceraldehyde_3_phosphateDehydrogenase>
+      <PhosphoGlycerokinase pheneVal="1"></PhosphoGlycerokinase>
+      <PhosphoGlyceromutase pheneVal="1"></PhosphoGlyceromutase>
+      <Enolase pheneVal="1"></Enolase>
+      <PyruvateKinase pheneVal="1"></PyruvateKinase>
+    </Cytoplasm>
+  </EukaryoticCell>
+</ExtraCellularSpace>
+</_-.csh>
+    ]]></Attribute_String> <!-- end of csh -->
+    
+  </XholonMap>
+</XholonModule>
+

@@ -1,0 +1,772 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XholonModule>
+  <XholonMap>
+   <Attribute_String roleName="ih"><![CDATA[
+<_-.XholonClass>
+
+<XholonClass>
+  <StructuredClassifier>
+    <LifeTheUniverseAndEverything/>
+  </StructuredClassifier>
+  <Chromosome/>
+  <Enzyme>
+    <Sucrase/>
+    <Acetylcholinesterase/>
+    <Triose_P_Isomerase/>
+    <Phosphatidic_Acid_Phosphatase/>
+    <GlycolysisEnzyme>
+      <Hexokinase/>
+      <PhosphoGlucoIsomerase/>
+      <PhosphoFructokinase/>
+      <Aldolase/>
+      <TriosePhosphateIsomerase/>
+      <Glyceraldehyde_3_phosphateDehydrogenase/>
+      <PhosphoGlycerokinase/>
+      <PhosphoGlyceromutase/>
+      <Enolase/>
+      <PyruvateKinase/>
+      <PyruvateDecarboxylase/>
+      <LactateDehydrogenase/>
+      <AlcoholDehydrogenase/>
+      <PyruvateCarboxylase/>
+      <PhosphoenolPyruvateCarboxykinase/>
+      <Fructose_1x6_bisphosphatase/>
+      <Glucose_6_phosphatase/>
+    </GlycolysisEnzyme>
+    <TcaEnzyme>
+      <PyruvateDehydrogenase/>
+      <CitrateSynthase/>
+      <Aconitase/>
+      <IsocitrateDehydrogenase/>
+      <A_KetoglutarateDehydrogenase/>
+      <SuccinylCoASynthetase/>
+      <SuccinateDehydrogenase/>
+      <FumarateHydratase/>
+      <MalateDehydrogenase/>
+    </TcaEnzyme>
+    <RcsEnzyme>
+      <GPase/>
+      <PKinase/>
+      <PPhosphatase/>
+    </RcsEnzyme>
+  </Enzyme>
+  <GPaseSystem/>
+  <EukaryoticCell>
+    <AstrocyteCellBody/>
+    <Erythrocyte/>
+    <MucosalCell/>
+    <MuscleCellBody/>
+    <NeuronCellBody/>
+  </EukaryoticCell>
+  <LipidBilayer>
+    <AxonBilayer/>
+    <CellBilayer/>
+    <DendriteBilayer/>
+    <EndosomeBilayer/>
+    <ErBilayer/>
+    <GolgiBilayer/>
+    <MitochondrialInnerBilayer/>
+    <MitochondrialOuterBilayer/>
+    <NuclearInnerBilayer/>
+    <NuclearOuterBilayer/>
+    <SynapticVesicleBilayer/>
+    <TerminalButtonBilayer/>
+  </LipidBilayer>
+  <LipidDisintegration/>
+  <Membrane>
+    <AxonMembrane/>
+    <CellMembrane>
+      <MucosalCellMembrane/>
+    </CellMembrane>
+    <DendriteMembrane/>
+    <EndosomeMembrane/>
+    <ErMembrane/>
+    <GolgiMembrane/>
+    <MitochondrialInnerMembrane/>
+    <MitochondrialOuterMembrane/>
+    <NuclearInnerMembrane/>
+    <NuclearOuterMembrane/>
+    <SynapticVesicleMembrane/>
+    <TerminalButtonMembrane/>
+  </Membrane>
+  <MitochondrialDualMembrane/>
+  <Mitochondrion/>
+  <Nucleus/>
+  <Polysaccharide>
+    <Glycogen/>
+  </Polysaccharide>
+  <SmallMolecule>
+    <Glucose/>
+    <Sucrose/>
+    <CarbonDioxide/>
+    <Oxygen/>
+    <Solvent>
+      <Water/>
+    </Solvent>
+    <Ion>
+      <H/>
+      <Ca/>
+      <K/>
+      <Na/>
+    </Ion>
+    <Pyruvate/>
+    <Acetate/>
+    <Choline/>
+    <Neurotransmitter>
+      <Glutamate/>
+    </Neurotransmitter>
+    <DihydroxyacetonePhosphate/>
+    <Fructose_1x6_Biphosphate/>
+    <Fructose_2x6_Biphosphate/>
+    <Fructose_6_Phosphate/>
+    <Galactose_1_Phosphate/>
+    <Glucose_1_Phosphate/>
+    <Glucose_6_Phosphate/>
+    <Glyceraldehyde_3_Phosphate/>
+    <GlycerolPhosphate/>
+    <Mannose_6_Phosphate/>
+    <PhosphoEnolPyruvate/>
+    <UDP_Galactose/>
+    <UDP_Glucose/>
+    <X1x3_BisphosphoGlycerate/>
+    <X2_PhosphoGlycerate/>
+    <X3_PhosphoGlycerate/>
+    <A_Ketoglutarate/>
+    <AcetylCoA/>
+    <Citrate/>
+    <Fumarate/>
+    <Isocitrate/>
+    <Malate/>
+    <Oxaloacetate/>
+    <SuccinylCoa/>
+    <Succinate/>
+    <Ethanolamine/>
+    <Phosphatidic_Acid/>
+    <Lipid>
+      <PE_InVicinity/>
+      <Phosphatidyl_Ethanolamine/>
+    </Lipid>
+  </SmallMolecule>
+  <Solution>
+    <CellularSolution>
+      <Cytosol/>
+      <EndosomeFluid/>
+      <ErFluid/>
+      <ExtraCellularSolution/>
+      <GolgiFluid/>
+      <Matrixsol/>
+      <MitochondrialIntermembranesol/>
+      <Nucleosol/>
+      <SynapticCleftFluid/>
+      <SynapticVesicleFluid/>
+      <TerminalButtonFluid/>
+    </CellularSolution>
+    <GaseousSolution/>
+  </Solution>
+  <TransportProtein>
+    <PyruvateTransporter/>
+    <SucroseTransporter/>
+  </TransportProtein>
+  <BloodVessel>
+    <Artery>
+      <SpinalArtery/>
+    </Artery>
+    <Capillary/>
+    <Vein>
+      <SpinalVein/>
+    </Vein>
+  </BloodVessel>
+  <Astrocyte/>
+  <Atmosphere/>
+  <AttributeMp>
+    <MembranePotential/>
+  </AttributeMp>
+  <Axon/>
+  <AxonHillock/>
+  <AxonSegment/>
+  <BodyOfWater/>
+  <NervousSystemEntity>
+    <Brain/>
+    <CentralNervousSystem/>
+    <CerebralCortex/>
+    <Cerebrum/>
+    <Diencephalon/>
+    <DorsalHornLeft/>
+    <DorsalHornRight/>
+    <DorsalRootGanglion/>
+    <ForeBrain/>
+    <HindBrain/>
+    <HypoThalamus/>
+    <LateralGeniculateNucleus/>
+    <MidBrain/>
+    <MotorCortex/>
+    <PeripheralNervousSystem/>
+    <PrimaryVisualCortex/>
+    <Retina/>
+    <RetinaConesAndRods/>
+    <SpinalCord/>
+    <SpinalCordRegion>
+      <SpinalCordCervicalRegion/>
+      <SpinalCordCoccygealRegion/>
+      <SpinalCordLumbarRegion/>
+      <SpinalCordSacralRegion/>
+      <SpinalCordThoracicRegion/>
+    </SpinalCordRegion>
+    <Thalamus/>
+    <VentralHornLeft/>
+    <VentralHornRight/>
+  </NervousSystemEntity>
+  <CirculatorySystem/>
+  <Colon/>
+  <TranscriptionFactorR>
+    <Ctf/>
+    <Sp1/>
+  </TranscriptionFactorR>
+  <Dendrite/>
+  <Dendrites/>
+  <DigestedFood/>
+  <DigestiveSystem/>
+  <Dna/>
+  <CelestialBody>
+    <Earth/>
+    <Sun/>
+  </CelestialBody>
+  <EndoplasmicReticulum>
+    <RoughEr/>
+    <SmoothEr/>
+  </EndoplasmicReticulum>
+  <Endosome/>
+  <EnclosedSpace>
+    <CellularSpace>
+      <CisternalSpace/>
+      <Cytoplasm/>
+      <EndosomeSpace/>
+      <GolgiSpace/>
+      <Matrix/>
+      <MitochondrialIntermembraneSpace/>
+      <Nucleoplasm/>
+      <SynapticVesicleSpace/>
+      <TerminalButtonPlasm/>
+    </CellularSpace>
+    <SynapticCleft/>
+    <BloodPlasma/>
+    <BoneMarrow/>
+    <ExtraCellularSpace/>
+  </EnclosedSpace>
+  <Esophagus/>
+  <Eye/>
+  <Fibril/>
+  <Food/>
+  <Sensor>
+    <FreeNerveEnding/>
+    <MechanoReceptor/>
+    <PhotoReceptor>
+      <ConeOuterSegment/>
+    </PhotoReceptor>
+  </Sensor>
+  <Gaia>
+    <SimpleEcology/>
+    <SingleCell/>
+  </Gaia>
+  <GolgiComplex/>
+  <GolgiSaccule/>
+  <Granule/>
+  <Heart/>
+  <Animal>
+    <HumanBeing/>
+  </Animal>
+  <Land/>
+  <LargeIntestine/>
+  <Atrium>
+    <LeftAtrium/>
+    <RightAtrium/>
+  </Atrium>
+  <Ventricle>
+    <LeftVentricle/>
+    <RightVentricle/>
+  </Ventricle>
+  <Plant>
+    <Lettuce/>
+  </Plant>
+  <Lung/>
+  <MRna/>
+  <MotorEndPlate/>
+  <Mouth/>
+  <Muscle/>
+  <MuscleFiber/>
+  <NervousSystem/>
+  <Neuron>
+    <CentralNeuron>
+      <AfferentCentralNeuron>
+        <BipolarCell/>
+        <GanglionCell/>
+      </AfferentCentralNeuron>
+      <EfferentCentralNeuron/>
+      <InterNeuron>
+        <SpinalInterNeuron/>
+      </InterNeuron>
+    </CentralNeuron>
+    <MotorNeuron/>
+    <SensoryReceptorNeuron>
+      <FreeNerveEndingNeuron/>
+      <MechanoReceptorNeuron/>
+      <PhotoReceptorNeuron>
+        <Cone/>
+        <Rod/>
+      </PhotoReceptorNeuron>
+    </SensoryReceptorNeuron>
+  </Neuron>
+  <NeuronCapillaryConnector/>
+  <NeuronCapillaryConnectors/>
+  <LgNeuroreceptor>
+    <NmdaReceptor/>
+  </LgNeuroreceptor>
+  <NuclearEnvelope/>
+  <NuclearLamina/>
+  <NuclearPore/>
+  <NuclearPoreAqueousChannel/>
+  <Nucleolus/>
+  <OrganicMatter/>
+  <Rectum/>
+  <RegulatoryComplex/>
+  <Ribosome/>
+  <RnaPolymerase>
+    <RnaPolymeraseI/>
+    <RnaPolymeraseII/>
+  </RnaPolymerase>
+  <Rock/>
+  <SkeletalMuscleCell/>
+  <SmallIntestine/>
+  <Soil/>
+  <SolarSystem/>
+  <Stomach/>
+  <Synapses/>
+  <Vesicle>
+    <SynapticVesicle/>
+  </Vesicle>
+  <VesFusionProtein>
+    <Synaptotagmin/>
+  </VesFusionProtein>
+  <TerminalButton/>
+  <TerminalButtons/>
+  <TranscriptionFactorB>
+    <TfIID/>
+  </TranscriptionFactorB>
+  <TranscriptionFactorBPassive>
+    <TfIIB/>
+    <TfIIE/>
+    <TfIIF/>
+    <TfIIH/>
+  </TranscriptionFactorBPassive>
+  <TheArrowOfTime/>
+  <TranscriptionComplex>
+    <TranscriptionComplexII/>
+    <TranscriptionComplexIII/>
+  </TranscriptionComplex>
+  <Transporter/>
+  <VoltageGatedChannel>
+    <VoltageGatedCaChannel/>
+  </VoltageGatedChannel>
+  <ACarbon/>
+  <AminoAcid/>
+  <Ala/>
+  <Arg/>
+  <Asn/>
+  <Asp/>
+  <Cys/>
+  <Gln/>
+  <Glu/>
+  <Gly/>
+  <His/>
+  <Ile/>
+  <Leu/>
+  <Lys/>
+  <Met/>
+  <Phe/>
+  <Pro/>
+  <Ser/>
+  <Thr/>
+  <Trp/>
+  <Tyr/>
+  <Val/>
+  <AminoAcidPalette/>
+  <AminoGroup/>
+  <AnchorProtein/>
+  <Archebacteria/>
+  <AstrocyteFoot/>
+  <AstrocyteFootCapillary/>
+  <AstrocyteFootNeuron/>
+  <AstrocyteWithInnards/>
+  <AxonSegmentSplitter/>
+  <Base/>
+  <Purine/>
+  <Adenine/>
+  <Guanine/>
+  <Pyrimidine/>
+  <Cytosine/>
+  <Thymine/>
+  <Uracil/>
+  <BaseSugar/>
+  <Deoxyribose/>
+  <Ribose/>
+  <BovineRibonuclease/>
+  <BovineRibonucleaseMolecule/>
+  <BovineRibonucleaseWithAaActors/>
+  <CarboxylGroup/>
+  <CellWall/>
+  <Chloroplast/>
+  <ChloroplastDualMembrane/>
+  <ChloroplastIntermembraneSpace/>
+  <Cisternae/>
+  <ConfigurationAgent/>
+  <CytoSkeleton/>
+  <DnaTest1/>
+  <Page320Kinase/>
+  <Page320Phosphatase/>
+  <Pfk_2/>
+  <Eubacteria/>
+  <Eukaryote/>
+  <Filament/>
+  <IntermediateFilament/>
+  <MicroFilament/>
+  <Glucagon/>
+  <Glycerol/>
+  <Glycolipid/>
+  <Granum/>
+  <Heat/>
+  <Heme/>
+  <Hemoglobin/>
+  <HemoglobinMolecule/>
+  <HydrogenAtom/>
+  <InorganicPrecursor/>
+  <InternalSpace/>
+  <LysosomeSpace/>
+  <PerinuclearSpace/>
+  <PeroxisomeSpace/>
+  <SecretoryVesicleSpace/>
+  <AmpaKainateReceptor/>
+  <GabaAReceptor/>
+  <NicotinicAChReceptor/>
+  <ChloroplastBilayer/>
+  <LysosomeBilayer/>
+  <PeroxisomeBilayer/>
+  <SecretoryVesicleBilayer/>
+  <VacuoleBilayer/>
+  <LipidLayer/>
+  <LipidNonPolarTail/>
+  <LipidPolarHead/>
+  <Lysosome/>
+  <ChloroplastMembrane/>
+  <LysosomeMembrane/>
+  <PeroxisomeMembrane/>
+  <SecretoryVesicleMembrane/>
+  <VacuoleMembrane/>
+  <MicroTubule/>
+  <MRnaTest1/>
+  <MyelinCell/>
+  <Oligodendrocyte/>
+  <SchwannCell/>
+  <CeliacGanglion/>
+  <Cerebellum/>
+  <InferiorMesentericGanglion/>
+  <Medulla/>
+  <ParasymOrganGanglion/>
+  <Pons/>
+  <SympatheticChain/>
+  <SympatheticChainGanglion/>
+  <VentralHornParasym/>
+  <VentralHornSym/>
+  <NervousSystemModel/>
+  <MeissnerCorpuscleNeuron/>
+  <MerkelsDiskNeuron/>
+  <MuscleSpindleNeuron/>
+  <PacinianCorpuscleNeuron/>
+  <RuffinisCorpuscleNeuron/>
+  <NeuronSystem1/>
+  <Nucleoid/>
+  <Nucleotide/>
+  <DnaNucleotide/>
+  <DAmp/>
+  <DCmp/>
+  <DGmp/>
+  <DTmp/>
+  <RnaNucleotide/>
+  <Amp/>
+  <Cmp/>
+  <Gmp/>
+  <Ump/>
+  <Palmitate/>
+  <Peroxisome/>
+  <PhosphateGroup/>
+  <Phospholipid/>
+  <variousPhospholipidSubclasses/>
+  <PolyPeptide/>
+  <BovineRibonucleasePP/>
+  <HemoglobinPPa/>
+  <HemoglobinPPb/>
+  <Prion/>
+  <Prokaryote/>
+  <ProkaryoticCell/>
+  <RGroup/>
+  <RgAla/>
+  <RgArg/>
+  <RgAsn/>
+  <RgAsp/>
+  <RgCys/>
+  <RgGln/>
+  <RgGlu/>
+  <RgGly/>
+  <RgHis/>
+  <RgIle/>
+  <RgLeu/>
+  <RgLys/>
+  <RgMet/>
+  <RgPhe/>
+  <RgPro/>
+  <RgSer/>
+  <RgThr/>
+  <RgTrp/>
+  <RgTyr/>
+  <RgVal/>
+  <RRna/>
+  <RingSubunit/>
+  <RnaPolymeraseIII/>
+  <MeissnerCorpuscle/>
+  <MerkelsDisk/>
+  <MuscleSpindle/>
+  <PacinianCorpuscle/>
+  <RuffinisCorpuscle/>
+  <RodOuterSegment/>
+  <ChloroplastFluid/>
+  <LysosomeFluid/>
+  <PerinuclearFluid/>
+  <PeroxisomeFluid/>
+  <SecretoryVesicleFluid/>
+  <Sphingolipid/>
+  <Spoke/>
+  <Steroid/>
+  <Cholesterol/>
+  <SteroidHormone/>
+  <Androgen/>
+  <Testosterone/>
+  <Estrogen/>
+  <Estradiol/>
+  <Progesterone/>
+  <StromaLamellae/>
+  <TRna/>
+  <Thylakoid/>
+  <TranscriptionComplexI/>
+  <Triglyceride/>
+  <Vacuole/>
+  <SecretoryVesicle/>
+  <Viroid/>
+  <Virus/>
+  <VoltageGatedKChannel/>
+  <VoltageGatedNaChannel/>
+</XholonClass>
+
+</_-.XholonClass>
+    ]]></Attribute_String> <!-- end of ih -->
+    
+    <Attribute_String roleName="cd"><![CDATA[
+<!-- Cellontro cellontro/Cell ClassDetails_BioSystems_Jul03.xml -->
+<xholonClassDetails>
+	<Hexokinase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Glucose)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Glucose_6_Phosphate)"/>
+		<attribute name="geneVal" index="0" value="1500"/>
+		<attribute name="geneVal" index="1" value="100"/>
+	</Hexokinase>
+	<PhosphoGlucoIsomerase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Glucose_6_Phosphate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Fructose_6_Phosphate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="10"/>
+	</PhosphoGlucoIsomerase>
+	<PhosphoFructokinase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Fructose_6_Phosphate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Fructose_1x6_Biphosphate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="40"/>
+	</PhosphoFructokinase>
+	<Aldolase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Fructose_1x6_Biphosphate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Glyceraldehyde_3_Phosphate)"/>
+		<port name="port" index="P_SM_PRD2" connector="#xpointer(ancestor::Cytoplasm/Cytosol/DihydroxyacetonePhosphate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="70"/>
+	</Aldolase>
+	<TriosePhosphateIsomerase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/DihydroxyacetonePhosphate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Glyceraldehyde_3_Phosphate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="400"/>
+	</TriosePhosphateIsomerase>
+	<Glyceraldehyde_3_phosphateDehydrogenase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Glyceraldehyde_3_Phosphate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/X1x3_BisphosphoGlycerate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="300"/>
+	</Glyceraldehyde_3_phosphateDehydrogenase>
+	<PhosphoGlycerokinase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/X1x3_BisphosphoGlycerate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/X3_PhosphoGlycerate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="300"/>
+	</PhosphoGlycerokinase>
+	<PhosphoGlyceromutase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/X3_PhosphoGlycerate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/X2_PhosphoGlycerate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="500"/>
+	</PhosphoGlyceromutase>
+	<Enolase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/X2_PhosphoGlycerate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/PhosphoEnolPyruvate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="150"/>
+	</Enolase>
+	<PyruvateKinase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/PhosphoEnolPyruvate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Pyruvate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="180"/>
+	</PyruvateKinase>
+	<PyruvateDehydrogenase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Matrix/Matrixsol/Pyruvate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Matrix/Matrixsol/AcetylCoA)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="1000"/>
+	</PyruvateDehydrogenase>
+	<CitrateSynthase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Matrix/Matrixsol/AcetylCoA)"/>
+		<port name="port" index="P_SM_SUB2" connector="#xpointer(ancestor::Matrix/Matrixsol/Oxaloacetate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Matrix/Matrixsol/Citrate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="900"/>
+	</CitrateSynthase>
+	<Aconitase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Matrix/Matrixsol/Citrate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Matrix/Matrixsol/Isocitrate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="800"/>
+	</Aconitase>
+	<IsocitrateDehydrogenase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Matrix/Matrixsol/Isocitrate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Matrix/Matrixsol/A_Ketoglutarate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="700"/>
+	</IsocitrateDehydrogenase>
+	<A_KetoglutarateDehydrogenase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Matrix/Matrixsol/A_Ketoglutarate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Matrix/Matrixsol/SuccinylCoa)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="600"/>
+	</A_KetoglutarateDehydrogenase>
+	<SuccinylCoASynthetase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Matrix/Matrixsol/SuccinylCoa)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Matrix/Matrixsol/Succinate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="500"/>
+	</SuccinylCoASynthetase>
+	<SuccinateDehydrogenase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Matrix/Matrixsol/Succinate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Matrix/Matrixsol/Fumarate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="400"/>
+	</SuccinateDehydrogenase>
+	<FumarateHydratase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Matrix/Matrixsol/Fumarate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Matrix/Matrixsol/Malate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="300"/>
+	</FumarateHydratase>
+	<MalateDehydrogenase xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_SUB1" connector="#xpointer(ancestor::Matrix/Matrixsol/Malate)"/>
+		<port name="port" index="P_SM_PRD1" connector="#xpointer(ancestor::Matrix/Matrixsol/Oxaloacetate)"/>
+		<attribute name="geneVal" index="0" value="10000"/>
+		<attribute name="geneVal" index="1" value="200"/>
+	</MalateDehydrogenase>
+	<CellBilayer xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_EXT1" connector="#xpointer(ancestor::ExtraCellularSpace/ExtraCellularSolution/Glucose)"/>
+		<port name="port" index="P_SM_INT1" connector="#xpointer(ancestor::EukaryoticCell/Cytoplasm/Cytosol/Glucose)"/>
+		<port name="port" index="P_SM_EXT2" connector="#xpointer(ancestor::ExtraCellularSpace/ExtraCellularSolution/Water)"/>
+		<port name="port" index="P_SM_INT2" connector="#xpointer(ancestor::EukaryoticCell/Cytoplasm/Cytosol/Water)"/>
+		<attribute name="geneVal" index="0" value="0"/>
+	</CellBilayer>
+	<MitochondrialOuterBilayer xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_EXT1" connector="#xpointer(ancestor::Cytoplasm/Cytosol/Pyruvate)"/>
+		<port name="port" index="P_SM_INT1" connector="#xpointer(ancestor::MitochondrialDualMembrane/descendant::MitochondrialIntermembranesol/Pyruvate)"/>
+		<attribute name="geneVal" index="0" value="10"/>
+	</MitochondrialOuterBilayer>
+	<MitochondrialInnerBilayer xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_EXT1" connector="#xpointer(ancestor::MitochondrialDualMembrane/descendant::MitochondrialIntermembranesol/Water)"/>
+		<port name="port" index="P_SM_INT1" connector="#xpointer(ancestor::Mitochondrion/Matrix/Matrixsol/Water)"/>
+		<attribute name="geneVal" index="0" value="10"/>
+	</MitochondrialInnerBilayer>
+	<PyruvateTransporter xhType="XhtypePureActiveObject">
+		<port name="port" index="P_SM_EXT1" connector="#xpointer(ancestor::MitochondrialDualMembrane/descendant::MitochondrialIntermembranesol/Pyruvate)"/>
+		<port name="port" index="P_SM_INT1" connector="#xpointer(ancestor::Mitochondrion/Matrix/Matrixsol/Pyruvate)"/>
+		<attribute name="geneVal" index="0" value="10"/>
+	</PyruvateTransporter>
+	<Enzyme><Icon>images/Cellontro/enzyme.png</Icon></Enzyme>
+	<LipidBilayer><Icon>images/Cellontro/bilayer.png</Icon></LipidBilayer>
+	<EnclosedSpace><Icon>images/Cellontro/container.png</Icon></EnclosedSpace>
+	<Membrane><Icon>images/Cellontro/container.png</Icon></Membrane>
+	<EukaryoticCell><Icon>images/Cellontro/container.png</Icon></EukaryoticCell>
+	<SmallMolecule xhType="XhtypePurePassiveObject">
+		<Icon>images/Cellontro/substrate.png</Icon>
+	</SmallMolecule>
+	<CellularSolution xhType="XhtypePureContainer">
+		<Icon>images/Cellontro/container.png</Icon>
+	</CellularSolution>
+	<XholonClass xhType="XhtypePureContainer">
+	</XholonClass>
+</xholonClassDetails>
+
+    ]]></Attribute_String> <!-- end of cd -->
+    
+    <Attribute_String roleName="csh"><![CDATA[
+<_-.csh>
+
+<ExtraCellularSpace>
+  <ExtraCellularSolution>
+    <Glucose pheneVal="100000"></Glucose>
+  </ExtraCellularSolution>
+  <EukaryoticCell>
+    <CellMembrane>
+      <CellBilayer></CellBilayer>
+    </CellMembrane>
+    <Cytoplasm>
+      <Cytosol>
+        <Glucose pheneVal="100000"></Glucose>
+        <Glucose_6_Phosphate pheneVal="100000"></Glucose_6_Phosphate>
+        <Fructose_6_Phosphate pheneVal="100000"></Fructose_6_Phosphate>
+        <Fructose_1x6_Biphosphate pheneVal="100000"></Fructose_1x6_Biphosphate>
+        <DihydroxyacetonePhosphate pheneVal="100000"></DihydroxyacetonePhosphate>
+        <Glyceraldehyde_3_Phosphate pheneVal="100000"></Glyceraldehyde_3_Phosphate>
+        <X1x3_BisphosphoGlycerate pheneVal="100000"></X1x3_BisphosphoGlycerate>
+        <X3_PhosphoGlycerate pheneVal="100000"></X3_PhosphoGlycerate>
+        <X2_PhosphoGlycerate pheneVal="100000"></X2_PhosphoGlycerate>
+        <PhosphoEnolPyruvate pheneVal="100000"></PhosphoEnolPyruvate>
+        <Pyruvate pheneVal="100000"></Pyruvate>
+      </Cytosol>
+      <Hexokinase pheneVal="1"></Hexokinase>
+      <PhosphoGlucoIsomerase pheneVal="1"></PhosphoGlucoIsomerase>
+      <PhosphoFructokinase pheneVal="1"></PhosphoFructokinase>
+      <Aldolase pheneVal="1"></Aldolase>
+      <TriosePhosphateIsomerase pheneVal="1"></TriosePhosphateIsomerase>
+      <Glyceraldehyde_3_phosphateDehydrogenase pheneVal="1"></Glyceraldehyde_3_phosphateDehydrogenase>
+      <PhosphoGlycerokinase pheneVal="1"></PhosphoGlycerokinase>
+      <PhosphoGlyceromutase pheneVal="1"></PhosphoGlyceromutase>
+      <Enolase pheneVal="1"></Enolase>
+      <PyruvateKinase pheneVal="1"></PyruvateKinase>
+    </Cytoplasm>
+  </EukaryoticCell>
+</ExtraCellularSpace>
+</_-.csh>
+    ]]></Attribute_String> <!-- end of csh -->
+    
+  </XholonMap>
+</XholonModule>
+

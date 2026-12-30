@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Photon Harvester.
+Ken Webb
+November 18, 2021
+~/gwtspace/Xholon/Xholon/module/ava2srv/mPhotonHarvester.xml
+Copy and paste, or drag, this entire text into a running Xholon app.
+
+see two gists that use the Xholon BroadcastService:
+(1)
+broadcast example 1
+https://gist.github.com/kenwebb/7640d93a80aafc9439c9
+http://127.0.0.1:8080/Xholon.html?app=7640d93a80aafc9439c9&src=gist&gui=clsc
+(2)
+Dog Whistle - SIG_BROADCAST_TO_CHILDREN_REQ
+https://gist.github.com/kenwebb/0bf052ef9eac2848a0805845586bbda2
+http://127.0.0.1:8080/Xholon.html?app=0bf052ef9eac2848a0805845586bbda2&src=gist&gui=clsc
+
+-->
+<XholonModule>
+  <XholonMap>
+  
+    <Attribute_String roleName="ih"><![CDATA[
+<_-.XholonClass>
+  
+  <!--
+  A single node that harvests photons from a Johnny-Five or other server, and broadcasts them to other Xholon nodes.
+  It continuously polls the server, so it always has the latest value derived by the server from a photoresistor or other source.
+  It also configures the Xholon BroadcastService.
+  -->
+  <BroadcastingNode/>
+  <Talk2ServerBN superClass="Script"/>
+  
+  <!-- nodes that register with the BroadcastService to receive photon broadcast messages -->
+  <ReceivingNode superClass="Script">
+    <Rock/>
+    <PinkBerry/>
+    <OrangeFruit/>
+  </ReceivingNode>
+  <!-- <RedTree/> already part of IslandGame -->
+  
+  <SetupScripts/>
+  
+</_-.XholonClass>
+    ]]></Attribute_String>
+    
+    <Attribute_String roleName="cd"><![CDATA[
+<xholonClassDetails>
+  <Rock><Color>black</Color></Rock>
+  <PinkBerry><Color>pink</Color></PinkBerry>
+  <OrangeFruit><Color>orange</Color></OrangeFruit>
+  <BroadcastingNode><Color>blue</Color></BroadcastingNode>
+  <ReceivingNode><Color>blue</Color></ReceivingNode>
+  <SetupScripts><Color>blue</Color></SetupScripts>
+  
+  <Talk2ServerBN><DefaultContent>
+const REQ_REMOTE = true;
+const SIGNAL_TIMEOUT = -1; // see xholon base/ISignal.java
+var me, bnode, request, headingArr, jstimeout, bs, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  bnode = me.parent();
+  const url = [`http://127.0.0.1:3000/${bnode.energy}`, `http://192.168.0.39:3000/${bnode.energy}`, `http://192.168.1.10:3000/${bnode.energy}`];
+  request = new Request(url[0]);
+  headingArr = ["n", "e", "s", "w"];
+  jstimeout = null;
+  me.msg(101, "0");
+  bs = $wnd.xh.service("BroadcastService");
+},
+processReceivedMessage(msg) {
+  this.doRequest(this.prepData(bnode.parent(), msg.data));
+  bs.call($wnd.xh.bcsig.SIG_BROADCAST_REQ, "Energy@" + msg.data, me); // broadcast
+},
+prepData: function(pava, heading) {
+  // { me: 'CoastCell', neighborhood: { n: 'CoastCell', e: 'LandCell', s: 'CoastCell', w: 'OceanCell' }, heading: 'n' }
+  return {
+    me: pava.xhc().name(),
+    neighborhood: {
+      n: pava.port(0).xhc().name(),
+      e: pava.port(1).xhc().name(),
+      s: pava.port(2).xhc().name(),
+      w: pava.port(3).xhc().name()
+    },
+    //heading: heading // TODO 
+    heading: headingArr[heading]
+  }
+},
+doRequest: function(jso) {
+  if (REQ_REMOTE) {
+    this.doRequestRemote(jso);
+  }
+  else {
+    this.doRequestLocal(jso);
+  }
+},
+doRequestRemote: function(jso) {
+  fetch(request, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify(jso)
+  })
+  .then((res) => {
+    if (!res.ok) {
+      throw new Error('Network response was not OK');
+    }
+    return res.text();
+  })
+  .then((responseText) => { // responseText is a Number without quotes, for example: 1
+    this.moveto(responseText);
+    me.msg(101, responseText);
+    return null;
+  })
+  .catch(error => {
+    console.error('There has been a problem with your fetch operation:', error);
+    jstimeout = setTimeout(() => {
+      console.log("timeout has expired");
+      me.msg(SIGNAL_TIMEOUT, "0");
+    }, 10*1000);
+  })
+},
+doRequestLocal: function(obj) {
+  // TODO this should be the same code used in the Server functions.js
+},
+moveto: function(direction) {
+  bnode.action("go " + direction); // go 0|1|2|3  OK
+  if (bnode.unveil === "true") {
+    bnode.parent().incognita = null;
+  }
+}
+}
+//# sourceURL=Talk2ServerBNbehavior.js
+  </DefaultContent></Talk2ServerBN>
+  
+  <ReceivingNode><DefaultContent>
+var me, bs, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  bs = $wnd.xh.service("BroadcastService");
+  bs.call($wnd.xh.bcsig.SIG_ADD_BROADCAST_RECEIVER_REQ, "Energy", this.cnode); // register to receive broadcasts
+  me[me.etype] = Number(me[me.etype]);
+  //me.println(me.name() + " " + me.etype + ":" + me[me.etype]);
+},
+processReceivedMessage(msg) {
+  var jso = JSON.parse(msg.data);
+  var newval = jso["energy"];
+  if (newval != null) {
+    me[me.etype] = me[me.etype] + newval;
+    //me.println(me.name() + " " + me.etype + ":" + me[me.etype]);
+  }
+}
+}
+//# sourceURL=ReceivingNodebehavior.js
+  </DefaultContent></ReceivingNode>
+  
+</xholonClassDetails>
+    ]]></Attribute_String>
+    
+    <Attribute_String roleName="csh"><![CDATA[
+<_-.csh>
+  <SetupScripts>
+    <!-- the following script must be inside the SetupScripts node, to ensure that it's processed first -->
+    <script>
+// copied from script/javascript/bcsigs.js
+// Xholon BroadcastService - see service/broadcast/IBroadcastService.java
+// REQUESTS
+$wnd.xh.bcsig = {
+SIG_ADD_BROADCAST_RECEIVER_REQ    : -3898, // Add a Xholon node to a list of broadcast receivers.
+SIG_DELETE_BROADCAST_RECEIVER_REQ : -3897, // Delete a Xholon node from a list of broadcast receivers.
+SIG_BROADCAST_REQ                 : -3896, // Send a regular async message to each node in a list of broadcast receivers.
+SIG_BROADCAST_SYNC_REQ            : -3895, // Send a sync message to each node in a list of broadcast receivers.
+SIG_BROADCAST_SYSTEM_REQ          : -3894, // Send a system message to each node in a list of broadcast receivers.
+SIG_BROADCAST_TO_CHILDREN_REQ     : -3893, // Send a regular async message to each child of each node in a list of broadcast receivers, but NOT to the broadcast receiver itself.
+SIG_BROADCAST_TO_CHILDREN_SYNC_REQ   : -3892, // Send a sync message to each child of each node in a list of broadcast receivers, but NOT to the broadcast receiver itself.
+SIG_BROADCAST_TO_CHILDREN_SYSTEM_REQ : -3891, // Send a system message to each child of each node in a list of broadcast receivers, but NOT to the broadcast receiver itself.
+// RESPONSES
+SIG_BROADCAST_RESP : -3797 // A generic response to a request to do something.
+}
+    </script>
+  </SetupScripts>
+  
+  <BroadcastingNode energy="energy">
+    <Talk2ServerBN/>
+  </BroadcastingNode>
+  
+  <ReceivingNode etype="cosmic" cosmic="0"/>
+  <Rock etype="heat" heat="0"/>
+  <PinkBerry etype="energy" energy="0"/>
+  <OrangeFruit etype="energy" energy="0"/>
+  <OrangeFruit etype="energy" energy="0"/>
+  <OrangeFruit etype="energy" energy="0"/>
+  <OrangeFruit etype="energy" energy="0"/>
+  <OrangeFruit etype="energy" energy="0"/>
+  <RedTree/>
+</_-.csh>
+    ]]></Attribute_String>
+    
+  </XholonMap>
+</XholonModule>

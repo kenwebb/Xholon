@@ -1,0 +1,330 @@
+(base) ken@ken-HP-ZBook-15-G2:~/nodespace/nearleyKSW$ ls -al
+total 556
+drwxrwxr-x  2 ken ken   4096 Jul  9 16:14 .
+drwxrwxrwx 40 ken ken   4096 Apr 23 09:13 ..
+-rw-rw-r--  1 ken ken   8752 Jul  9 15:49 csscolor2023.js
+-rw-rw-r--  1 ken ken  21179 Jun  5  2020 csscolor.html
+-rw-rw-r--  1 ken ken   8752 Jun  5  2020 csscolor.js
+-rw-rw-r--  1 ken ken    692 Jun  5  2020 csscolor.ne
+-rw-rw-r--  1 ken ken   3110 Jun  7  2020 fipaAclEx01.txt
+-rw-rw-r--  1 ken ken  70875 Jun  7  2020 fipaAcl.html
+-rw-rw-r--  1 ken ken  23196 Jun  7  2020 fipaAcl.js
+-rw-rw-r--  1 ken ken   6709 Jun  7  2020 fipaAcl.ne
+-rw-rw-r--  1 ken ken 390864 Jun  6  2020 GajusMediumPost.pdf
+-rw-rw-r--  1 ken ken   1570 Jul  9 16:13 lambda01.ne
+(base) ken@ken-HP-ZBook-15-G2:~/nodespace/nearleyKSW$ nearleyc lambda01.ne -o lambda01.js
+(base) ken@ken-HP-ZBook-15-G2:~/nodespace/nearleyKSW$ ls -al
+total 560
+drwxrwxr-x  2 ken ken   4096 Jul  9 16:15 .
+drwxrwxrwx 40 ken ken   4096 Apr 23 09:13 ..
+-rw-rw-r--  1 ken ken   8752 Jul  9 15:49 csscolor2023.js
+-rw-rw-r--  1 ken ken  21179 Jun  5  2020 csscolor.html
+-rw-rw-r--  1 ken ken   8752 Jun  5  2020 csscolor.js
+-rw-rw-r--  1 ken ken    692 Jun  5  2020 csscolor.ne
+-rw-rw-r--  1 ken ken   3110 Jun  7  2020 fipaAclEx01.txt
+-rw-rw-r--  1 ken ken  70875 Jun  7  2020 fipaAcl.html
+-rw-rw-r--  1 ken ken  23196 Jun  7  2020 fipaAcl.js
+-rw-rw-r--  1 ken ken   6709 Jun  7  2020 fipaAcl.ne
+-rw-rw-r--  1 ken ken 390864 Jun  6  2020 GajusMediumPost.pdf
+-rw-rw-r--  1 ken ken   2518 Jul  9 16:15 lambda01.js
+-rw-rw-r--  1 ken ken   1570 Jul  9 16:13 lambda01.ne
+(base) ken@ken-HP-ZBook-15-G2:~/nodespace/nearleyKSW$ nearley-test -i "abc" lambda01.js
+Table length: 4
+Number of parses: 1
+Parse Charts
+Chart: 0
+0: {expression →  ● name}, from: 0
+1: {expression →  ● function}, from: 0
+2: {expression →  ● application}, from: 0
+3: {name →  ● name$ebnf$1}, from: 0
+4: {function →  ● LAMBDA name DOT body}, from: 0
+5: {application →  ● "(" function_expression _ argument_expression ")"}, from: 0
+6: {name$ebnf$1 →  ● /[a-zA-Z0-9-_+]/}, from: 0
+7: {name$ebnf$1 →  ● name$ebnf$1 /[a-zA-Z0-9-_+]/}, from: 0
+8: {LAMBDA →  ● "λ"}, from: 0
+
+Chart: 1
+0: {name$ebnf$1 → /[a-zA-Z0-9-_+]/ ● }, from: 0
+1: {name$ebnf$1 → name$ebnf$1 ● /[a-zA-Z0-9-_+]/}, from: 0
+2: {name → name$ebnf$1 ● }, from: 0
+3: {expression → name ● }, from: 0
+
+Chart: 2
+0: {name$ebnf$1 → name$ebnf$1 /[a-zA-Z0-9-_+]/ ● }, from: 0
+1: {name$ebnf$1 → name$ebnf$1 ● /[a-zA-Z0-9-_+]/}, from: 0
+2: {name → name$ebnf$1 ● }, from: 0
+3: {expression → name ● }, from: 0
+
+Chart: 3
+0: {name$ebnf$1 → name$ebnf$1 /[a-zA-Z0-9-_+]/ ● }, from: 0
+1: {name$ebnf$1 → name$ebnf$1 ● /[a-zA-Z0-9-_+]/}, from: 0
+2: {name → name$ebnf$1 ● }, from: 0
+3: {expression → name ● }, from: 0
+
+
+Parse results: 
+[
+  [ [ [ 'a', 'b', 'c' ] ] ]
+]
+(base) ken@ken-HP-ZBook-15-G2:~/nodespace/nearleyKSW$ nearley-test -i "λabc" lambda01.js
+Table length: 5
+Number of parses: 0
+Parse Charts
+Chart: 0
+0: {expression →  ● name}, from: 0
+1: {expression →  ● function}, from: 0
+2: {expression →  ● application}, from: 0
+3: {name →  ● name$ebnf$1}, from: 0
+4: {function →  ● LAMBDA name DOT body}, from: 0
+5: {application →  ● "(" function_expression _ argument_expression ")"}, from: 0
+6: {name$ebnf$1 →  ● /[a-zA-Z0-9-_+]/}, from: 0
+7: {name$ebnf$1 →  ● name$ebnf$1 /[a-zA-Z0-9-_+]/}, from: 0
+8: {LAMBDA →  ● "λ"}, from: 0
+
+Chart: 1
+0: {LAMBDA → "λ" ● }, from: 0
+1: {function → LAMBDA ● name DOT body}, from: 0
+2: {name →  ● name$ebnf$1}, from: 1
+3: {name$ebnf$1 →  ● /[a-zA-Z0-9-_+]/}, from: 1
+4: {name$ebnf$1 →  ● name$ebnf$1 /[a-zA-Z0-9-_+]/}, from: 1
+
+Chart: 2
+0: {name$ebnf$1 → /[a-zA-Z0-9-_+]/ ● }, from: 1
+1: {name$ebnf$1 → name$ebnf$1 ● /[a-zA-Z0-9-_+]/}, from: 1
+2: {name → name$ebnf$1 ● }, from: 1
+3: {function → LAMBDA name ● DOT body}, from: 0
+4: {DOT →  ● "."}, from: 2
+
+Chart: 3
+0: {name$ebnf$1 → name$ebnf$1 /[a-zA-Z0-9-_+]/ ● }, from: 1
+1: {name$ebnf$1 → name$ebnf$1 ● /[a-zA-Z0-9-_+]/}, from: 1
+2: {name → name$ebnf$1 ● }, from: 1
+3: {function → LAMBDA name ● DOT body}, from: 0
+4: {DOT →  ● "."}, from: 3
+
+Chart: 4
+0: {name$ebnf$1 → name$ebnf$1 /[a-zA-Z0-9-_+]/ ● }, from: 1
+1: {name$ebnf$1 → name$ebnf$1 ● /[a-zA-Z0-9-_+]/}, from: 1
+2: {name → name$ebnf$1 ● }, from: 1
+3: {function → LAMBDA name ● DOT body}, from: 0
+4: {DOT →  ● "."}, from: 4
+
+
+Parse results: 
+[]
+(base) ken@ken-HP-ZBook-15-G2:~/nodespace/nearleyKSW$ nearley-test -i "λabc.abc" lambda01.js
+Table length: 9
+Number of parses: 1
+Parse Charts
+Chart: 0
+0: {expression →  ● name}, from: 0
+1: {expression →  ● function}, from: 0
+2: {expression →  ● application}, from: 0
+3: {name →  ● name$ebnf$1}, from: 0
+4: {function →  ● LAMBDA name DOT body}, from: 0
+5: {application →  ● "(" function_expression _ argument_expression ")"}, from: 0
+6: {name$ebnf$1 →  ● /[a-zA-Z0-9-_+]/}, from: 0
+7: {name$ebnf$1 →  ● name$ebnf$1 /[a-zA-Z0-9-_+]/}, from: 0
+8: {LAMBDA →  ● "λ"}, from: 0
+
+Chart: 1
+0: {LAMBDA → "λ" ● }, from: 0
+1: {function → LAMBDA ● name DOT body}, from: 0
+2: {name →  ● name$ebnf$1}, from: 1
+3: {name$ebnf$1 →  ● /[a-zA-Z0-9-_+]/}, from: 1
+4: {name$ebnf$1 →  ● name$ebnf$1 /[a-zA-Z0-9-_+]/}, from: 1
+
+Chart: 2
+0: {name$ebnf$1 → /[a-zA-Z0-9-_+]/ ● }, from: 1
+1: {name$ebnf$1 → name$ebnf$1 ● /[a-zA-Z0-9-_+]/}, from: 1
+2: {name → name$ebnf$1 ● }, from: 1
+3: {function → LAMBDA name ● DOT body}, from: 0
+4: {DOT →  ● "."}, from: 2
+
+Chart: 3
+0: {name$ebnf$1 → name$ebnf$1 /[a-zA-Z0-9-_+]/ ● }, from: 1
+1: {name$ebnf$1 → name$ebnf$1 ● /[a-zA-Z0-9-_+]/}, from: 1
+2: {name → name$ebnf$1 ● }, from: 1
+3: {function → LAMBDA name ● DOT body}, from: 0
+4: {DOT →  ● "."}, from: 3
+
+Chart: 4
+0: {name$ebnf$1 → name$ebnf$1 /[a-zA-Z0-9-_+]/ ● }, from: 1
+1: {name$ebnf$1 → name$ebnf$1 ● /[a-zA-Z0-9-_+]/}, from: 1
+2: {name → name$ebnf$1 ● }, from: 1
+3: {function → LAMBDA name ● DOT body}, from: 0
+4: {DOT →  ● "."}, from: 4
+
+Chart: 5
+0: {DOT → "." ● }, from: 4
+1: {function → LAMBDA name DOT ● body}, from: 0
+2: {body →  ● expression}, from: 5
+3: {expression →  ● name}, from: 5
+4: {expression →  ● function}, from: 5
+5: {expression →  ● application}, from: 5
+6: {name →  ● name$ebnf$1}, from: 5
+7: {function →  ● LAMBDA name DOT body}, from: 5
+8: {application →  ● "(" function_expression _ argument_expression ")"}, from: 5
+9: {name$ebnf$1 →  ● /[a-zA-Z0-9-_+]/}, from: 5
+10: {name$ebnf$1 →  ● name$ebnf$1 /[a-zA-Z0-9-_+]/}, from: 5
+11: {LAMBDA →  ● "λ"}, from: 5
+
+Chart: 6
+0: {name$ebnf$1 → /[a-zA-Z0-9-_+]/ ● }, from: 5
+1: {name$ebnf$1 → name$ebnf$1 ● /[a-zA-Z0-9-_+]/}, from: 5
+2: {name → name$ebnf$1 ● }, from: 5
+3: {expression → name ● }, from: 5
+4: {body → expression ● }, from: 5
+5: {function → LAMBDA name DOT body ● }, from: 0
+6: {expression → function ● }, from: 0
+
+Chart: 7
+0: {name$ebnf$1 → name$ebnf$1 /[a-zA-Z0-9-_+]/ ● }, from: 5
+1: {name$ebnf$1 → name$ebnf$1 ● /[a-zA-Z0-9-_+]/}, from: 5
+2: {name → name$ebnf$1 ● }, from: 5
+3: {expression → name ● }, from: 5
+4: {body → expression ● }, from: 5
+5: {function → LAMBDA name DOT body ● }, from: 0
+6: {expression → function ● }, from: 0
+
+Chart: 8
+0: {name$ebnf$1 → name$ebnf$1 /[a-zA-Z0-9-_+]/ ● }, from: 5
+1: {name$ebnf$1 → name$ebnf$1 ● /[a-zA-Z0-9-_+]/}, from: 5
+2: {name → name$ebnf$1 ● }, from: 5
+3: {expression → name ● }, from: 5
+4: {body → expression ● }, from: 5
+5: {function → LAMBDA name DOT body ● }, from: 0
+6: {expression → function ● }, from: 0
+
+
+Parse results: 
+[
+  [
+    [
+      [ 'λ' ],
+      [ [ 'a', 'b', 'c' ] ],
+      ' => ',
+      [
+        [ [ [ 'a', 'b', 'c' ] ] ]
+      ]
+    ]
+  ]
+]
+(base) ken@ken-HP-ZBook-15-G2:~/nodespace/nearleyKSW$ nearley-test -i "λx.x" lambda01.js
+Table length: 5
+Number of parses: 1
+Parse Charts
+Chart: 0
+0: {expression →  ● name}, from: 0
+1: {expression →  ● function}, from: 0
+2: {expression →  ● application}, from: 0
+3: {name →  ● name$ebnf$1}, from: 0
+4: {function →  ● LAMBDA name DOT body}, from: 0
+5: {application →  ● "(" function_expression _ argument_expression ")"}, from: 0
+6: {name$ebnf$1 →  ● /[a-zA-Z0-9-_+]/}, from: 0
+7: {name$ebnf$1 →  ● name$ebnf$1 /[a-zA-Z0-9-_+]/}, from: 0
+8: {LAMBDA →  ● "λ"}, from: 0
+
+Chart: 1
+0: {LAMBDA → "λ" ● }, from: 0
+1: {function → LAMBDA ● name DOT body}, from: 0
+2: {name →  ● name$ebnf$1}, from: 1
+3: {name$ebnf$1 →  ● /[a-zA-Z0-9-_+]/}, from: 1
+4: {name$ebnf$1 →  ● name$ebnf$1 /[a-zA-Z0-9-_+]/}, from: 1
+
+Chart: 2
+0: {name$ebnf$1 → /[a-zA-Z0-9-_+]/ ● }, from: 1
+1: {name$ebnf$1 → name$ebnf$1 ● /[a-zA-Z0-9-_+]/}, from: 1
+2: {name → name$ebnf$1 ● }, from: 1
+3: {function → LAMBDA name ● DOT body}, from: 0
+4: {DOT →  ● "."}, from: 2
+
+Chart: 3
+0: {DOT → "." ● }, from: 2
+1: {function → LAMBDA name DOT ● body}, from: 0
+2: {body →  ● expression}, from: 3
+3: {expression →  ● name}, from: 3
+4: {expression →  ● function}, from: 3
+5: {expression →  ● application}, from: 3
+6: {name →  ● name$ebnf$1}, from: 3
+7: {function →  ● LAMBDA name DOT body}, from: 3
+8: {application →  ● "(" function_expression _ argument_expression ")"}, from: 3
+9: {name$ebnf$1 →  ● /[a-zA-Z0-9-_+]/}, from: 3
+10: {name$ebnf$1 →  ● name$ebnf$1 /[a-zA-Z0-9-_+]/}, from: 3
+11: {LAMBDA →  ● "λ"}, from: 3
+
+Chart: 4
+0: {name$ebnf$1 → /[a-zA-Z0-9-_+]/ ● }, from: 3
+1: {name$ebnf$1 → name$ebnf$1 ● /[a-zA-Z0-9-_+]/}, from: 3
+2: {name → name$ebnf$1 ● }, from: 3
+3: {expression → name ● }, from: 3
+4: {body → expression ● }, from: 3
+5: {function → LAMBDA name DOT body ● }, from: 0
+6: {expression → function ● }, from: 0
+
+
+Parse results: 
+[
+  [
+    [
+      [ 'λ' ],
+      [ [ 'x' ] ],
+      ' => ',
+      [
+        [ [ [ 'x' ] ] ]
+      ]
+    ]
+  ]
+]
+(base) ken@ken-HP-ZBook-15-G2:~/nodespace/nearleyKSW$  nearley-railroad lambda01.ne -o lambda01.html
+(base) ken@ken-HP-ZBook-15-G2:~/nodespace/nearleyKSW$ ls -al
+total 572
+drwxrwxr-x  2 ken ken   4096 Jul  9 16:27 .
+drwxrwxrwx 40 ken ken   4096 Apr 23 09:13 ..
+-rw-rw-r--  1 ken ken   8752 Jul  9 15:49 csscolor2023.js
+-rw-rw-r--  1 ken ken  21179 Jun  5  2020 csscolor.html
+-rw-rw-r--  1 ken ken   8752 Jun  5  2020 csscolor.js
+-rw-rw-r--  1 ken ken    692 Jun  5  2020 csscolor.ne
+-rw-rw-r--  1 ken ken   3110 Jun  7  2020 fipaAclEx01.txt
+-rw-rw-r--  1 ken ken  70875 Jun  7  2020 fipaAcl.html
+-rw-rw-r--  1 ken ken  23196 Jun  7  2020 fipaAcl.js
+-rw-rw-r--  1 ken ken   6709 Jun  7  2020 fipaAcl.ne
+-rw-rw-r--  1 ken ken 390864 Jun  6  2020 GajusMediumPost.pdf
+-rw-rw-r--  1 ken ken  10129 Jul  9 16:27 lambda01.html
+-rw-rw-r--  1 ken ken   2518 Jul  9 16:15 lambda01.js
+-rw-rw-r--  1 ken ken   1570 Jul  9 16:13 lambda01.ne
+(base) ken@ken-HP-ZBook-15-G2:~/nodespace/nearleyKSW$ 
+
+ken@ken-HP-ZBook-15-G2:~/nodespace/nearleyKSW$ nearley-test -i "λx.λy.λz.x" lambda01.js
+Parse results: 
+[
+  [
+    [
+      '',
+      [ [ 'x' ] ],
+      ' => ',
+      [
+        [
+          [
+            '',
+            [ [ 'y' ] ],
+            ' => ',
+            [
+              [
+                [
+                  '',
+                  [ [ 'z' ] ],
+                  ' => ',
+                  [
+                    [ [ [ 'x' ] ] ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ]
+]
+

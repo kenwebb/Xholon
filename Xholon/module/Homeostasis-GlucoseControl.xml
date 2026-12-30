@@ -1,0 +1,622 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XholonModule>
+  <XholonMap>
+   <Attribute_String roleName="ih"><![CDATA[
+<_-.XholonClass>
+
+      <ControlCenterbehavior superClass="Behavior"/>
+      <Intestines superClass="Script"/>
+      <AlphaCell superClass="Script"/>
+      <BetaCell superClass="Script"/>
+      <DeltaCell superClass="Script"/>
+      <MuscleCell superClass="Script"/>
+      <GlucoseTransporter superClass="Script">
+        <Glut/>
+        <GLUT1/>
+        <GLUT2/>
+        <GLUT3/>
+        <GLUT4/>
+      </GlucoseTransporter>
+      <Pathway superClass="Script">
+        <Glycolysis/>
+        <Gluconeogenesis/>
+      </Pathway>
+      <BrChannelGlucoseR superClass="Script"/>
+  <Chameleon/>
+  <Quantity/>
+  <GlucoseControlSystem/>
+  <Organ>
+    <Pancreas/>
+    <Liver/>
+    <Kidney/>
+    <BloodStream/>
+  </Organ>
+  <PancreaticIslet/>
+  <BloodVessel/>
+  <Plasma/>
+  <Cell>
+    <BloodCell/>
+    <PPCell/>
+    <FatCell/>
+  </Cell>
+  <CellMembrane/>
+  <CellBilayer/>
+  <Glucose/>
+  <Pyruvate/>
+  <Atp/>
+  <AminoAcid/>
+  <Glycogen/>
+  <Hormone>
+    <Insulin/>
+    <Glucagon/>
+    <Somatostatin/>
+  </Hormone>
+  <Glycerol/>
+  <FattyAcid/>
+  <Glycagen/>
+  <Stimulus/>
+  <Receptor/>
+  <ControlCenter/>
+  <Signal>
+    <EfferentSignal/>
+  </Signal>
+  <Effector/>
+  <SetPoint/>
+  <Homeostasis/>
+  <Food>
+    <Rabbit/>
+  </Food>
+  <DigestiveSystem/>
+
+</_-.XholonClass>
+    ]]></Attribute_String> <!-- end of ih -->
+    
+    <Attribute_String roleName="cd">
+    <!-- TODO for now, the cd content is being written to a separate tab called "cd" -->
+    <![CDATA[
+
+    ]]></Attribute_String> <!-- end of cd -->
+    
+    <Attribute_String roleName="csh"><![CDATA[
+<_-.csh>
+
+<Chameleon
+  xmlns:xi="http://www.w3.org/2001/XInclude">
+  <GlucoseControlSystem>
+    <Food amount="200"></Food>
+    <Pancreas>
+      <PancreaticIslet>
+        <AlphaCell implName="org.primordion.xholon.base.Behavior_gwtjs">
+          <![CDATA[var me, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  me.println(`${me.name()}`);
+},
+act: function() {
+  me.println(me.name());
+  me.append("<Glucagon/>");
+},
+processReceivedMessage: function(msg) {
+  me.println(`${me.name()} received msg |${msg.signal} ${msg.data}| from ${msg.sender.name()}`);
+}
+}
+//# sourceURL=AlphaCell.js]]>
+          <CellMembrane>
+            <CellBilayer></CellBilayer>
+            <Glut implName="org.primordion.xholon.base.Behavior_gwtjs">
+              <![CDATA[var me, mycell, celltype, plasma, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  // this.plant.xpath("ancestor::IslandSystem/PlantBehaviors").append(this.cnode.remove());
+  mycell = me.xpath("ancestor::CellMembrane/..");
+  celltype = mycell.xhc().name();
+  plasma = mycell.xpath("ancestor::GlucoseControlSystem/BloodVessel/Plasma");
+  me.println(`I am ${me.name()} inside a ${celltype} with access to ${plasma.name()}`);
+},
+act: function() {
+  me.println(me.name());
+  this.transport();
+  
+},
+processReceivedMessage: function(msg) {
+  me.println(`${me.name()} received msg |${msg.signal} ${msg.data}| from ${msg.sender.name()}`);
+},
+transport: function() {
+  switch(celltype) {
+  case "AlphaCell": break;
+  case "BetaCell": this.transportBeta(); break;
+  case "DeltaCell": break;
+  default: break;
+  }
+},
+transportBeta: function() {
+  if (plasma) {
+    me.println("I am a Beta Cell transporting glucose from a BloodVessel/Plasma");
+    const glucose = plasma.xpath("Glucose"); // Glucose is partly acting as a signal here
+    if (glucose) {
+      mycell.append(glucose.remove()); // the glucose remains as a potential source of energy
+      mycell.append("<Insulin/>");
+      //glucose.remove(); // move glucose to the Glycolysis Cycle to produce ATP  BetaCell should do this
+      // move insulin to the plasma  BetaCell should do this
+    }
+    else {
+      plasma = plasma.next();
+    }
+  }
+}
+}
+//# sourceURL=Glut.js]]>
+            </Glut>
+          </CellMembrane>
+        </AlphaCell>
+        <BetaCell implName="org.primordion.xholon.base.Behavior_gwtjs">
+          <![CDATA[var me, plasma, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  me.println(`${me.name()}`);
+  // NO me.append('<CellMembrane><CellBilayer/><GlucoseTransporter multiplicity="5"/></CellMembrane>');
+  plasma = me.xpath("ancestor::GlucoseControlSystem/BloodVessel/Plasma");
+},
+act: function() {
+  me.println(me.name());
+  //me.append("<Insulin/>");
+  const insulin = me.xpath("Insulin");
+  if (insulin) {
+    plasma.append(insulin.remove());
+  }
+},
+processReceivedMessage: function(msg) {
+  me.println(`${me.name()} received msg |${msg.signal} ${msg.data}| from ${msg.sender.name()}`);
+}
+}
+//# sourceURL=BetaCell.js]]>
+          <CellMembrane>
+            <CellBilayer></CellBilayer>
+            <Glut implName="org.primordion.xholon.base.Behavior_gwtjs">
+              <![CDATA[var me, mycell, celltype, plasma, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  // this.plant.xpath("ancestor::IslandSystem/PlantBehaviors").append(this.cnode.remove());
+  mycell = me.xpath("ancestor::CellMembrane/..");
+  celltype = mycell.xhc().name();
+  plasma = mycell.xpath("ancestor::GlucoseControlSystem/BloodVessel/Plasma");
+  me.println(`I am ${me.name()} inside a ${celltype} with access to ${plasma.name()}`);
+},
+act: function() {
+  me.println(me.name());
+  this.transport();
+  
+},
+processReceivedMessage: function(msg) {
+  me.println(`${me.name()} received msg |${msg.signal} ${msg.data}| from ${msg.sender.name()}`);
+},
+transport: function() {
+  switch(celltype) {
+  case "AlphaCell": break;
+  case "BetaCell": this.transportBeta(); break;
+  case "DeltaCell": break;
+  default: break;
+  }
+},
+transportBeta: function() {
+  if (plasma) {
+    me.println("I am a Beta Cell transporting glucose from a BloodVessel/Plasma");
+    const glucose = plasma.xpath("Glucose"); // Glucose is partly acting as a signal here
+    if (glucose) {
+      mycell.append(glucose.remove()); // the glucose remains as a potential source of energy
+      mycell.append("<Insulin/>");
+      //glucose.remove(); // move glucose to the Glycolysis Cycle to produce ATP  BetaCell should do this
+      // move insulin to the plasma  BetaCell should do this
+    }
+    else {
+      plasma = plasma.next();
+    }
+  }
+}
+}
+//# sourceURL=Glut.js]]>
+            </Glut>
+            <Glut implName="org.primordion.xholon.base.Behavior_gwtjs">
+              <![CDATA[var me, mycell, celltype, plasma, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  // this.plant.xpath("ancestor::IslandSystem/PlantBehaviors").append(this.cnode.remove());
+  mycell = me.xpath("ancestor::CellMembrane/..");
+  celltype = mycell.xhc().name();
+  plasma = mycell.xpath("ancestor::GlucoseControlSystem/BloodVessel/Plasma");
+  me.println(`I am ${me.name()} inside a ${celltype} with access to ${plasma.name()}`);
+},
+act: function() {
+  me.println(me.name());
+  this.transport();
+  
+},
+processReceivedMessage: function(msg) {
+  me.println(`${me.name()} received msg |${msg.signal} ${msg.data}| from ${msg.sender.name()}`);
+},
+transport: function() {
+  switch(celltype) {
+  case "AlphaCell": break;
+  case "BetaCell": this.transportBeta(); break;
+  case "DeltaCell": break;
+  default: break;
+  }
+},
+transportBeta: function() {
+  if (plasma) {
+    me.println("I am a Beta Cell transporting glucose from a BloodVessel/Plasma");
+    const glucose = plasma.xpath("Glucose"); // Glucose is partly acting as a signal here
+    if (glucose) {
+      mycell.append(glucose.remove()); // the glucose remains as a potential source of energy
+      mycell.append("<Insulin/>");
+      //glucose.remove(); // move glucose to the Glycolysis Cycle to produce ATP  BetaCell should do this
+      // move insulin to the plasma  BetaCell should do this
+    }
+    else {
+      plasma = plasma.next();
+    }
+  }
+}
+}
+//# sourceURL=Glut.js]]>
+            </Glut>
+            <Glut implName="org.primordion.xholon.base.Behavior_gwtjs">
+              <![CDATA[var me, mycell, celltype, plasma, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  // this.plant.xpath("ancestor::IslandSystem/PlantBehaviors").append(this.cnode.remove());
+  mycell = me.xpath("ancestor::CellMembrane/..");
+  celltype = mycell.xhc().name();
+  plasma = mycell.xpath("ancestor::GlucoseControlSystem/BloodVessel/Plasma");
+  me.println(`I am ${me.name()} inside a ${celltype} with access to ${plasma.name()}`);
+},
+act: function() {
+  me.println(me.name());
+  this.transport();
+  
+},
+processReceivedMessage: function(msg) {
+  me.println(`${me.name()} received msg |${msg.signal} ${msg.data}| from ${msg.sender.name()}`);
+},
+transport: function() {
+  switch(celltype) {
+  case "AlphaCell": break;
+  case "BetaCell": this.transportBeta(); break;
+  case "DeltaCell": break;
+  default: break;
+  }
+},
+transportBeta: function() {
+  if (plasma) {
+    me.println("I am a Beta Cell transporting glucose from a BloodVessel/Plasma");
+    const glucose = plasma.xpath("Glucose"); // Glucose is partly acting as a signal here
+    if (glucose) {
+      mycell.append(glucose.remove()); // the glucose remains as a potential source of energy
+      mycell.append("<Insulin/>");
+      //glucose.remove(); // move glucose to the Glycolysis Cycle to produce ATP  BetaCell should do this
+      // move insulin to the plasma  BetaCell should do this
+    }
+    else {
+      plasma = plasma.next();
+    }
+  }
+}
+}
+//# sourceURL=Glut.js]]>
+            </Glut>
+            <Glut implName="org.primordion.xholon.base.Behavior_gwtjs">
+              <![CDATA[var me, mycell, celltype, plasma, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  // this.plant.xpath("ancestor::IslandSystem/PlantBehaviors").append(this.cnode.remove());
+  mycell = me.xpath("ancestor::CellMembrane/..");
+  celltype = mycell.xhc().name();
+  plasma = mycell.xpath("ancestor::GlucoseControlSystem/BloodVessel/Plasma");
+  me.println(`I am ${me.name()} inside a ${celltype} with access to ${plasma.name()}`);
+},
+act: function() {
+  me.println(me.name());
+  this.transport();
+  
+},
+processReceivedMessage: function(msg) {
+  me.println(`${me.name()} received msg |${msg.signal} ${msg.data}| from ${msg.sender.name()}`);
+},
+transport: function() {
+  switch(celltype) {
+  case "AlphaCell": break;
+  case "BetaCell": this.transportBeta(); break;
+  case "DeltaCell": break;
+  default: break;
+  }
+},
+transportBeta: function() {
+  if (plasma) {
+    me.println("I am a Beta Cell transporting glucose from a BloodVessel/Plasma");
+    const glucose = plasma.xpath("Glucose"); // Glucose is partly acting as a signal here
+    if (glucose) {
+      mycell.append(glucose.remove()); // the glucose remains as a potential source of energy
+      mycell.append("<Insulin/>");
+      //glucose.remove(); // move glucose to the Glycolysis Cycle to produce ATP  BetaCell should do this
+      // move insulin to the plasma  BetaCell should do this
+    }
+    else {
+      plasma = plasma.next();
+    }
+  }
+}
+}
+//# sourceURL=Glut.js]]>
+            </Glut>
+            <Glut implName="org.primordion.xholon.base.Behavior_gwtjs">
+              <![CDATA[var me, mycell, celltype, plasma, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  // this.plant.xpath("ancestor::IslandSystem/PlantBehaviors").append(this.cnode.remove());
+  mycell = me.xpath("ancestor::CellMembrane/..");
+  celltype = mycell.xhc().name();
+  plasma = mycell.xpath("ancestor::GlucoseControlSystem/BloodVessel/Plasma");
+  me.println(`I am ${me.name()} inside a ${celltype} with access to ${plasma.name()}`);
+},
+act: function() {
+  me.println(me.name());
+  this.transport();
+  
+},
+processReceivedMessage: function(msg) {
+  me.println(`${me.name()} received msg |${msg.signal} ${msg.data}| from ${msg.sender.name()}`);
+},
+transport: function() {
+  switch(celltype) {
+  case "AlphaCell": break;
+  case "BetaCell": this.transportBeta(); break;
+  case "DeltaCell": break;
+  default: break;
+  }
+},
+transportBeta: function() {
+  if (plasma) {
+    me.println("I am a Beta Cell transporting glucose from a BloodVessel/Plasma");
+    const glucose = plasma.xpath("Glucose"); // Glucose is partly acting as a signal here
+    if (glucose) {
+      mycell.append(glucose.remove()); // the glucose remains as a potential source of energy
+      mycell.append("<Insulin/>");
+      //glucose.remove(); // move glucose to the Glycolysis Cycle to produce ATP  BetaCell should do this
+      // move insulin to the plasma  BetaCell should do this
+    }
+    else {
+      plasma = plasma.next();
+    }
+  }
+}
+}
+//# sourceURL=Glut.js]]>
+            </Glut>
+          </CellMembrane>
+          <Cytoplasm>
+            <Glycolysis implName="org.primordion.xholon.base.Behavior_gwtjs">var me, mycell, pyruvate, atp, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  me.println(`${me.name()}`);
+  mycell = me.parent().parent();
+  pyruvate = me.xpath("../Pyruvate");
+  atp = me.xpath("../Atp");
+},
+act: function() {
+  me.println(me.name());
+  me.println(`pyruvate ${pyruvate.name()} ${pyruvate.val()}`);
+  const glucose = mycell.xpath("Glucose");
+  if (glucose) {
+    pyruvate.inc(1);
+    atp.inc(1);
+    glucose.remove();
+  }
+}
+}
+//# sourceURL=Glycolysis.js</Glycolysis>
+            <Pyruvate></Pyruvate>
+            <Atp></Atp>
+          </Cytoplasm>
+        </BetaCell>
+        <DeltaCell implName="org.primordion.xholon.base.Behavior_gwtjs">
+          <![CDATA[var me, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  me.println(`${me.name()}`);
+},
+act: function() {
+  me.println(me.name());
+  me.append("<Somatostatin/>");
+},
+processReceivedMessage: function(msg) {
+  me.println(`${me.name()} received msg |${msg.signal} ${msg.data}| from ${msg.sender.name()}`);
+}
+}
+//# sourceURL=DeltaCell.js]]>
+        </DeltaCell>
+        <PPCell></PPCell>
+      </PancreaticIslet>
+    </Pancreas>
+    <Liver></Liver>
+    <Intestines implName="org.primordion.xholon.base.Behavior_gwtjs">
+      <![CDATA[var me, food, plasma, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  me.println(`${me.name()}`);
+  food = me.xpath("../Food");
+  plasma = me.xpath("../BloodVessel/Plasma");
+},
+act: function() {
+  me.println(me.name());
+  const foodval = food.amount; // food.val() does NOT work
+  if (foodval > 0) {
+    const newval = foodval - 1;
+    food.amount = foodval - 1;
+    plasma.append("<Glucose/>");
+  }
+}
+}
+//# sourceURL=Intestines.js]]>
+    </Intestines>
+    <BloodVessel>
+      <BloodCell></BloodCell>
+      <BloodCell></BloodCell>
+      <BloodCell></BloodCell>
+      <BloodCell></BloodCell>
+      <BloodCell></BloodCell>
+      <BloodCell></BloodCell>
+      <BloodCell></BloodCell>
+      <BloodCell></BloodCell>
+      <BloodCell></BloodCell>
+      <BloodCell></BloodCell>
+      <Plasma>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+      </Plasma>
+      <Plasma>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+      </Plasma>
+      <Plasma>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+      </Plasma>
+      <Plasma>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+      </Plasma>
+      <Plasma>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+      </Plasma>
+      <Plasma>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+      </Plasma>
+      <Plasma>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+        <Glucose></Glucose>
+      </Plasma>
+    </BloodVessel>
+    <MuscleCell implName="org.primordion.xholon.base.Behavior_gwtjs">var me, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  me.println(`${me.name()}`);
+},
+act: function() {
+  me.println(me.name());
+  // TODO take up Glucose from the Blood if Insulin is available in the Blood ???
+}
+}
+//# sourceURL=MuscleCell.js</MuscleCell>
+    <DigestiveSystem>
+      <Annotation>https://primordion.com/Xholon/gwt/Xholon.html?app=7d71e5fb775e139ded0b6a8e3b58f01c&src=gist&gui=clsc</Annotation>
+    </DigestiveSystem>
+    <Rabbit>
+      <Annotation>https://www.primordion.com/Xholon/gwt/Xholon.html?app=04bef197a0cc61a5a31d&src=gist&gui=none&hide=xhtabs,xhfooter</Annotation>
+    </Rabbit>
+    <BrChannelGlucoseR implName="org.primordion.xholon.base.Behavior_gwtjs">
+      <![CDATA[var me, bc, plasma, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  me.println(me.name());
+  console.log(me.name());
+  plasma = me.xpath("../BloodVessel/Plasma[2]");
+  bc = new BroadcastChannel('glucose_channel');
+  bc.onmessage = (event) => {
+    console.log(event);
+    const edata = event.data; // should be {Glucose: n} where n is the number of Glucose molecules
+    me.println(edata);
+    const json = JSON.parse(edata);
+    plasma.append(`<Glucose/>`);
+  };
+},
+act: function() {
+  me.println(me.name());
+}
+}
+//# sourceURL=BrChannelGlucoseR.js]]>
+    </BrChannelGlucoseR>
+    <Homeostasis roleName="Homeo1">
+      <SetPoint spval="12345"></SetPoint>
+      <Now nowval="0"></Now>
+      <Stimulus></Stimulus>
+      <Receptor></Receptor>
+      <ControlCenter>
+        <ControlCenterbehavior implName="org.primordion.xholon.base.Behavior_gwtjs">var me, beh = {
+postConfigure: function() {
+  me = this.cnode.parent();
+  me.println(me.name());
+},
+act: function() {
+  me.println(me.name());
+}
+}
+//# sourceURL=ControlCenterbehavior.js</ControlCenterbehavior>
+      </ControlCenter>
+      <Effector></Effector>
+    </Homeostasis>
+  </GlucoseControlSystem>
+</Chameleon>
+</_-.csh>
+    ]]></Attribute_String> <!-- end of csh -->
+    
+  </XholonMap>
+</XholonModule>
+

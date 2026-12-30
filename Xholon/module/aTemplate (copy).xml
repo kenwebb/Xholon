@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+A XholonModule template.
+Copy and paste, or drag, this entire text into any running Xholon app.
+-->
+<XholonModule>
+  <XholonMap>
+  
+    <Attribute_String roleName="ih"><![CDATA[
+<_-.XholonClass>
+  <Ten/>
+  <Eleven/>
+  <Twelve/>
+  <Twenty superClass="Avatar"/>
+  <Thirty superClass="Script"/>
+  <Forty superClass="Script"/>
+</_-.XholonClass>
+    ]]></Attribute_String>
+    
+    <Attribute_String roleName="cd"><![CDATA[
+<xholonClassDetails>
+  <Ten><Color>#ff0000</Color></Ten> <!-- red -->
+  <Eleven><Color>orange</Color></Eleven> <!-- orange #FFA500 -->
+  <Twelve><Color>rgb(255, 255, 0)</Color></Twelve> <!-- yellow -->
+  
+  <Thirty><DefaultContent>
+const ENABLED = false;
+var me, ava, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  ava = me.parent().parent();
+  if (!ava["subtrees"]) {
+    ava.action("param subtrees true");
+  }
+  ava.action("param transcript true");
+  me.println(me.name());
+},
+act: function() {
+  if (ENABLED) {
+    me.println(me.name() + " is acting ...");
+  }
+},
+processReceivedMessage: function(msg) {
+  this.doSomething(msg.data);
+},
+doSomething: function(data) {
+  me.println("doing something " + data);
+}
+}
+//# sourceURL=Thirtybehavior.js
+  </DefaultContent></Thirty>
+  
+  <Forty><DefaultContent>
+var me, ava, thirty, beh = {
+postConfigure: function() {
+  me = this.cnode;
+  me.println(me.name());
+  ava = me.xpath("../Twenty");
+  me.println(ava.name());
+  thirty = ava.subtrees.BehaviorsST.first();
+  me.println(thirty.name());
+},
+act: function() {
+  // TODO this message is delivered to the Avatar (Twenty), and not to the Avatar (Thirty) behavior
+  // NOTE that 101 is an Avatar-specific message signal, so don't use it
+  // public static final int SIGNAL_XHOLON_CONSOLE_REQ = -9;
+  //ava.msg(201, "who; where; Hello Avatar!");
+  //ava.msg(-9, "who; where; [Hello Avatar!]", me);
+  thirty.msg(201, "With love from Forty to Thirty", me);
+},
+processReceivedMessage: function(msg) {
+  me.println(msg.data);
+}
+}
+//# sourceURL=Fortybehavior.js
+  </DefaultContent></Forty>
+  
+</xholonClassDetails>
+    ]]></Attribute_String>
+    
+    <Attribute_String roleName="csh"><![CDATA[
+<_-.csh>
+  <Ten roleName="diez" energy="10">
+    <Eleven roleName="once" energy="11"/>
+    <Twelve roleName="doce" energy="12"/>
+  </Ten>
+  <Twenty>
+    <BehaviorsST>
+      <Thirty/>
+    </BehaviorsST>
+  </Twenty>
+  <Forty/>
+</_-.csh>
+    ]]></Attribute_String>
+    
+  </XholonMap>
+</XholonModule>
