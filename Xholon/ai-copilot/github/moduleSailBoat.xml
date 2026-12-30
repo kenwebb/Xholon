@@ -1,0 +1,113 @@
+<!--
+Ken Webb
+11 July 2025
+https://github.com/copilot/c/b42cdd0f-029e-4fab-837b-96a06f2ff1d4
+
+me:
+Use this as a template for a new module called moduleSailBoat.xml
+
+copilot:
+This new module, moduleSailBoat.xml, mirrors the structure of your moduleBoat.xml,
+but replaces the Canoe/Paddle with SailBoat/Sail, changes colors for visual distinction,
+and updates the behavior to allow movement based on a hypothetical wind direction (left, right, or forward).
+Adjust the behavior further as needed for your game's logic.
+-->
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+SailBoat (SailBoat and Sail) module. For use in Island game.
+A Sail is an Avatar tool.
+The Avatar uses a Sail as a tool to control a SailBoat in the Ocean.
+A SailBoat is just a container with no behavior.
+see TestTool in Island game
+  "use TestTool to test the Avatar apply command; TestTool has to be a GWT behavior"
+see Subtrees workbook  c12c030f739cf8127313b6dbe920aa50
+
+To use this module in the Island game:
+ - drag the entire contents into the current location (ex: CoastCell) of the system avatar
+ - result: an instance of SailBoat at the current location, and an instance of Sail in the avatar ToolsST subtree
+-->
+<XholonModule>
+  <XholonMap>
+  
+    <Attribute_String roleName="ih"><![CDATA[
+<_-.XholonClass>
+  <SailBoat/>
+  <Sail superClass="Script"/>
+</_-.XholonClass>
+    ]]></Attribute_String>
+    
+    <!-- color and behavior -->
+    <Attribute_String roleName="cd"><![CDATA[
+<xholonClassDetails>
+  
+  <SailBoat><Color>blue</Color></SailBoat>
+  
+  <Sail><Color>white</Color><DefaultContent>
+var me, ava, toolsST, beh = {
+
+postConfigure: function() {
+  me = this.cnode;
+  $wnd.console.log(me.name());
+  $wnd.console.log(me);
+  toolsST = null;
+  ava = $wnd.xh.avatar();
+  // ava.action('param subtrees true EdiblesST,WaterST,ToolsST,BehaviorsST,MaterialsST');
+  if (ava["subtrees"]) {
+    toolsST = ava.subtree('ToolsST');
+  }
+  if (toolsST) {
+    toolsST.append(me.remove()); // move this instance of Sail into the ToolsST subtree
+  }
+  else {
+    testTool.remove();
+  }
+},
+
+processReceivedSyncMessage: function(msg) {
+  var data = msg.data;
+  var str = me.name() + " received message";
+  if (data && (data.length)) {
+    for (var i = 0; i < data.length; i++) {
+      str += " " + data[i];
+    }
+    // data[0] should be an instance of SailBoat, which should be inside a gridCell
+    if (data[0]) {
+      var sailBoat = data[0];
+      if (sailBoat && (sailBoat.xhc().name() == "SailBoat")) {
+        var cell = sailBoat.parent();
+        var windDir = ava["windDir"] || "forward"; // "left", "right", "forward"
+        var nextCell = cell.port(0); // default: forward
+        switch (windDir) {
+          case "left": nextCell = cell.port(1); break;
+          case "right": nextCell = cell.port(3); break;
+          default: break;
+        }
+        // don't allow movement onto a LandCell
+        var nextCellName = nextCell && nextCell.xhc().name();
+        if (nextCell && !(nextCellName == "LandCell")) {
+          nextCell.append(sailBoat.remove());
+          ava.action("become this incognita n");
+        }
+      }
+    }
+  }
+  return null;
+}
+
+}
+//# sourceURL=Sailbehavior.js
+  </DefaultContent></Sail>
+
+</xholonClassDetails>
+    ]]></Attribute_String>
+    
+    <Attribute_String roleName="csh"><![CDATA[
+<_-.csh>
+  <SailBoat/>
+  <Sail/>
+</_-.csh>
+    ]]></Attribute_String>
+    
+  </XholonMap>
+</XholonModule>

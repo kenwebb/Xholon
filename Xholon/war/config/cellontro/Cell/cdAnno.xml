@@ -1,0 +1,1487 @@
+<_-.annos>
+	<!-- Model classes  TODO I have been unable to get this to be included -->
+  <StructuredClassifier>
+		<Anno>A structured classifier represents a class in the model that organizes and groups related biological entities or processes according to their structure and function.</Anno>
+  </StructuredClassifier>
+	<LifeTheUniverseAndEverything>
+		<Anno>This element humorously references the answer to life, the universe, and everything, often used as a placeholder for the root or most general class in a model hierarchy.</Anno>
+	</LifeTheUniverseAndEverything>
+
+	<Chromosome>
+		<Anno>A chromosome is a DNA molecule with part or all of the genetic material of an organism, essential for inheritance and cellular function.</Anno>
+	</Chromosome>
+	<Enzyme>
+		<Anno>An enzyme is a biological catalyst that speeds up chemical reactions in living organisms, playing crucial roles in metabolism and cellular processes.</Anno>
+	</Enzyme>
+	<Sucrase>
+		<Anno>Sucrase is an enzyme that catalyzes the hydrolysis of sucrose into glucose and fructose, important in carbohydrate digestion.</Anno>
+	</Sucrase>
+	<Acetylcholinesterase>
+		<Anno>Acetylcholinesterase is an enzyme that breaks down the neurotransmitter acetylcholine, terminating synaptic transmission at cholinergic synapses.</Anno>
+	</Acetylcholinesterase>
+	<Triose_P_Isomerase>
+		<Anno>Triose phosphate isomerase is an enzyme involved in glycolysis, catalyzing the reversible interconversion of dihydroxyacetone phosphate and glyceraldehyde 3-phosphate.</Anno>
+	</Triose_P_Isomerase>
+	<Phosphatidic_Acid_Phosphatase>
+		<Anno>This enzyme catalyzes the conversion of phosphatidic acid to diacylglycerol, a key step in lipid biosynthesis and signaling.</Anno>
+	</Phosphatidic_Acid_Phosphatase>
+	<GlycolysisEnzyme>
+		<Anno>This element groups enzymes that participate in glycolysis, the metabolic pathway that converts glucose into pyruvate and generates energy.</Anno>
+	</GlycolysisEnzyme>
+	<Hexokinase>
+		<Anno>Hexokinase is the first enzyme in glycolysis, catalyzing the phosphorylation of glucose to glucose-6-phosphate, trapping glucose within the cell.</Anno>
+	</Hexokinase>
+	<PhosphoGlucoIsomerase>
+		<Anno>Phosphoglucoisomerase catalyzes the conversion of glucose-6-phosphate to fructose-6-phosphate, the second step in glycolysis.</Anno>
+	</PhosphoGlucoIsomerase>
+	<PhosphoFructokinase>
+		<Anno>Phosphofructokinase is a key regulatory enzyme in glycolysis, catalyzing the phosphorylation of fructose-6-phosphate to fructose-1,6-bisphosphate.</Anno>
+	</PhosphoFructokinase>
+	<Aldolase>
+		<Anno>Aldolase splits fructose-1,6-bisphosphate into two three-carbon sugars during glycolysis, facilitating energy extraction from glucose.</Anno>
+	</Aldolase>
+	<TriosePhosphateIsomerase>
+		<Anno>Triose phosphate isomerase interconverts glyceraldehyde 3-phosphate and dihydroxyacetone phosphate, ensuring efficient glycolytic flux.</Anno>
+	</TriosePhosphateIsomerase>
+	<Glyceraldehyde_3_phosphateDehydrogenase>
+		<Anno>This enzyme catalyzes the oxidation and phosphorylation of glyceraldehyde 3-phosphate to 1,3-bisphosphoglycerate, producing NADH in glycolysis.</Anno>
+	</Glyceraldehyde_3_phosphateDehydrogenase>
+	<PhosphoGlycerokinase>
+		<Anno>Phosphoglycerate kinase catalyzes the transfer of a phosphate group from 1,3-bisphosphoglycerate to ADP, generating ATP in glycolysis.</Anno>
+	</PhosphoGlycerokinase>
+	<PhosphoGlyceromutase>
+		<Anno>Phosphoglycerate mutase shifts the phosphate group from the 3rd to the 2nd carbon of glycerate, converting 3-phosphoglycerate to 2-phosphoglycerate in glycolysis.</Anno>
+	</PhosphoGlyceromutase>
+	<Enolase>
+		<Anno>Enolase catalyzes the dehydration of 2-phosphoglycerate to phosphoenolpyruvate, a penultimate step in glycolysis.</Anno>
+	</Enolase>
+	<PyruvateKinase>
+		<Anno>Pyruvate kinase catalyzes the final step of glycolysis, transferring a phosphate from phosphoenolpyruvate to ADP, producing pyruvate and ATP.</Anno>
+	</PyruvateKinase>
+	<PyruvateDecarboxylase>
+		<Anno>Pyruvate decarboxylase converts pyruvate to acetaldehyde and carbon dioxide, a key step in alcoholic fermentation.</Anno>
+	</PyruvateDecarboxylase>
+	<LactateDehydrogenase>
+		<Anno>Lactate dehydrogenase catalyzes the conversion of pyruvate to lactate, playing a key role in anaerobic glycolysis and cellular energy metabolism.</Anno>
+	</LactateDehydrogenase>
+	<RcsEnzyme>
+		<Anno>This element groups enzymes involved in the regulation of glycogen metabolism, typically from the Rcs_GP_FSM model.</Anno>
+	</RcsEnzyme>
+	<AstrocyteCellBody>
+		<Anno>The astrocyte cell body is the main part of an astrocyte, a type of glial cell in the brain involved in supporting neurons and maintaining the blood-brain barrier.</Anno>
+	</AstrocyteCellBody>
+	<NeuronCellBody>
+		<Anno>The neuron cell body, or soma, contains the nucleus and is essential for the maintenance and function of neurons in the nervous system.</Anno>
+	</NeuronCellBody>
+	<SmallMolecule>
+		<Anno>Small molecules are low molecular weight organic compounds, including metabolites, ions, and signaling molecules.</Anno>
+	</SmallMolecule>
+	<TcaEnzyme>
+		<Anno>This element groups enzymes of the tricarboxylic acid (TCA) cycle, central to cellular respiration and energy production in mitochondria.</Anno>
+	</TcaEnzyme>
+	<MucosalCell>
+		<Anno>Mucosal cells line mucous membranes and are involved in secretion, absorption, and protection of internal body surfaces.</Anno>
+	</MucosalCell>
+	<SuccinylCoASynthetase>
+		<Anno>Succinyl-CoA synthetase catalyzes the reversible conversion of succinyl-CoA to succinate, producing GTP or ATP in the TCA cycle.</Anno>
+	</SuccinylCoASynthetase>
+	<MucosalCellMembrane>
+		<Anno>The mucosal cell membrane lines mucosal cells, aiding in secretion, absorption, and protection of body surfaces.</Anno>
+	</MucosalCellMembrane>
+	<LipidDisintegration>
+		<Anno>Lipid disintegration refers to the breakdown of lipid molecules, a process important in metabolism and membrane remodeling.</Anno>
+	</LipidDisintegration>
+	<Polysaccharide>
+		<Anno>Polysaccharides are complex carbohydrates composed of multiple sugar units, serving as energy storage molecules and structural components in cells.</Anno>
+	</Polysaccharide>
+	<Aconitase>
+		<Anno>Aconitase is an enzyme in the TCA cycle that catalyzes the isomerization of citrate to isocitrate via cis-aconitate.</Anno>
+	</Aconitase>
+	<TerminalButtonBilayer>
+		<Anno>The terminal button bilayer forms the membrane of the presynaptic terminal, involved in neurotransmitter release.</Anno>
+	</TerminalButtonBilayer>
+	<LipidBilayer>
+		<Anno>The lipid bilayer forms the fundamental structure of cell membranes, providing a barrier and matrix for membrane proteins.</Anno>
+	</LipidBilayer>
+	<PhosphoenolPyruvateCarboxykinase>
+		<Anno>This enzyme is involved in gluconeogenesis, converting oxaloacetate to phosphoenolpyruvate, enabling glucose synthesis from non-carbohydrate sources.</Anno>
+	</PhosphoenolPyruvateCarboxykinase>
+	<GPase>
+		<Anno>Glycogen phosphorylase (GPase) catalyzes the breakdown of glycogen to release glucose-1-phosphate during glycogenolysis.</Anno>
+	</GPase>
+	<CitrateSynthase>
+		<Anno>Citrate synthase catalyzes the first step of the TCA cycle, combining acetyl-CoA and oxaloacetate to form citrate.</Anno>
+	</CitrateSynthase>
+	<PyruvateCarboxylase>
+		<Anno>Pyruvate carboxylase catalyzes the conversion of pyruvate to oxaloacetate, a crucial step in gluconeogenesis and anaplerotic reactions.</Anno>
+	</PyruvateCarboxylase>
+	<EukaryoticCell>
+		<Anno>Eukaryotic cells are characterized by the presence of a true nucleus and other membrane-bound organelles, found in all organisms except bacteria and archaea.</Anno>
+	</EukaryoticCell>
+	<AxonHillock>
+		<Anno>The axon hillock is the region where the axon originates from the neuron cell body and where action potentials are initiated.</Anno>
+	</AxonHillock>
+	<AxonSegment>
+		<Anno>An axon segment is a portion of the axon, responsible for conducting electrical impulses along the neuron.</Anno>
+	</AxonSegment>
+	<BodyOfWater>
+		<Anno>A body of water refers to any significant accumulation of water, such as lakes, rivers, or oceans, relevant for biological and ecological contexts.</Anno>
+	</BodyOfWater>
+	<NervousSystemEntity>
+		<Anno>This element groups components of the nervous system, including central and peripheral structures.</Anno>
+  </NervousSystemEntity>
+	<Brain>
+		<Anno>The brain is the central organ of the nervous system, responsible for processing sensory information and coordinating bodily functions.</Anno>
+	</Brain>
+	<CentralNervousSystem>
+		<Anno>The central nervous system consists of the brain and spinal cord, integrating sensory input and motor output.</Anno>
+	</CentralNervousSystem>
+	<CerebralCortex>
+		<Anno>The cerebral cortex is the outer layer of the brain, involved in higher-order brain functions such as thought and perception.</Anno>
+	</CerebralCortex>
+	<Cerebrum>
+		<Anno>The cerebrum is the largest part of the brain, responsible for voluntary actions, intelligence, and memory.</Anno>
+	</Cerebrum>
+	<Diencephalon>
+		<Anno>The diencephalon is a brain region containing structures such as the thalamus and hypothalamus, involved in sensory and autonomic functions.</Anno>
+	</Diencephalon>
+	<DorsalHornLeft>
+		<Anno>The left dorsal horn is a region of the spinal cord that processes sensory information from the left side of the body.</Anno>
+	</DorsalHornLeft>
+	<DorsalHornRight>
+		<Anno>The right dorsal horn is a region of the spinal cord that processes sensory information from the right side of the body.</Anno>
+	</DorsalHornRight>
+	<DorsalRootGanglion>
+		<Anno>The dorsal root ganglion contains the cell bodies of sensory neurons that transmit signals to the spinal cord.</Anno>
+	</DorsalRootGanglion>
+	<ForeBrain>
+		<Anno>The forebrain is the anterior part of the brain, including the cerebrum, thalamus, and hypothalamus.</Anno>
+	</ForeBrain>
+	<HindBrain>
+		<Anno>The hindbrain is a region at the base of the brain, including the cerebellum, pons, and medulla oblongata.</Anno>
+	</HindBrain>
+	<HypoThalamus>
+		<Anno>The hypothalamus is a brain region that regulates homeostasis, hormone release, and autonomic functions.</Anno>
+	</HypoThalamus>
+	<LateralGeniculateNucleus>
+		<Anno>The lateral geniculate nucleus is a relay center in the thalamus for visual information from the retina to the cortex.</Anno>
+	</LateralGeniculateNucleus>
+	<MidBrain>
+		<Anno>The midbrain is a portion of the brainstem involved in vision, hearing, and motor control.</Anno>
+	</MidBrain>
+	<MotorCortex>
+		<Anno>The motor cortex is a region of the cerebral cortex involved in planning and executing voluntary movements.</Anno>
+	</MotorCortex>
+	<PeripheralNervousSystem>
+		<Anno>The peripheral nervous system consists of nerves and ganglia outside the brain and spinal cord, connecting the CNS to limbs and organs.</Anno>
+	</PeripheralNervousSystem>
+	<PrimaryVisualCortex>
+		<Anno>The primary visual cortex is the brain region responsible for processing visual information from the eyes.</Anno>
+	</PrimaryVisualCortex>
+	<Retina>
+		<Anno>The retina is the light-sensitive layer at the back of the eye that detects light and sends signals to the brain.</Anno>
+	</Retina>
+	<RetinaConesAndRods>
+		<Anno>Cones and rods are photoreceptor cells in the retina responsible for color vision and low-light vision, respectively.</Anno>
+	</RetinaConesAndRods>
+	<SpinalCord>
+		<Anno>The spinal cord is a long, thin structure that transmits neural signals between the brain and the rest of the body.</Anno>
+	</SpinalCord>
+	<SpinalCordRegion>
+		<Anno>This element groups the anatomical regions of the spinal cord.</Anno>
+	</SpinalCordRegion>
+	<SpinalCordCervicalRegion>
+		<Anno>The cervical region of the spinal cord controls signals to the neck, arms, and diaphragm.</Anno>
+	</SpinalCordCervicalRegion>
+	<SpinalCordCoccygealRegion>
+		<Anno>The coccygeal region is the terminal portion of the spinal cord near the tailbone.</Anno>
+	</SpinalCordCoccygealRegion>
+	<SpinalCordLumbarRegion>
+		<Anno>The lumbar region of the spinal cord controls signals to the lower back and legs.</Anno>
+	</SpinalCordLumbarRegion>
+	<SpinalCordSacralRegion>
+		<Anno>The sacral region of the spinal cord controls signals to the pelvic organs and lower limbs.</Anno>
+	</SpinalCordSacralRegion>
+	<SpinalCordThoracicRegion>
+		<Anno>The thoracic region of the spinal cord controls signals to the torso and parts of the arms.</Anno>
+	</SpinalCordThoracicRegion>
+	<Thalamus>
+		<Anno>The thalamus is a brain structure that acts as a relay station for sensory and motor signals to the cerebral cortex.</Anno>
+	</Thalamus>
+	<VentralHornLeft>
+		<Anno>The left ventral horn is a region of the spinal cord involved in motor control of the left side of the body.</Anno>
+	</VentralHornLeft>
+	<VentralHornRight>
+		<Anno>The right ventral horn is a region of the spinal cord involved in motor control of the right side of the body.</Anno>
+	</VentralHornRight>
+	<CirculatorySystem>
+		<Anno>The circulatory system is responsible for transporting blood, nutrients, gases, and wastes throughout the body.</Anno>
+	</CirculatorySystem>
+	<Colon>
+		<Anno>The colon is a major part of the large intestine, involved in water absorption and feces formation.</Anno>
+	</Colon>
+	<TranscriptionFactorR>
+		<Anno>This element groups transcription factors of the R family, which regulate gene expression.</Anno>
+	</TranscriptionFactorR>
+	<Ctf>
+		<Anno>Ctf is a specific transcription factor involved in the regulation of gene expression.</Anno>
+	</Ctf>
+	<Sp1>
+		<Anno>Sp1 is a transcription factor that binds to GC-rich motifs in DNA and regulates many genes.</Anno>
+	</Sp1>
+	<Dendrite>
+		<Anno>A dendrite is a branched projection of a neuron that receives electrical signals from other neurons.</Anno>
+	</Dendrite>
+	<Dendrites>
+		<Anno>Dendrites collectively refer to all the dendritic branches of a neuron, facilitating synaptic input.</Anno>
+	</Dendrites>
+	<DigestedFood>
+		<Anno>Digested food represents the products of digestion, ready for absorption by the body.</Anno>
+	</DigestedFood>
+	<DigestiveSystem>
+		<Anno>The digestive system is responsible for breaking down food and absorbing nutrients.</Anno>
+	</DigestiveSystem>
+	<Dna>
+		<Anno>DNA (deoxyribonucleic acid) is the molecule that carries genetic instructions for life.</Anno>
+	</Dna>
+	<CelestialBody>
+		<Anno>This element represents celestial bodies, such as planets or stars, relevant for modeling cosmic or planetary systems.</Anno>
+	</CelestialBody>
+		<Earth>
+			<Anno>Earth is the third planet from the Sun and the only known planet to support life.</Anno>
+		</Earth>
+		<Sun>
+			<Anno>The Sun is the star at the center of the solar system, providing light and energy to Earth.</Anno>
+		</Sun>
+	<EndoplasmicReticulum>
+		<Anno>The endoplasmic reticulum is an organelle involved in protein and lipid synthesis, with rough and smooth regions.</Anno>
+	</EndoplasmicReticulum>
+		<RoughEr>
+			<Anno>Rough ER is studded with ribosomes and is involved in protein synthesis and processing.</Anno>
+		</RoughEr>
+		<SmoothEr>
+			<Anno>Smooth ER lacks ribosomes and is involved in lipid synthesis and detoxification.</Anno>
+		</SmoothEr>
+	<Endosome>
+		<Anno>An endosome is a membrane-bound compartment involved in sorting and trafficking of internalized molecules.</Anno>
+	</Endosome>
+	<EnclosedSpace>
+		<Anno>An enclosed space refers to any bounded compartment within a cell or organism, such as organelles or cavities.</Anno>
+	</EnclosedSpace>
+		<CellularSpace>
+			<Anno>Cellular space is the internal environment of a cell, containing organelles and cytoplasm.</Anno>
+		</CellularSpace>
+			<CisternalSpace>
+				<Anno>Cisternal space is the space within the cisternae of the endoplasmic reticulum or Golgi apparatus.</Anno>
+			</CisternalSpace>
+			<Cytoplasm>
+				<Anno>The cytoplasm is the jelly-like material within a cell, excluding the nucleus, where most cellular activities occur.</Anno>
+			</Cytoplasm>
+			<EndosomeSpace>
+				<Anno>Endosome space is the lumen of an endosome, where sorting and processing of internalized substances occur.</Anno>
+			</EndosomeSpace>
+			<GolgiSpace>
+				<Anno>Golgi space is the internal compartment of the Golgi apparatus, involved in protein modification and packaging.</Anno>
+			</GolgiSpace>
+			<Matrix>
+				<Anno>The matrix is the innermost compartment of mitochondria, containing enzymes for the TCA cycle.</Anno>
+			</Matrix>
+			<MitochondrialIntermembraneSpace>
+				<Anno>This space is located between the inner and outer mitochondrial membranes, involved in cellular respiration.</Anno>
+			</MitochondrialIntermembraneSpace>
+			<Nucleoplasm>
+				<Anno>The nucleoplasm is the semi-fluid matrix inside the nucleus, supporting chromatin and nucleoli.</Anno>
+			</Nucleoplasm>
+			<SynapticVesicleSpace>
+				<Anno>Synaptic vesicle space is the interior of synaptic vesicles, where neurotransmitters are stored before release.</Anno>
+			</SynapticVesicleSpace>
+			<TerminalButtonPlasm>
+				<Anno>The terminal button plasm is the cytoplasm of the presynaptic terminal, involved in neurotransmitter release.</Anno>
+			</TerminalButtonPlasm>
+		<SynapticCleft>
+			<Anno>The synaptic cleft is the gap between neurons at a synapse, across which neurotransmitters diffuse.</Anno>
+		</SynapticCleft>
+		<BloodPlasma>
+			<Anno>Blood plasma is the liquid component of blood, carrying cells and dissolved substances throughout the body.</Anno>
+		</BloodPlasma>
+		<BoneMarrow>
+			<Anno>Bone marrow is the soft tissue inside bones, responsible for producing blood cells.</Anno>
+		</BoneMarrow>
+		<ExtraCellularSpace>
+			<Anno>Extracellular space encompasses all body fluid outside cells, providing a medium for nutrient and waste exchange.</Anno>
+		</ExtraCellularSpace>
+	<Esophagus>
+		<Anno>The esophagus is a muscular tube that conveys food from the mouth to the stomach.</Anno>
+	</Esophagus>
+	<Eye>
+		<Anno>The eye is the organ of vision, detecting light and transmitting visual information to the brain.</Anno>
+	</Eye>
+	<Fibril>
+		<Anno>A fibril is a small, thread-like structure, often found in muscle or connective tissue.</Anno>
+	</Fibril>
+	<Food>
+		<Anno>Food refers to any substance consumed to provide nutritional support for an organism.</Anno>
+	</Food>
+	<Sensor>
+		<Anno>A sensor is a specialized cell or structure that detects environmental stimuli and transmits signals to the nervous system.</Anno>
+	</Sensor>
+	<FreeNerveEnding>
+		<Anno>Free nerve endings are unspecialized nerve fibers that detect pain, temperature, and touch.</Anno>
+	</FreeNerveEnding>
+	<MechanoReceptor>
+		<Anno>Mechanoreceptors are sensory receptors that respond to mechanical pressure or distortion.</Anno>
+	</MechanoReceptor>
+	<PhotoReceptor>
+		<Anno>Photoreceptors are specialized cells in the retina that detect light and enable vision.</Anno>
+	</PhotoReceptor>
+	<ConeOuterSegment>
+		<Anno>The cone outer segment is the part of a cone cell in the retina responsible for color vision.</Anno>
+  </ConeOuterSegment>
+	<Gaia>
+		<Anno>Gaia is a concept representing Earth as a living system, integrating ecological and planetary processes.</Anno>
+	</Gaia>
+	<SimpleEcology>
+		<Anno>Simple ecology refers to a basic ecosystem model, illustrating interactions among organisms and their environment.</Anno>
+	</SimpleEcology>
+	<SingleCell>
+		<Anno>A single cell represents the simplest unit of life, capable of independent existence and reproduction.</Anno>
+	</SingleCell>
+	<GolgiComplex>
+		<Anno>The Golgi complex is an organelle involved in modifying, sorting, and packaging proteins and lipids for secretion or delivery to other organelles.</Anno>
+	</GolgiComplex>
+	<GolgiSaccule>
+		<Anno>A Golgi saccule is a flattened membrane-bound compartment within the Golgi apparatus.</Anno>
+	</GolgiSaccule>
+	<Granule>
+		<Anno>A granule is a small particle or vesicle within cells, often storing substances such as hormones or enzymes.</Anno>
+	</Granule>
+	<Heart>
+		<Anno>The heart is a muscular organ that pumps blood throughout the circulatory system.</Anno>
+	</Heart>
+	<Animal>
+		<Anno>This element represents an animal, a multicellular organism that consumes organic material and is capable of voluntary movement.</Anno>
+	</Animal>
+	<HumanBeing>
+		<Anno>A human being is a member of the species Homo sapiens, characterized by advanced cognitive abilities and social behavior.</Anno>
+	</HumanBeing>
+	<Land>
+		<Anno>Land refers to the solid surface of the Earth, supporting terrestrial life and ecosystems.</Anno>
+	</Land>
+	<LargeIntestine>
+		<Anno>The large intestine is the final section of the digestive tract, absorbing water and forming feces.</Anno>
+	</LargeIntestine>
+	<Atrium>
+		<Anno>An atrium is one of the two upper chambers of the heart that receives blood returning to the heart.</Anno>
+	</Atrium>
+	<LeftAtrium>
+		<Anno>The left atrium receives oxygenated blood from the lungs and pumps it into the left ventricle.</Anno>
+	</LeftAtrium>
+	<RightAtrium>
+		<Anno>The right atrium receives deoxygenated blood from the body and pumps it into the right ventricle.</Anno>
+	</RightAtrium>
+	<Ventricle>
+		<Anno>A ventricle is one of the two lower chambers of the heart that pumps blood out to the lungs or the rest of the body.</Anno>
+	</Ventricle>
+	<MerkelsDisk>
+		<Anno>Merkel's disk is a mechanoreceptor in the skin responsible for sensing light touch and texture.</Anno>
+	</MerkelsDisk>
+	<MuscleSpindle>
+		<Anno>A muscle spindle is a sensory receptor within the muscle that detects changes in muscle length and helps regulate contraction.</Anno>
+	</MuscleSpindle>
+	<PacinianCorpuscle>
+		<Anno>Pacinian corpuscle is a mechanoreceptor that detects deep pressure and vibration in the skin and tissues.</Anno>
+	</PacinianCorpuscle>
+	<RuffinisCorpuscle>
+		<Anno>Ruffini's corpuscle is a mechanoreceptor that responds to sustained pressure and skin stretch.</Anno>
+	</RuffinisCorpuscle>
+	<RodOuterSegment>
+		<Anno>The rod outer segment is part of a rod cell in the retina, involved in low-light vision.</Anno>
+	</RodOuterSegment>
+	<ChloroplastFluid>
+		<Anno>Chloroplast fluid, or stroma, is the internal matrix of chloroplasts where the Calvin cycle occurs.</Anno>
+	</ChloroplastFluid>
+	<LysosomeFluid>
+		<Anno>Lysosome fluid contains hydrolytic enzymes responsible for breaking down waste materials and cellular debris.</Anno>
+	</LysosomeFluid>
+	<PerinuclearFluid>
+		<Anno>Perinuclear fluid is the substance found between the nuclear envelope and the cytoplasm.</Anno>
+	</PerinuclearFluid>
+	<PeroxisomeFluid>
+		<Anno>Peroxisome fluid contains enzymes involved in lipid metabolism and detoxification of harmful substances.</Anno>
+	</PeroxisomeFluid>
+	<SecretoryVesicleFluid>
+		<Anno>Secretory vesicle fluid is the internal content of vesicles that transport and release substances outside the cell.</Anno>
+	</SecretoryVesicleFluid>
+	<Sphingolipid>
+		<Anno>Sphingolipids are a class of lipids important for cell membrane structure and signaling.</Anno>
+	</Sphingolipid>
+	<Spoke>
+		<Anno>A spoke is a structural component, often referring to radial elements in cellular structures like centrioles.</Anno>
+	</Spoke>
+	<Steroid>
+		<Anno>Steroids are organic compounds with four fused rings, serving as hormones and structural components of membranes.</Anno>
+	</Steroid>
+	<Cholesterol>
+		<Anno>Cholesterol is a type of lipid that is essential for cell membrane fluidity and as a precursor for steroid hormones.</Anno>
+	</Cholesterol>
+	<SteroidHormone>
+		<Anno>Steroid hormones are signaling molecules derived from cholesterol, regulating various physiological processes.</Anno>
+	</SteroidHormone>
+	<Androgen>
+		<Anno>Androgens are steroid hormones that regulate the development and maintenance of male characteristics.</Anno>
+	</Androgen>
+	<Testosterone>
+		<Anno>Testosterone is the primary male sex hormone, important for the development of male reproductive tissues and secondary sexual characteristics.</Anno>
+	</Testosterone>
+	<Estrogen>
+		<Anno>Estrogens are primary female sex hormones involved in the regulation of the reproductive system and secondary sexual characteristics.</Anno>
+	</Estrogen>
+	<Estradiol>
+		<Anno>Estradiol is the most potent form of estrogen, playing a key role in reproductive and sexual function.</Anno>
+	</Estradiol>
+	<Progesterone>
+		<Anno>Progesterone is a steroid hormone involved in the menstrual cycle, pregnancy, and embryogenesis.</Anno>
+	</Progesterone>
+	<StromaLamellae>
+		<Anno>Stroma lamellae are membrane structures within chloroplasts that connect grana stacks and facilitate transport.</Anno>
+	</StromaLamellae>
+	<TRna>
+		<Anno>tRNA (transfer RNA) is a molecule that helps decode mRNA sequences into proteins during translation.</Anno>
+	</TRna>
+	<Thylakoid>
+		<Anno>Thylakoids are membrane-bound compartments inside chloroplasts, the site of the light-dependent reactions of photosynthesis.</Anno>
+	</Thylakoid>
+	<TranscriptionComplexI>
+		<Anno>Transcription Complex I is a protein assembly involved in the initiation of gene transcription.</Anno>
+	</TranscriptionComplexI>
+	<Triglyceride>
+		<Anno>Triglycerides are the main constituents of body fat in humans and animals, serving as energy storage molecules.</Anno>
+	</Triglyceride>
+	<Vacuole>
+		<Anno>A vacuole is a membrane-bound organelle in cells, involved in storage and maintaining cellular homeostasis.</Anno>
+	</Vacuole>
+	<SecretoryVesicle>
+		<Anno>A secretory vesicle is a membrane-bound sac that transports and releases substances from the cell.</Anno>
+	</SecretoryVesicle>
+	<Viroid>
+		<Anno>A viroid is a small, infectious pathogen composed only of a short strand of circular RNA, affecting plants.</Anno>
+	</Viroid>
+	<Virus>
+		<Anno>A virus is a microscopic infectious agent that replicates only inside the living cells of organisms.</Anno>
+	</Virus>
+	<VoltageGatedKChannel>
+		<Anno>Voltage-gated potassium channels are membrane proteins that open in response to changes in membrane potential, allowing K+ ions to pass through.</Anno>
+	</VoltageGatedKChannel>
+	<VoltageGatedNaChannel>
+		<Anno>Voltage-gated sodium channels are membrane proteins that open in response to membrane depolarization, allowing Na+ ions to enter the cell and initiate action potentials.</Anno>
+	</VoltageGatedNaChannel>
+	<PhosphateGroup>
+		<Anno>A phosphate group is a functional group consisting of a phosphorus atom bonded to four oxygen atoms, playing a crucial role in energy transfer, signaling, and the structure of nucleic acids and phospholipids.</Anno>
+	</PhosphateGroup>
+  <ACarbon>
+    <Anno>ACarbon refers to a carbon atom or moiety, often used in molecular modeling to represent a generic carbon group.</Anno>
+  </ACarbon>
+  <Acetate>
+    <Anno>Acetate is a short-chain fatty acid and the conjugate base of acetic acid, important in metabolism and biosynthetic pathways.</Anno>
+  </Acetate>
+  <AcetylCoA>
+    <Anno>Acetyl-CoA is a central metabolic intermediate, carrying acetyl groups for the TCA cycle, fatty acid synthesis, and other pathways.</Anno>
+  </AcetylCoA>
+  <Aconitase>
+    <Anno>Aconitase is an enzyme in the TCA cycle that catalyzes the isomerization of citrate to isocitrate via cis-aconitate.</Anno>
+  </Aconitase>
+  <Adenine>
+    <Anno>Adenine is a purine nucleobase found in DNA and RNA, pairing with thymine in DNA and uracil in RNA.</Anno>
+  </Adenine>
+  <AfferentCentralNeuron>
+    <Anno>An afferent central neuron transmits sensory signals from the periphery to the central nervous system.</Anno>
+  </AfferentCentralNeuron>
+  <A_Ketoglutarate>
+    <Anno>Alpha-ketoglutarate is a key intermediate in the TCA cycle, involved in amino acid metabolism and energy production.</Anno>
+  </A_Ketoglutarate>
+  <A_KetoglutarateDehydrogenase>
+    <Anno>Alpha-ketoglutarate dehydrogenase is an enzyme in the TCA cycle that catalyzes the conversion of alpha-ketoglutarate to succinyl-CoA.</Anno>
+  </A_KetoglutarateDehydrogenase>
+  <Ala>
+    <Anno>Ala is the three-letter code for alanine, a non-essential amino acid involved in protein synthesis and energy metabolism.</Anno>
+  </Ala>
+  <AlcoholDehydrogenase>
+    <Anno>Alcohol dehydrogenase is an enzyme that catalyzes the oxidation of alcohols to aldehydes or ketones, important in metabolism.</Anno>
+  </AlcoholDehydrogenase>
+  <AminoAcid>
+    <Anno>An amino acid is an organic molecule that serves as the building block of proteins, containing both amino and carboxyl groups.</Anno>
+  </AminoAcid>
+  <AminoAcidPalette>
+    <Anno>An amino acid palette is a collection or set of amino acids, often used for modeling or visualization purposes.</Anno>
+  </AminoAcidPalette>
+  <AminoGroup>
+    <Anno>An amino group is a functional group consisting of a nitrogen atom attached to one or more hydrogen atoms, characteristic of amines and amino acids.</Anno>
+  </AminoGroup>
+  <Amp>
+    <Anno>Adenosine monophosphate (AMP) is a nucleotide involved in cellular energy transfer and signaling.</Anno>
+  </Amp>
+  <AmpaKainateReceptor>
+    <Anno>AMPA/kainate receptors are ionotropic glutamate receptors involved in fast synaptic transmission in the central nervous system.</Anno>
+  </AmpaKainateReceptor>
+  <AnchorProtein>
+    <Anno>Anchor proteins are molecules that attach cellular structures to membranes or other proteins, aiding in cell organization and signaling.</Anno>
+  </AnchorProtein>
+  <Archebacteria>
+    <Anno>Archebacteria (Archaea) are a domain of single-celled microorganisms distinct from bacteria and eukaryotes, often living in extreme environments.</Anno>
+  </Archebacteria>
+  <Arg>
+    <Anno>Arg is the three-letter code for arginine, an amino acid important for protein synthesis and the urea cycle.</Anno>
+  </Arg>
+  <Artery>
+    <Anno>An artery is a blood vessel that carries oxygenated blood away from the heart to the tissues of the body.</Anno>
+  </Artery>
+  <Asn>
+    <Anno>Asn is the three-letter code for asparagine, an amino acid involved in protein synthesis and metabolic regulation.</Anno>
+  </Asn>
+  <Asp>
+    <Anno>Asp is the three-letter code for aspartic acid, an amino acid involved in the biosynthesis of other amino acids and in the urea cycle.</Anno>
+  </Asp>
+  <Astrocyte>
+    <Anno>An astrocyte is a type of glial cell in the central nervous system that supports neurons and maintains the blood-brain barrier.</Anno>
+  </Astrocyte>
+  <AstrocyteFoot>
+    <Anno>An astrocyte foot is an extension of an astrocyte that contacts blood vessels or neurons, helping regulate the blood-brain barrier and synaptic function.</Anno>
+  </AstrocyteFoot>
+  <AstrocyteFootCapillary>
+    <Anno>The astrocyte foot capillary refers to the interface between astrocyte end-feet and capillaries, crucial for nutrient exchange and barrier function.</Anno>
+  </AstrocyteFootCapillary>
+  <AstrocyteFootNeuron>
+    <Anno>The astrocyte foot neuron is the interface where astrocyte end-feet contact neurons, modulating synaptic activity and signaling.</Anno>
+  </AstrocyteFootNeuron>
+  <AstrocyteWithInnards>
+    <Anno>An astrocyte with innards refers to a model or representation of an astrocyte showing internal structures or organelles.</Anno>
+  </AstrocyteWithInnards>
+  <Atmosphere>
+    <Anno>The atmosphere is the layer of gases surrounding Earth, essential for life and climate regulation.</Anno>
+  </Atmosphere>
+  <AttributeMp>
+    <Anno>AttributeMp represents membrane potential, the voltage difference across a cell membrane, crucial for nerve impulse transmission.</Anno>
+  </AttributeMp>
+  <Axon>
+    <Anno>An axon is a long, slender projection of a neuron that conducts electrical impulses away from the cell body.</Anno>
+  </Axon>
+  <AxonBilayer>
+    <Anno>The axon bilayer is the lipid bilayer membrane surrounding an axon, involved in action potential propagation.</Anno>
+  </AxonBilayer>
+  <AxonMembrane>
+    <Anno>The axon membrane is the plasma membrane enclosing the axon, containing ion channels for nerve impulse transmission.</Anno>
+  </AxonMembrane>
+  <AxonSegmentSplitter>
+    <Anno>An axon segment splitter is a structural or conceptual model that divides an axon into functional or anatomical segments.</Anno>
+  </AxonSegmentSplitter>
+  <Base>
+    <Anno>A base is a chemical species that can accept hydrogen ions; in genetics, it refers to nitrogenous bases in DNA and RNA.</Anno>
+  </Base>
+  <BaseSugar>
+    <Anno>Base sugar refers to the sugar component of a nucleotide, either ribose (in RNA) or deoxyribose (in DNA).</Anno>
+  </BaseSugar>
+  <BipolarCell>
+    <Anno>A bipolar cell is a type of neuron in the retina that transmits signals from photoreceptors to ganglion cells.</Anno>
+  </BipolarCell>
+  <BloodVessel>
+    <Anno>A blood vessel is a tubular structure that carries blood throughout the body, including arteries, veins, and capillaries.</Anno>
+  </BloodVessel>
+  <BovineRibonuclease>
+    <Anno>Bovine ribonuclease is an enzyme from cattle that catalyzes the degradation of RNA into smaller components.</Anno>
+  </BovineRibonuclease>
+  <BovineRibonucleaseMolecule>
+    <Anno>A bovine ribonuclease molecule is the molecular form of the ribonuclease enzyme derived from cattle.</Anno>
+  </BovineRibonucleaseMolecule>
+  <BovineRibonucleasePP>
+    <Anno>Bovine ribonuclease PP refers to a specific processed or variant form of the ribonuclease enzyme from cattle.</Anno>
+  </BovineRibonucleasePP>
+  <BovineRibonucleaseWithAaActors>
+    <Anno>Bovine ribonuclease with AA actors is a model or representation of the enzyme with associated amino acid residues or actors.</Anno>
+  </BovineRibonucleaseWithAaActors>
+  <Ca>
+    <Anno>Ca is the chemical symbol for calcium, an essential mineral involved in bone structure, signaling, and muscle contraction.</Anno>
+  </Ca>
+  <Capillary>
+    <Anno>A capillary is the smallest type of blood vessel, facilitating the exchange of oxygen, nutrients, and wastes between blood and tissues.</Anno>
+  </Capillary>
+  <CarbonDioxide>
+    <Anno>Carbon dioxide (CO₂) is a colorless gas produced by cellular respiration and used by plants in photosynthesis.</Anno>
+  </CarbonDioxide>
+  <CarboxylGroup>
+    <Anno>A carboxyl group is a functional group consisting of a carbon atom double-bonded to an oxygen and single-bonded to a hydroxyl group, characteristic of carboxylic acids.</Anno>
+  </CarboxylGroup>
+  <CeliacGanglion>
+    <Anno>The celiac ganglion is a cluster of nerve cells in the abdomen that innervates abdominal organs.</Anno>
+  </CeliacGanglion>
+  <CellBilayer>
+    <Anno>The cell bilayer is the double-layered structure of cell membranes, composed mainly of phospholipids.</Anno>
+  </CellBilayer>
+  <CellMembrane>
+    <Anno>The cell membrane is the semipermeable membrane surrounding the cytoplasm of a cell, controlling the movement of substances in and out.</Anno>
+  </CellMembrane>
+  <CellularSolution>
+    <Anno>Cellular solution refers to the aqueous environment within cells, containing ions, molecules, and organelles.</Anno>
+  </CellularSolution>
+  <CellWall>
+    <Anno>The cell wall is a rigid outer layer found in plants, fungi, and some bacteria, providing structural support and protection.</Anno>
+  </CellWall>
+  <CentralNeuron>
+    <Anno>A central neuron is a neuron located within the brain or spinal cord, part of the central nervous system.</Anno>
+  </CentralNeuron>
+  <Cerebellum>
+    <Anno>The cerebellum is a brain region involved in coordination, balance, and fine motor control.</Anno>
+  </Cerebellum>
+  <Chloroplast>
+    <Anno>A chloroplast is an organelle in plant and algal cells where photosynthesis occurs.</Anno>
+  </Chloroplast>
+  <ChloroplastBilayer>
+    <Anno>The chloroplast bilayer is the double membrane surrounding a chloroplast, separating it from the cytoplasm.</Anno>
+  </ChloroplastBilayer>
+  <ChloroplastDualMembrane>
+    <Anno>The chloroplast dual membrane consists of the inner and outer membranes of a chloroplast, essential for compartmentalization and function.</Anno>
+  </ChloroplastDualMembrane>
+  <ChloroplastIntermembraneSpace>
+    <Anno>The chloroplast intermembrane space is the region between the inner and outer membranes of a chloroplast.</Anno>
+  </ChloroplastIntermembraneSpace>
+  <ChloroplastMembrane>
+    <Anno>The chloroplast membrane refers to either the inner or outer membrane of a chloroplast, involved in transport and protection.</Anno>
+  </ChloroplastMembrane>
+  <Choline>
+    <Anno>Choline is an essential nutrient involved in cell membrane structure and neurotransmitter synthesis.</Anno>
+  </Choline>
+  <Cisternae>
+    <Anno>Cisternae are flattened membrane-bound sacs found in the Golgi apparatus and endoplasmic reticulum.</Anno>
+  </Cisternae>
+  <Cmp>
+    <Anno>Cytidine monophosphate (CMP) is a nucleotide found in RNA, composed of cytosine, ribose, and one phosphate group.</Anno>
+  </Cmp>
+  <Cone>
+    <Anno>A cone is a type of photoreceptor cell in the retina responsible for color vision.</Anno>
+  </Cone>
+  <ConfigurationAgent>
+    <Anno>A configuration agent is a software or model component that manages or configures system parameters or structures.</Anno>
+  </ConfigurationAgent>
+  <Cys>
+    <Anno>Cys is the three-letter code for cysteine, an amino acid containing a thiol group, important for protein structure.</Anno>
+  </Cys>
+  <Cytosine>
+    <Anno>Cytosine is a pyrimidine nucleobase found in DNA and RNA, pairing with guanine.</Anno>
+  </Cytosine>
+  <CytoSkeleton>
+    <Anno>The cytoskeleton is a network of protein filaments in the cytoplasm that provides structural support and facilitates cell movement.</Anno>
+  </CytoSkeleton>
+  <Cytosol>
+    <Anno>Cytosol is the fluid portion of the cytoplasm, where many metabolic reactions occur.</Anno>
+  </Cytosol>
+  <DAmp>
+    <Anno>Deoxyadenosine monophosphate (dAMP) is a nucleotide component of DNA, consisting of deoxyribose, adenine, and one phosphate group.</Anno>
+  </DAmp>
+  <DCmp>
+    <Anno>Deoxycytidine monophosphate (dCMP) is a nucleotide found in DNA, composed of deoxyribose, cytosine, and one phosphate group.</Anno>
+  </DCmp>
+  <DendriteBilayer>
+    <Anno>The dendrite bilayer is the double-layered membrane structure of a dendrite, supporting signal transmission.</Anno>
+  </DendriteBilayer>
+  <DendriteMembrane>
+    <Anno>The dendrite membrane is the plasma membrane surrounding a dendrite, containing ion channels for electrical signaling.</Anno>
+  </DendriteMembrane>
+  <Deoxyribose>
+    <Anno>Deoxyribose is a five-carbon sugar found in DNA nucleotides.</Anno>
+  </Deoxyribose>
+  <DGmp>
+    <Anno>Deoxyguanosine monophosphate (dGMP) is a nucleotide in DNA, consisting of deoxyribose, guanine, and one phosphate group.</Anno>
+  </DGmp>
+  <DihydroxyacetonePhosphate>
+    <Anno>Dihydroxyacetone phosphate (DHAP) is an intermediate in glycolysis and lipid biosynthesis.</Anno>
+  </DihydroxyacetonePhosphate>
+  <DnaNucleotide>
+    <Anno>A DNA nucleotide is a building block of DNA, consisting of a deoxyribose sugar, a phosphate group, and a nitrogenous base.</Anno>
+  </DnaNucleotide>
+  <DnaTest1>
+    <Anno>DnaTest1 is a test or placeholder element for DNA-related modeling or simulation.</Anno>
+  </DnaTest1>
+  <DTmp>
+    <Anno>Deoxythymidine monophosphate (dTMP) is a nucleotide found in DNA, consisting of deoxyribose, thymine, and one phosphate group.</Anno>
+  </DTmp>
+  <EfferentCentralNeuron>
+    <Anno>An efferent central neuron transmits motor signals from the central nervous system to the periphery.</Anno>
+  </EfferentCentralNeuron>
+  <EndosomeBilayer>
+    <Anno>The endosome bilayer is the double membrane surrounding an endosome, involved in vesicular trafficking.</Anno>
+  </EndosomeBilayer>
+  <EndosomeFluid>
+    <Anno>Endosome fluid is the internal solution within endosomes, containing ions and molecules being transported or processed.</Anno>
+  </EndosomeFluid>
+  <EndosomeMembrane>
+    <Anno>The endosome membrane is the membrane enclosing an endosome, involved in sorting and trafficking of substances.</Anno>
+  </EndosomeMembrane>
+  <ErBilayer>
+    <Anno>The ER bilayer is the double membrane of the endoplasmic reticulum, involved in protein and lipid synthesis.</Anno>
+  </ErBilayer>
+  <ErFluid>
+    <Anno>ER fluid is the internal solution within the endoplasmic reticulum, where protein folding and modification occur.</Anno>
+  </ErFluid>
+  <ErMembrane>
+    <Anno>The ER membrane is the membrane surrounding the endoplasmic reticulum, containing proteins for synthesis and transport.</Anno>
+  </ErMembrane>
+  <Erythrocyte>
+    <Anno>An erythrocyte, or red blood cell, transports oxygen and carbon dioxide in the blood.</Anno>
+  </Erythrocyte>
+  <Ethanolamine>
+    <Anno>Ethanolamine is an organic compound involved in the synthesis of phospholipids and neurotransmitters.</Anno>
+  </Ethanolamine>
+  <Eubacteria>
+    <Anno>Eubacteria are a large group of bacteria, also known as true bacteria, distinguished from archaea by their cell wall structure.</Anno>
+  </Eubacteria>
+  <Eukaryote>
+    <Anno>A eukaryote is an organism whose cells contain a nucleus and other membrane-bound organelles.</Anno>
+  </Eukaryote>
+  <ExtraCellularSolution>
+    <Anno>Extracellular solution is the fluid found outside cells, providing a medium for nutrient and waste exchange.</Anno>
+  </ExtraCellularSolution>
+  <Filament>
+    <Anno>A filament is a slender, thread-like structure found in cells, such as actin filaments in the cytoskeleton.</Anno>
+  </Filament>
+  <FreeNerveEndingNeuron>
+    <Anno>A free nerve ending neuron is a sensory neuron with unencapsulated nerve endings, detecting pain and temperature.</Anno>
+  </FreeNerveEndingNeuron>
+  <Fructose_1x6_Biphosphate>
+    <Anno>Fructose-1,6-bisphosphate is an intermediate in glycolysis, formed from fructose-6-phosphate and split into two triose phosphates.</Anno>
+  </Fructose_1x6_Biphosphate>
+  <Fructose_1x6_bisphosphatase>
+    <Anno>Fructose-1,6-bisphosphatase is an enzyme in gluconeogenesis that catalyzes the conversion of fructose-1,6-bisphosphate to fructose-6-phosphate.</Anno>
+  </Fructose_1x6_bisphosphatase>
+  <Fructose_2x6_Biphosphate>
+    <Anno>Fructose-2,6-bisphosphate is a regulatory molecule in glycolysis and gluconeogenesis, modulating enzyme activity.</Anno>
+  </Fructose_2x6_Biphosphate>
+  <Fructose_6_Phosphate>
+    <Anno>Fructose-6-phosphate is an intermediate in glycolysis and the pentose phosphate pathway.</Anno>
+  </Fructose_6_Phosphate>
+  <Fumarate>
+    <Anno>Fumarate is an intermediate in the TCA cycle, formed by the oxidation of succinate.</Anno>
+  </Fumarate>
+  <FumarateHydratase>
+    <Anno>Fumarate hydratase is an enzyme in the TCA cycle that catalyzes the conversion of fumarate to malate.</Anno>
+  </FumarateHydratase>
+  <GabaAReceptor>
+    <Anno>GABA-A receptors are ligand-gated chloride channels that mediate inhibitory neurotransmission in the brain.</Anno>
+  </GabaAReceptor>
+  <Galactose_1_Phosphate>
+    <Anno>Galactose-1-phosphate is an intermediate in galactose metabolism.</Anno>
+  </Galactose_1_Phosphate>
+  <GanglionCell>
+    <Anno>A ganglion cell is a type of neuron located in the retina, transmitting visual information to the brain.</Anno>
+  </GanglionCell>
+  <GaseousSolution>
+    <Anno>Gaseous solution refers to a mixture of gases, such as atmospheric air, relevant in respiratory physiology.</Anno>
+  </GaseousSolution>
+  <Gln>
+    <Anno>Gln is the three-letter code for glutamine, an amino acid involved in nitrogen metabolism and neurotransmission.</Anno>
+  </Gln>
+  <Glu>
+    <Anno>Glu is the three-letter code for glutamic acid, an amino acid and neurotransmitter in the central nervous system.</Anno>
+  </Glu>
+  <Glucagon>
+    <Anno>Glucagon is a hormone produced by the pancreas that raises blood glucose levels by promoting glycogen breakdown.</Anno>
+  </Glucagon>
+  <Glucose>
+    <Anno>Glucose is a simple sugar and primary energy source for most organisms.</Anno>
+  </Glucose>
+  <Glucose_1_Phosphate>
+    <Anno>Glucose-1-phosphate is an intermediate in glycogenolysis and glycogenesis.</Anno>
+  </Glucose_1_Phosphate>
+  <Glucose_6_phosphatase>
+    <Anno>Glucose-6-phosphatase is an enzyme that catalyzes the final step in gluconeogenesis and glycogenolysis, producing free glucose.</Anno>
+  </Glucose_6_phosphatase>
+  <Glucose_6_Phosphate>
+    <Anno>Glucose-6-phosphate is a key intermediate in glycolysis, gluconeogenesis, and the pentose phosphate pathway.</Anno>
+  </Glucose_6_Phosphate>
+  <Glutamate>
+    <Anno>Glutamate is an amino acid and the main excitatory neurotransmitter in the central nervous system.</Anno>
+  </Glutamate>
+  <Gly>
+    <Anno>Gly is the three-letter code for glycine, a non-essential amino acid and inhibitory neurotransmitter.</Anno>
+  </Gly>
+  <Glyceraldehyde_3_Phosphate>
+    <Anno>Glyceraldehyde-3-phosphate is an intermediate in glycolysis and the Calvin cycle.</Anno>
+  </Glyceraldehyde_3_Phosphate>
+  <Glycerol>
+    <Anno>Glycerol is a three-carbon alcohol that forms the backbone of triglycerides and phospholipids.</Anno>
+  </Glycerol>
+  <GlycerolPhosphate>
+    <Anno>Glycerol phosphate is an intermediate in lipid metabolism and energy production.</Anno>
+  </GlycerolPhosphate>
+  <Glycogen>
+    <Anno>Glycogen is a polysaccharide that serves as the main storage form of glucose in animals.</Anno>
+  </Glycogen>
+  <Glycolipid>
+    <Anno>Glycolipids are lipids with attached carbohydrate groups, important for cell recognition and membrane structure.</Anno>
+  </Glycolipid>
+  <Gmp>
+    <Anno>Guanosine monophosphate (GMP) is a nucleotide found in RNA, composed of guanine, ribose, and one phosphate group.</Anno>
+  </Gmp>
+  <GolgiBilayer>
+    <Anno>The Golgi bilayer is the double membrane structure of the Golgi apparatus, involved in protein and lipid modification.</Anno>
+  </GolgiBilayer>
+  <GolgiFluid>
+    <Anno>Golgi fluid is the internal solution within the Golgi apparatus, where protein processing occurs.</Anno>
+  </GolgiFluid>
+  <GolgiMembrane>
+    <Anno>The Golgi membrane is the membrane surrounding the Golgi apparatus, involved in vesicle trafficking.</Anno>
+  </GolgiMembrane>
+  <Granum>
+    <Anno>A granum is a stack of thylakoids within a chloroplast, important for the light-dependent reactions of photosynthesis.</Anno>
+  </Granum>
+  <Guanine>
+    <Anno>Guanine is a purine nucleobase found in DNA and RNA, pairing with cytosine.</Anno>
+  </Guanine>
+  <H>
+    <Anno>H is the chemical symbol for hydrogen, the most abundant element in the universe.</Anno>
+  </H>
+  <Heat>
+    <Anno>Heat is a form of energy transfer between systems, important in thermoregulation and metabolism.</Anno>
+  </Heat>
+  <Heme>
+    <Anno>Heme is an iron-containing compound found in hemoglobin and other proteins, essential for oxygen transport.</Anno>
+  </Heme>
+  <Hemoglobin>
+    <Anno>Hemoglobin is a protein in red blood cells that binds and transports oxygen throughout the body.</Anno>
+  </Hemoglobin>
+  <HemoglobinMolecule>
+    <Anno>A hemoglobin molecule consists of four globin chains and heme groups, enabling oxygen binding and release.</Anno>
+  </HemoglobinMolecule>
+  <HemoglobinPPa>
+    <Anno>HemoglobinPPa is a variant or processed form of the hemoglobin protein, used in modeling or research.</Anno>
+  </HemoglobinPPa>
+  <HemoglobinPPb>
+    <Anno>HemoglobinPPb is another variant or processed form of the hemoglobin protein, used in modeling or research.</Anno>
+  </HemoglobinPPb>
+  <His>
+    <Anno>His is the three-letter code for histidine, an amino acid involved in enzyme active sites and pH regulation.</Anno>
+  </His>
+  <HydrogenAtom>
+    <Anno>A hydrogen atom consists of one proton and one electron, fundamental to all matter and biochemistry.</Anno>
+  </HydrogenAtom>
+  <Ile>
+    <Anno>Ile is the three-letter code for isoleucine, an essential amino acid important for protein synthesis and metabolism.</Anno>
+  </Ile>
+  <InferiorMesentericGanglion>
+    <Anno>The inferior mesenteric ganglion is a nerve cell cluster that innervates parts of the large intestine.</Anno>
+  </InferiorMesentericGanglion>
+  <InorganicPrecursor>
+    <Anno>An inorganic precursor is a simple inorganic molecule used as a starting material in biosynthetic pathways.</Anno>
+  </InorganicPrecursor>
+  <IntermediateFilament>
+    <Anno>Intermediate filaments are cytoskeletal components that provide structural support and mechanical strength to cells, helping maintain their shape and integrity.</Anno>
+  </IntermediateFilament>
+  <InternalSpace>
+    <Anno>Internal space refers to the compartment or lumen within a cell or organelle, allowing for specialized biochemical processes and molecular transport.</Anno>
+  </InternalSpace>
+  <InterNeuron>
+    <Anno>An interneuron is a neuron that connects sensory and motor neurons within the central nervous system, playing a key role in reflexes and neural circuits.</Anno>
+  </InterNeuron>
+  <Ion>
+    <Anno>An ion is an atom or molecule with a net electric charge due to the loss or gain of one or more electrons, essential in cellular signaling and homeostasis.</Anno>
+  </Ion>
+  <Isocitrate>
+    <Anno>Isocitrate is an intermediate in the TCA (Krebs) cycle, formed from citrate and converted to alpha-ketoglutarate.</Anno>
+  </Isocitrate>
+  <IsocitrateDehydrogenase>
+    <Anno>Isocitrate dehydrogenase is an enzyme in the TCA cycle that catalyzes the oxidative decarboxylation of isocitrate to alpha-ketoglutarate.</Anno>
+  </IsocitrateDehydrogenase>
+  <K>
+    <Anno>K is the chemical symbol for potassium, a vital electrolyte involved in nerve impulse transmission and muscle contraction.</Anno>
+  </K>
+  <LeftVentricle>
+    <Anno>The left ventricle is one of the four chambers of the heart, responsible for pumping oxygenated blood to the body through the aorta.</Anno>
+  </LeftVentricle>
+  <Lettuce>
+    <Anno>Lettuce is a leafy green plant commonly used in salads, valued for its nutritional content and water-rich leaves.</Anno>
+  </Lettuce>
+  <Leu>
+    <Anno>Leu is the three-letter code for leucine, an essential amino acid important for protein synthesis and muscle metabolism.</Anno>
+  </Leu>
+  <LgNeuroreceptor>
+    <Anno>LgNeuroreceptor refers to a large neuroreceptor protein involved in synaptic signaling and neurotransmitter binding.</Anno>
+  </LgNeuroreceptor>
+  <Lipid>
+    <Anno>Lipids are a diverse group of hydrophobic biomolecules, including fats, oils, and phospholipids, essential for cell membrane structure and energy storage.</Anno>
+  </Lipid>
+  <LipidLayer>
+    <Anno>A lipid layer is a thin sheet of lipid molecules, often forming part of biological membranes and contributing to barrier functions.</Anno>
+  </LipidLayer>
+  <LipidNonPolarTail>
+    <Anno>The lipid non-polar tail refers to the hydrophobic fatty acid chains of lipid molecules, which orient away from water in membrane bilayers.</Anno>
+  </LipidNonPolarTail>
+  <Lys>
+    <Anno>Lys is the three-letter code for lysine, an essential amino acid important for protein synthesis and enzyme function.</Anno>
+  </Lys>
+  <Malate>
+    <Anno>Malate is an intermediate in the TCA (Krebs) cycle, formed from fumarate and converted to oxaloacetate.</Anno>
+  </Malate>
+  <MalateDehydrogenase>
+    <Anno>Malate dehydrogenase is an enzyme that catalyzes the conversion of malate to oxaloacetate in the TCA cycle.</Anno>
+  </MalateDehydrogenase>
+  <Matrix>
+    <Anno>The matrix refers to the innermost compartment of mitochondria, where the TCA cycle and other metabolic processes occur.</Anno>
+  </Matrix>
+  <Membrane>
+    <Anno>A membrane is a thin, flexible barrier composed of lipids and proteins that encloses cells and organelles, regulating the passage of substances.</Anno>
+  </Membrane>
+  <Met>
+    <Anno>Met is the three-letter code for methionine, an essential amino acid that serves as the start codon in protein synthesis.</Anno>
+  </Met>
+  <Mitochondrion>
+    <Anno>A mitochondrion is a double-membraned organelle known as the powerhouse of the cell, responsible for producing ATP through cellular respiration.</Anno>
+  </Mitochondrion>
+  <MitochondrialDualMembrane>
+    <Anno>The mitochondrial dual membrane consists of the inner and outer membranes of mitochondria, essential for compartmentalization and metabolic function.</Anno>
+  </MitochondrialDualMembrane>
+  <MitochondrialInnerBilayer>
+    <Anno>The mitochondrial inner bilayer is the double-layered lipid structure forming the inner membrane of mitochondria, crucial for ATP synthesis.</Anno>
+  </MitochondrialInnerBilayer>
+  <MitochondrialInnerMembrane>
+    <Anno>The mitochondrial inner membrane contains proteins for the electron transport chain and ATP synthesis, playing a central role in cellular respiration.</Anno>
+  </MitochondrialInnerMembrane>
+  <MitochondrialIntermembranesol>
+    <Anno>Mitochondrial intermembranesol refers to the solution or space between the inner and outer mitochondrial membranes, involved in metabolite exchange.</Anno>
+  </MitochondrialIntermembranesol>
+  <MitochondrialOuterBilayer>
+    <Anno>The mitochondrial outer bilayer is the double-layered lipid membrane forming the outer boundary of mitochondria, providing protection and selective permeability.</Anno>
+  </MitochondrialOuterBilayer>
+  <MitochondrialOuterMembrane>
+    <Anno>The mitochondrial outer membrane encloses the organelle, containing channels for metabolite transport and interaction with the cytosol.</Anno>
+  </MitochondrialOuterMembrane>
+  <Mitochondrion>
+    <Anno>A mitochondrion is a double-membraned organelle known as the powerhouse of the cell, responsible for producing ATP through cellular respiration.</Anno>
+  </Mitochondrion>
+  <MotorEndPlate>
+    <Anno>The motor end plate is the specialized region of a muscle fiber membrane where a motor neuron communicates, initiating muscle contraction.</Anno>
+  </MotorEndPlate>
+  <MotorNeuron>
+    <Anno>A motor neuron is a nerve cell that transmits signals from the central nervous system to muscles, causing movement.</Anno>
+  </MotorNeuron>
+  <Mouth>
+    <Anno>The mouth is the opening in animals through which food is ingested and initial digestion occurs.</Anno>
+  </Mouth>
+  <MRna>
+    <Anno>mRNA (messenger RNA) is a type of RNA that carries genetic information from DNA to ribosomes for protein synthesis.</Anno>
+  </MRna>
+  <MRnaTest1>
+    <Anno>MRnaTest1 is a test or placeholder element for mRNA-related modeling or simulation.</Anno>
+  </MRnaTest1>
+  <Muscle>
+    <Anno>Muscle is a tissue composed of fibers capable of contracting to produce movement or maintain posture.</Anno>
+  </Muscle>
+  <MuscleCellBody>
+    <Anno>The muscle cell body is the main part of a muscle cell, containing the nucleus and most organelles.</Anno>
+  </MuscleCellBody>
+  <MuscleFiber>
+    <Anno>A muscle fiber is a single muscle cell, elongated and multinucleated, responsible for contraction in skeletal muscles.</Anno>
+  </MuscleFiber>
+  <MuscleSpindleNeuron>
+    <Anno>A muscle spindle neuron is a sensory neuron that detects changes in muscle length and contributes to reflexes.</Anno>
+  </MuscleSpindleNeuron>
+  <MyelinCell>
+    <Anno>A myelin cell, such as an oligodendrocyte or Schwann cell, produces myelin sheaths that insulate nerve fibers and speed up signal transmission.</Anno>
+  </MyelinCell>
+  <Na>
+    <Anno>Na is the chemical symbol for sodium, an essential electrolyte involved in nerve impulse transmission and fluid balance.</Anno>
+  </Na>
+  <NervousSystem>
+    <Anno>The nervous system is a complex network of neurons and supporting cells that coordinates sensory input, processing, and motor output.</Anno>
+  </NervousSystem>
+  <NervousSystemModel>
+    <Anno>A nervous system model is a representation or simulation of the structure and function of the nervous system for study or analysis.</Anno>
+  </NervousSystemModel>
+  <Neuron>
+    <Anno>A neuron is a specialized cell that transmits electrical and chemical signals in the nervous system.</Anno>
+  </Neuron>
+  <NeuronCapillaryConnector>
+    <Anno>A neuron capillary connector is a structure or conceptual element that links neurons to capillaries, facilitating nutrient and waste exchange.</Anno>
+  </NeuronCapillaryConnector>
+  <NeuronCapillaryConnectors>
+    <Anno>Neuron capillary connectors are multiple structures or elements linking neurons to capillaries in the nervous system.</Anno>
+  </NeuronCapillaryConnectors>
+  <NeuronSystem1>
+    <Anno>NeuronSystem1 is a test or placeholder element representing a specific neuronal system in modeling or simulation.</Anno>
+  </NeuronSystem1>
+  <Neurotransmitter>
+    <Anno>A neurotransmitter is a chemical messenger released by neurons to transmit signals across synapses.</Anno>
+  </Neurotransmitter>
+  <NicotinicAChReceptor>
+    <Anno>The nicotinic acetylcholine receptor is a ligand-gated ion channel involved in fast synaptic transmission at neuromuscular junctions.</Anno>
+  </NicotinicAChReceptor>
+  <NmdaReceptor>
+    <Anno>The NMDA receptor is a glutamate receptor and ion channel involved in synaptic plasticity and memory function in the brain.</Anno>
+  </NmdaReceptor>
+  <NuclearEnvelope>
+    <Anno>The nuclear envelope is a double membrane that encloses the nucleus, separating it from the cytoplasm and regulating molecular traffic.</Anno>
+  </NuclearEnvelope>
+  <NuclearInnerBilayer>
+    <Anno>The nuclear inner bilayer is the double-layered lipid structure forming the inner membrane of the nuclear envelope.</Anno>
+  </NuclearInnerBilayer>
+  <NuclearInnerMembrane>
+    <Anno>The nuclear inner membrane is the inner layer of the nuclear envelope, containing proteins for nuclear structure and function.</Anno>
+  </NuclearInnerMembrane>
+  <NuclearLamina>
+    <Anno>The nuclear lamina is a dense fibrillar network inside the nucleus, providing structural support and regulating DNA replication.</Anno>
+  </NuclearLamina>
+  <NuclearOuterBilayer>
+    <Anno>The nuclear outer bilayer is the double-layered lipid structure forming the outer membrane of the nuclear envelope.</Anno>
+  </NuclearOuterBilayer>
+  <NuclearOuterMembrane>
+    <Anno>The nuclear outer membrane is the outer layer of the nuclear envelope, continuous with the endoplasmic reticulum.</Anno>
+  </NuclearOuterMembrane>
+  <NuclearPore>
+    <Anno>A nuclear pore is a large protein complex that spans the nuclear envelope, allowing selective transport of molecules between the nucleus and cytoplasm.</Anno>
+  </NuclearPore>
+  <NuclearPoreAqueousChannel>
+    <Anno>The nuclear pore aqueous channel is the water-filled passageway within a nuclear pore complex, permitting the diffusion of small molecules.</Anno>
+  </NuclearPoreAqueousChannel>
+  <Nucleoid>
+    <Anno>The nucleoid is the irregularly-shaped region within prokaryotic cells where the genetic material is located.</Anno>
+  </Nucleoid>
+  <Nucleolus>
+    <Anno>The nucleolus is a dense region within the nucleus where ribosomal RNA is synthesized and ribosome assembly begins.</Anno>
+  </Nucleolus>
+  <Nucleosol>
+    <Anno>Nucleosol is the soluble phase of the nucleoplasm, containing ions, nucleotides, and enzymes for nuclear processes.</Anno>
+  </Nucleosol>
+  <Nucleotide>
+    <Anno>A nucleotide is the basic building block of nucleic acids, consisting of a nitrogenous base, a sugar, and one or more phosphate groups.</Anno>
+  </Nucleotide>
+  <Nucleus>
+    <Anno>The nucleus is a membrane-bound organelle in eukaryotic cells that contains genetic material and controls cellular activities.</Anno>
+  </Nucleus>
+  <Oligodendrocyte>
+    <Anno>An oligodendrocyte is a type of glial cell in the central nervous system that produces myelin sheaths for axons.</Anno>
+  </Oligodendrocyte>
+  <OrganicMatter>
+    <Anno>Organic matter consists of carbon-based compounds derived from living or once-living organisms, essential for soil fertility and ecosystem function.</Anno>
+  </OrganicMatter>
+  <Oxaloacetate>
+    <Anno>Oxaloacetate is a four-carbon dicarboxylic acid intermediate in the TCA cycle and gluconeogenesis, crucial for energy metabolism.</Anno>
+  </Oxaloacetate>
+  <Oxygen>
+    <Anno>Oxygen is a diatomic molecule essential for cellular respiration and energy production in aerobic organisms.</Anno>
+  </Oxygen>
+  <PacinianCorpuscleNeuron>
+    <Anno>A Pacinian corpuscle neuron is a sensory neuron associated with Pacinian corpuscles, detecting vibration and pressure.</Anno>
+  </PacinianCorpuscleNeuron>
+  <Page320Kinase>
+    <Anno>Page320Kinase is a placeholder or test kinase element, potentially representing a kinase enzyme for modeling or simulation.</Anno>
+  </Page320Kinase>
+  <Page320Phosphatase>
+    <Anno>Page320Phosphatase is a placeholder or test phosphatase element, potentially representing a phosphatase enzyme for modeling or simulation.</Anno>
+  </Page320Phosphatase>
+  <Palmitate>
+    <Anno>Palmitate is a saturated fatty acid commonly found in animals, serving as an energy source and membrane component.</Anno>
+  </Palmitate>
+  <ParasymOrganGanglion>
+    <Anno>A parasympathetic organ ganglion is a cluster of nerve cells in the parasympathetic nervous system, relaying autonomic signals to target organs.</Anno>
+  </ParasymOrganGanglion>
+  <PE_InVicinity>
+    <Anno>PE_InVicinity refers to phosphatidylethanolamine molecules located near a specific structure or region, relevant in membrane biology.</Anno>
+  </PE_InVicinity>
+  <PerinuclearSpace>
+    <Anno>The perinuclear space is the region between the inner and outer nuclear membranes, involved in transport and structural support.</Anno>
+  </PerinuclearSpace>
+  <Peroxisome>
+    <Anno>A peroxisome is a small, membrane-bound organelle involved in lipid metabolism and detoxification of reactive oxygen species.</Anno>
+  </Peroxisome>
+  <PeroxisomeBilayer>
+    <Anno>The peroxisome bilayer is the double membrane structure surrounding a peroxisome, providing compartmentalization for metabolic processes.</Anno>
+  </PeroxisomeBilayer>
+  <PeroxisomeMembrane>
+    <Anno>The peroxisome membrane encloses the peroxisome, containing transporters and enzymes for lipid metabolism.</Anno>
+  </PeroxisomeMembrane>
+  <PeroxisomeSpace>
+    <Anno>The peroxisome space is the internal compartment of a peroxisome where metabolic reactions occur.</Anno>
+  </PeroxisomeSpace>
+  <Pfk_2>
+    <Anno>PFK-2 (phosphofructokinase-2) is an enzyme that regulates levels of fructose-2,6-bisphosphate, influencing glycolysis and gluconeogenesis.</Anno>
+  </Pfk_2>
+  <Phe>
+    <Anno>Phe is the three-letter code for phenylalanine, an essential amino acid involved in protein synthesis.</Anno>
+  </Phe>
+  <PhosphateGroup>
+    <Anno>A phosphate group is a functional group consisting of a phosphorus atom bonded to four oxygen atoms, important in energy transfer and signaling.</Anno>
+  </PhosphateGroup>
+  <Phosphatidic_Acid>
+    <Anno>Phosphatidic acid is a phospholipid intermediate involved in the biosynthesis of other lipids and membrane signaling.</Anno>
+  </Phosphatidic_Acid>
+  <Phosphatidyl_Ethanolamine>
+    <Anno>Phosphatidylethanolamine is a major phospholipid in biological membranes, contributing to membrane structure and function.</Anno>
+  </Phosphatidyl_Ethanolamine>
+  <PhosphoEnolPyruvate>
+    <Anno>Phosphoenolpyruvate is a high-energy intermediate in glycolysis and gluconeogenesis, involved in ATP generation.</Anno>
+  </PhosphoEnolPyruvate>
+  <Phospholipid>
+    <Anno>Phospholipids are major components of cell membranes, consisting of a hydrophilic head and two hydrophobic tails.</Anno>
+  </Phospholipid>
+  <PhotoReceptorNeuron>
+    <Anno>A photoreceptor neuron is a sensory neuron in the retina that detects light and initiates visual signaling.</Anno>
+  </PhotoReceptorNeuron>
+  <PKinase>
+    <Anno>PKinase refers to a protein kinase, an enzyme that transfers phosphate groups to proteins, regulating cellular processes.</Anno>
+  </PKinase>
+  <Plant>
+    <Anno>A plant is a multicellular, photosynthetic organism belonging to the kingdom Plantae, including trees, grasses, and flowers.</Anno>
+  </Plant>
+  <PolyPeptide>
+    <Anno>A polypeptide is a linear chain of amino acids linked by peptide bonds, forming the primary structure of proteins.</Anno>
+  </PolyPeptide>
+  <Pons>
+    <Anno>The pons is a region of the brainstem involved in relaying signals between the cerebrum and cerebellum, and in regulating sleep and respiration.</Anno>
+  </Pons>
+  <PPhosphatase>
+    <Anno>PPhosphatase refers to a protein phosphatase, an enzyme that removes phosphate groups from proteins, involved in cell signaling.</Anno>
+  </PPhosphatase>
+  <Prion>
+    <Anno>A prion is a misfolded protein that can induce abnormal folding of other proteins, associated with neurodegenerative diseases.</Anno>
+  </Prion>
+  <Pro>
+    <Anno>Pro is the three-letter code for proline, an amino acid important for protein structure and stability.</Anno>
+  </Pro>
+  <Prokaryote>
+    <Anno>A prokaryote is a unicellular organism lacking a nucleus, such as bacteria and archaea.</Anno>
+  </Prokaryote>
+  <ProkaryoticCell>
+    <Anno>A prokaryotic cell is a simple cell without a nucleus or membrane-bound organelles, characteristic of bacteria and archaea.</Anno>
+  </ProkaryoticCell>
+  <Purine>
+    <Anno>Purines are nitrogenous bases found in DNA and RNA, including adenine and guanine.</Anno>
+  </Purine>
+  <Pyrimidine>
+    <Anno>Pyrimidines are nitrogenous bases found in DNA and RNA, including cytosine, thymine, and uracil.</Anno>
+  </Pyrimidine>
+  <Pyruvate>
+    <Anno>Pyruvate is a key intermediate in cellular metabolism, formed at the end of glycolysis and entering the TCA cycle.</Anno>
+  </Pyruvate>
+  <PyruvateDehydrogenase>
+    <Anno>Pyruvate dehydrogenase is an enzyme complex that converts pyruvate to acetyl-CoA, linking glycolysis to the TCA cycle.</Anno>
+  </PyruvateDehydrogenase>
+  <PyruvateTransporter>
+    <Anno>A pyruvate transporter is a membrane protein that facilitates the movement of pyruvate across cellular or mitochondrial membranes, essential for metabolism.</Anno>
+  </PyruvateTransporter>
+  <Rectum>
+    <Anno>The rectum is the final section of the large intestine, responsible for storing and expelling feces.</Anno>
+  </Rectum>
+  <RegulatoryComplex>
+    <Anno>A regulatory complex is a group of proteins or molecules that modulate cellular processes, such as gene expression or enzyme activity.</Anno>
+  </RegulatoryComplex>
+  <RgAla>
+    <Anno>RgAla refers to the R-group (side chain) of the amino acid alanine, a methyl group that influences protein structure.</Anno>
+  </RgAla>
+  <RgArg>
+    <Anno>RgArg refers to the R-group (side chain) of the amino acid arginine, a complex guanidino group important for protein interactions.</Anno>
+  </RgArg>
+  <RgAsn>
+    <Anno>RgAsn refers to the R-group (side chain) of the amino acid asparagine, an amide group involved in hydrogen bonding.</Anno>
+  </RgAsn>
+  <RgAsp>
+    <Anno>RgAsp refers to the R-group (side chain) of the amino acid aspartic acid, a carboxyl group contributing to protein acidity.</Anno>
+  </RgAsp>
+  <RgCys>
+    <Anno>RgCys refers to the R-group (side chain) of the amino acid cysteine, a thiol group that can form disulfide bonds.</Anno>
+  </RgCys>
+  <RgGln>
+    <Anno>RgGln refers to the R-group (side chain) of the amino acid glutamine, an amide group important for protein structure.</Anno>
+  </RgGln>
+  <RgGlu>
+    <Anno>RgGlu refers to the R-group (side chain) of the amino acid glutamic acid, a carboxyl group contributing to protein acidity.</Anno>
+  </RgGlu>
+  <RgGly>
+    <Anno>RgGly refers to the R-group (side chain) of the amino acid glycine, a single hydrogen atom allowing for flexibility in proteins.</Anno>
+  </RgGly>
+  <RgHis>
+    <Anno>RgHis refers to the R-group (side chain) of the amino acid histidine, an imidazole group important for enzyme active sites.</Anno>
+  </RgHis>
+  <RgIle>
+    <Anno>RgIle refers to the R-group (side chain) of the amino acid isoleucine, a branched hydrocarbon chain contributing to protein hydrophobicity.</Anno>
+  </RgIle>
+  <RgLeu>
+    <Anno>RgLeu refers to the R-group (side chain) of the amino acid leucine, a branched hydrocarbon chain important for protein structure.</Anno>
+  </RgLeu>
+  <RgLys>
+    <Anno>RgLys refers to the R-group (side chain) of the amino acid lysine, a positively charged amine group involved in protein interactions.</Anno>
+  </RgLys>
+  <RgMet>
+    <Anno>RgMet refers to the R-group (side chain) of the amino acid methionine, a thioether group important for protein initiation and structure.</Anno>
+  </RgMet>
+  <RgPhe>
+    <Anno>RgPhe refers to the R-group (side chain) of the amino acid phenylalanine, a benzyl group contributing to protein hydrophobicity.</Anno>
+  </RgPhe>
+  <RgPro>
+    <Anno>RgPro refers to the R-group (side chain) of the amino acid proline, a cyclic structure that imposes rigidity on proteins.</Anno>
+  </RgPro>
+  <RGroup>
+    <Anno>An R-group is the variable side chain of an amino acid, determining its chemical properties and role in proteins.</Anno>
+  </RGroup>
+  <RgSer>
+    <Anno>RgSer refers to the R-group (side chain) of the amino acid serine, a hydroxymethyl group involved in catalysis and signaling.</Anno>
+  </RgSer>
+  <RgThr>
+    <Anno>RgThr refers to the R-group (side chain) of the amino acid threonine, a hydroxyethyl group important for protein structure.</Anno>
+  </RgThr>
+  <RgTrp>
+    <Anno>RgTrp refers to the R-group (side chain) of the amino acid tryptophan, an indole group involved in protein stability and signaling.</Anno>
+  </RgTrp>
+  <RgTyr>
+    <Anno>RgTyr refers to the R-group (side chain) of the amino acid tyrosine, a phenolic group important for phosphorylation and signaling.</Anno>
+  </RgTyr>
+  <RgVal>
+    <Anno>RgVal refers to the R-group (side chain) of the amino acid valine, a branched hydrocarbon chain contributing to protein hydrophobicity.</Anno>
+  </RgVal>
+  <Ribose>
+    <Anno>Ribose is a five-carbon sugar found in RNA and other important biological molecules.</Anno>
+  </Ribose>
+  <Ribosome>
+    <Anno>A ribosome is a molecular machine that synthesizes proteins by translating mRNA sequences into amino acid chains.</Anno>
+  </Ribosome>
+  <RightVentricle>
+    <Anno>The right ventricle is one of the four chambers of the heart, responsible for pumping deoxygenated blood to the lungs.</Anno>
+  </RightVentricle>
+  <RingSubunit>
+    <Anno>A ring subunit is a component of a ring-shaped protein or molecular complex, often involved in cellular structure or function.</Anno>
+  </RingSubunit>
+  <RnaNucleotide>
+    <Anno>An RNA nucleotide is a building block of RNA, consisting of ribose, a phosphate group, and a nitrogenous base.</Anno>
+  </RnaNucleotide>
+  <RnaPolymerase>
+    <Anno>RNA polymerase is an enzyme that synthesizes RNA from a DNA template during transcription.</Anno>
+  </RnaPolymerase>
+  <RnaPolymeraseI>
+    <Anno>RNA polymerase I is an enzyme that transcribes ribosomal RNA (rRNA) genes in eukaryotes.</Anno>
+  </RnaPolymeraseI>
+  <RnaPolymeraseII>
+    <Anno>RNA polymerase II is an enzyme that transcribes messenger RNA (mRNA) genes in eukaryotes.</Anno>
+  </RnaPolymeraseII>
+  <RnaPolymeraseIII>
+    <Anno>RNA polymerase III is an enzyme that transcribes transfer RNA (tRNA) and other small RNAs in eukaryotes.</Anno>
+  </RnaPolymeraseIII>
+  <Rock>
+    <Anno>A rock is a naturally occurring solid aggregate of minerals or mineraloids, forming part of the Earth's crust.</Anno>
+  </Rock>
+  <Rod>
+    <Anno>A rod is a type of photoreceptor cell in the retina that is sensitive to low light levels and enables night vision.</Anno>
+  </Rod>
+  <RRna>
+    <Anno>rRNA (ribosomal RNA) is a type of RNA that forms the core of ribosome structure and catalyzes protein synthesis.</Anno>
+  </RRna>
+  <RuffinisCorpuscleNeuron>
+    <Anno>A Ruffini's corpuscle neuron is a sensory neuron associated with Ruffini's corpuscles, detecting skin stretch and sustained pressure.</Anno>
+  </RuffinisCorpuscleNeuron>
+  <SchwannCell>
+    <Anno>A Schwann cell is a type of glial cell in the peripheral nervous system that produces myelin sheaths for nerve fibers.</Anno>
+  </SchwannCell>
+  <SecretoryVesicleBilayer>
+    <Anno>The secretory vesicle bilayer is the double membrane structure surrounding a secretory vesicle, involved in vesicle formation and transport.</Anno>
+  </SecretoryVesicleBilayer>
+  <SecretoryVesicleMembrane>
+    <Anno>The secretory vesicle membrane encloses a secretory vesicle, regulating the release of cellular products.</Anno>
+  </SecretoryVesicleMembrane>
+  <SecretoryVesicleSpace>
+    <Anno>The secretory vesicle space is the internal compartment of a secretory vesicle where cellular products are stored before release.</Anno>
+  </SecretoryVesicleSpace>
+  <SensoryReceptorNeuron>
+    <Anno>A sensory receptor neuron is a nerve cell specialized for detecting environmental stimuli and transmitting sensory information to the nervous system.</Anno>
+  </SensoryReceptorNeuron>
+  <Ser>
+    <Anno>Ser is the three-letter code for serine, an amino acid important for protein synthesis and enzyme function.</Anno>
+  </Ser>
+  <SkeletalMuscleCell>
+    <Anno>A skeletal muscle cell is a long, multinucleated cell responsible for voluntary muscle contraction in animals.</Anno>
+  </SkeletalMuscleCell>
+  <SmallIntestine>
+    <Anno>The small intestine is a long, coiled organ in the digestive system where most nutrient absorption occurs.</Anno>
+  </SmallIntestine>
+  <Soil>
+    <Anno>Soil is the upper layer of earth in which plants grow, composed of minerals, organic matter, water, and air.</Anno>
+  </Soil>
+  <SolarSystem>
+    <Anno>The solar system consists of the Sun and all celestial bodies that orbit it, including planets, moons, asteroids, and comets.</Anno>
+  </SolarSystem>
+  <Solution>
+    <Anno>A solution is a homogeneous mixture of two or more substances, where one is dissolved in the other.</Anno>
+  </Solution>
+  <Solvent>
+    <Anno>A solvent is a substance, usually a liquid, that dissolves a solute to form a solution.</Anno>
+  </Solvent>
+  <SpinalArtery>
+    <Anno>A spinal artery is a blood vessel that supplies oxygenated blood to the spinal cord.</Anno>
+  </SpinalArtery>
+  <SpinalInterNeuron>
+    <Anno>A spinal interneuron is a neuron within the spinal cord that connects sensory and motor pathways, facilitating reflexes and coordination.</Anno>
+  </SpinalInterNeuron>
+  <SpinalVein>
+    <Anno>A spinal vein is a blood vessel that drains deoxygenated blood from the spinal cord.</Anno>
+  </SpinalVein>
+  <Stomach>
+    <Anno>The stomach is a muscular organ in the digestive system that breaks down food using acids and enzymes.</Anno>
+  </Stomach>
+  <Succinate>
+    <Anno>Succinate is an intermediate in the TCA cycle, formed from succinyl-CoA and converted to fumarate.</Anno>
+  </Succinate>
+  <SuccinateDehydrogenase>
+    <Anno>Succinate dehydrogenase is an enzyme in the TCA cycle and electron transport chain, catalyzing the oxidation of succinate to fumarate.</Anno>
+  </SuccinateDehydrogenase>
+  <SuccinylCoa>
+    <Anno>Succinyl-CoA is an intermediate in the TCA cycle, formed from alpha-ketoglutarate and converted to succinate.</Anno>
+  </SuccinylCoa>
+  <Sucrose>
+    <Anno>Sucrose is a common disaccharide sugar composed of glucose and fructose, widely used as a sweetener and energy source.</Anno>
+  </Sucrose>
+  <SucroseTransporter>
+    <Anno>A sucrose transporter is a membrane protein that facilitates the movement of sucrose across cell membranes, important in plants.</Anno>
+  </SucroseTransporter>
+  <SympatheticChain>
+    <Anno>The sympathetic chain is a series of interconnected ganglia that run alongside the vertebral column, part of the autonomic nervous system.</Anno>
+  </SympatheticChain>
+  <SympatheticChainGanglion>
+    <Anno>A sympathetic chain ganglion is a cluster of nerve cell bodies in the sympathetic chain, relaying autonomic signals.</Anno>
+  </SympatheticChainGanglion>
+  <Synapses>
+    <Anno>Synapses are specialized junctions between neurons where signals are transmitted via neurotransmitters or electrical impulses.</Anno>
+  </Synapses>
+  <SynapticCleftFluid>
+    <Anno>Synaptic cleft fluid is the extracellular fluid in the synaptic cleft, facilitating neurotransmitter diffusion between neurons.</Anno>
+  </SynapticCleftFluid>
+  <SynapticVesicle>
+    <Anno>A synaptic vesicle is a small, membrane-bound sac in neurons that stores and releases neurotransmitters at synapses.</Anno>
+  </SynapticVesicle>
+  <SynapticVesicleBilayer>
+    <Anno>The synaptic vesicle bilayer is the double membrane structure surrounding a synaptic vesicle, involved in vesicle formation and fusion.</Anno>
+  </SynapticVesicleBilayer>
+  <SynapticVesicleFluid>
+    <Anno>Synaptic vesicle fluid is the internal solution within a synaptic vesicle, containing neurotransmitters ready for release.</Anno>
+  </SynapticVesicleFluid>
+  <SynapticVesicleMembrane>
+    <Anno>The synaptic vesicle membrane encloses a synaptic vesicle, regulating neurotransmitter storage and release.</Anno>
+  </SynapticVesicleMembrane>
+  <Synaptotagmin>
+    <Anno>Synaptotagmin is a membrane protein that acts as a calcium sensor, triggering neurotransmitter release at synapses.</Anno>
+  </Synaptotagmin>
+  <TerminalButton>
+    <Anno>The terminal button is the end structure of an axon where neurotransmitters are stored and released into the synaptic cleft.</Anno>
+  </TerminalButton>
+  <TerminalButtonFluid>
+    <Anno>Terminal button fluid is the internal solution within the terminal button, containing neurotransmitters and other molecules.</Anno>
+  </TerminalButtonFluid>
+  <TerminalButtonMembrane>
+    <Anno>The terminal button membrane encloses the terminal button, regulating neurotransmitter release and ion flow.</Anno>
+  </TerminalButtonMembrane>
+  <TerminalButtons>
+    <Anno>Terminal buttons are the multiple end structures of axons that form synapses with target cells.</Anno>
+  </TerminalButtons>
+  <TfIIB>
+    <Anno>TFIIB is a general transcription factor involved in the initiation of transcription by RNA polymerase II in eukaryotes.</Anno>
+  </TfIIB>
+  <TfIID>
+    <Anno>TFIID is a general transcription factor complex that recognizes the TATA box and recruits other factors for transcription initiation.</Anno>
+  </TfIID>
+  <TfIIE>
+    <Anno>TFIIE is a general transcription factor that helps recruit TFIIH and modulate the activity of RNA polymerase II during transcription initiation.</Anno>
+  </TfIIE>
+  <TfIIF>
+    <Anno>TFIIF is a general transcription factor that stabilizes RNA polymerase II and assists in the formation of the transcription initiation complex.</Anno>
+  </TfIIF>
+  <TfIIH>
+    <Anno>TFIIH is a general transcription factor with helicase and kinase activity, involved in DNA unwinding and promoter clearance during transcription initiation.</Anno>
+  </TfIIH>
+  <TheArrowOfTime>
+    <Anno>The arrow of time refers to the concept of time's one-way direction, often discussed in physics and thermodynamics.</Anno>
+  </TheArrowOfTime>
+  <Thr>
+    <Anno>Thr is the three-letter code for threonine, an amino acid important for protein synthesis and metabolic processes.</Anno>
+  </Thr>
+  <Thymine>
+    <Anno>Thymine is a pyrimidine nucleobase found in DNA, pairing with adenine.</Anno>
+  </Thymine>
+  <TranscriptionComplex>
+    <Anno>A transcription complex is a group of proteins and enzymes that assemble on DNA to initiate and regulate transcription.</Anno>
+  </TranscriptionComplex>
+  <TranscriptionComplexII>
+    <Anno>TranscriptionComplexII is a specific transcription complex involved in the regulation of gene expression.</Anno>
+  </TranscriptionComplexII>
+  <TranscriptionComplexIII>
+    <Anno>TranscriptionComplexIII is a specific transcription complex involved in the regulation of gene expression.</Anno>
+  </TranscriptionComplexIII>
+  <TranscriptionFactorB>
+    <Anno>Transcription factor B is a protein that binds to specific DNA sequences to regulate gene transcription.</Anno>
+  </TranscriptionFactorB>
+  <TranscriptionFactorBPassive>
+    <Anno>Transcription factor B passive refers to a state or variant of transcription factor B with reduced or altered activity.</Anno>
+  </TranscriptionFactorBPassive>
+  <Transporter>
+    <Anno>A transporter is a membrane protein that facilitates the movement of substances across cellular membranes.</Anno>
+  </Transporter>
+  <TransportProtein>
+    <Anno>Transport proteins are proteins that move molecules across cell membranes, essential for nutrient uptake and waste removal.</Anno>
+  </TransportProtein>
+  <Trp>
+    <Anno>Trp is the three-letter code for tryptophan, an essential amino acid important for protein synthesis and neurotransmitter production.</Anno>
+  </Trp>
+  <Tyr>
+    <Anno>Tyr is the three-letter code for tyrosine, an amino acid involved in protein synthesis and precursor to several hormones.</Anno>
+  </Tyr>
+  <UDP_Galactose>
+    <Anno>UDP-galactose is a nucleotide sugar involved in the biosynthesis of glycoproteins and glycolipids.</Anno>
+  </UDP_Galactose>
+  <UDP_Glucose>
+    <Anno>UDP-glucose is a nucleotide sugar used in glycogen and glycoprotein biosynthesis.</Anno>
+  </UDP_Glucose>
+  <Ump>
+    <Anno>UMP (uridine monophosphate) is a nucleotide found in RNA, composed of uracil, ribose, and one phosphate group.</Anno>
+  </Ump>
+  <Uracil>
+    <Anno>Uracil is a pyrimidine nucleobase found in RNA, pairing with adenine during transcription.</Anno>
+  </Uracil>
+  <VacuoleBilayer>
+    <Anno>The vacuole bilayer is the double membrane structure surrounding a vacuole, providing compartmentalization in plant and fungal cells.</Anno>
+  </VacuoleBilayer>
+  <VacuoleMembrane>
+    <Anno>The vacuole membrane, or tonoplast, encloses the vacuole and regulates the movement of substances in and out.</Anno>
+  </VacuoleMembrane>
+  <Val>
+    <Anno>Val is the three-letter code for valine, an essential amino acid important for protein synthesis and muscle metabolism.</Anno>
+  </Val>
+  <variousPhospholipidSubclasses>
+    <Anno>Various phospholipid subclasses refer to different types of phospholipids found in biological membranes, each with unique properties.</Anno>
+  </variousPhospholipidSubclasses>
+  <Vein>
+    <Anno>A vein is a blood vessel that carries deoxygenated blood toward the heart.</Anno>
+  </Vein>
+  <VentralHornParasym>
+    <Anno>The ventral horn parasym refers to the parasympathetic region of the ventral horn in the spinal cord, involved in autonomic control.</Anno>
+  </VentralHornParasym>
+  <VentralHornSym>
+    <Anno>The ventral horn sym refers to the sympathetic region of the ventral horn in the spinal cord, involved in autonomic control.</Anno>
+  </VentralHornSym>
+  <VesFusionProtein>
+    <Anno>A vesicle fusion protein is involved in the merging of vesicle and target membranes, essential for processes like neurotransmitter release.</Anno>
+  </VesFusionProtein>
+  <Vesicle>
+    <Anno>A vesicle is a small, membrane-bound sac within cells that transports, stores, or digests substances.</Anno>
+  </Vesicle>
+  <VoltageGatedCaChannel>
+    <Anno>A voltage-gated calcium channel is a membrane protein that opens in response to changes in membrane potential, allowing Ca2+ ions to enter the cell, crucial for signaling and neurotransmitter release.</Anno>
+  </VoltageGatedCaChannel>
+  <VoltageGatedChannel>
+    <Anno>A voltage-gated channel is a type of ion channel that opens or closes in response to changes in membrane potential, regulating ion flow across membranes.</Anno>
+  </VoltageGatedChannel>
+  <Water>
+    <Anno>Water (H2O) is a vital molecule for all known forms of life, serving as a solvent, reactant, and medium for biochemical reactions.</Anno>
+  </Water>
+  <X1x3_BisphosphoGlycerate>
+    <Anno>1,3-Bisphosphoglycerate is an intermediate in glycolysis, involved in ATP generation and metabolic regulation.</Anno>
+  </X1x3_BisphosphoGlycerate>
+  <X2_PhosphoGlycerate>
+    <Anno>2-Phosphoglycerate is an intermediate in glycolysis, formed from 3-phosphoglycerate and converted to phosphoenolpyruvate.</Anno>
+  </X2_PhosphoGlycerate>
+  <X3_PhosphoGlycerate>
+    <Anno>3-Phosphoglycerate is an intermediate in glycolysis and the Calvin cycle, important for energy production and biosynthesis.</Anno>
+  </X3_PhosphoGlycerate>
+
+</_-.annos>

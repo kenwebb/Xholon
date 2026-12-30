@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="48" height="48" viewBox="0 0 48 48">
+  <g class="marble" transform="scale(1.0,1.0)">
+    <circle class="marbleback" cx="24" cy="24" r="24" style="fill:#D9ECB0;fill-opacity:0.2;"/>
+    <text class="marblesymbol" dx="0.18em" dy="0.83em" font-size="48" style="font-weight:bold;fill:#008000;fill-opacity:0.4;stroke:#008000;stroke-opacity:0.2;" font-family="Verdana,Arial,sans-serif">E</text>
+    <text class="marbletext1" x="5" y="20" font-size="16" font-family="Verdana,Arial,sans-serif">Abcd</text>
+    <text class="marbletext2" x="5" y="37" font-size="16" font-family="Verdana,Arial,sans-serif">Efgh</text>
+  </g>
+</svg>

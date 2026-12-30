@@ -1,0 +1,41 @@
+1001 Questions
+Ken Webb
+August 19, 2016
+---------------
+
+These are some of the questions you can ask when creating a Xholon app from a news article or other source.
+
+What types of things are there?
+
+How are these types of things similar and different?
+Can you organize them into a type classification hierarchy?
+Are the types concrete or abstract?
+For example, are they animal, vegetable, or mineral?
+
+What are the concrete instances?
+How are these instances organized into a structural hierarchy?
+What additional types and instances, especially new containers, should you add to make the structure easier to work with?
+
+Is there more than one instance of each type of thing?
+Are they clonons or holons?
+
+How do the types and instances relate to and interact with each other?
+
+Are instances active, passive, containers, or some combination of these three?
+
+What data does each type or instance contain?
+What behaviors do they have?
+
+Should you use Xholon XML, text, JSON, a database, or other format as input to hhe mode?
+Whhat programming language(s) should you use to write behaviors?
+
+What visualizations would you like to use?
+What products can you use?
+
+
+
+Is state important? Should you use a state machine? Does it make sense to generate a sequence diagram?
+Do objects send messages to each other, or do objects directly manupulate other objects, etc?
+Should the model be distributed across multiple spaces and computers?
+Do you want to have avatars under direct human control?
+

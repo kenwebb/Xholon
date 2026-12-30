@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="48" height="48" viewBox="0 0 48 48">
+  <style>
+  /** put these styles in Xholon.css */
+  text.marblesymbol {font-family:"Courier New",courier,monospace;font-weight:bold;fill:#008000;fill-opacity:0.4;stroke:#008000;stroke-opacity:0.2;pointer-events: none;}
+  text.marbletext1, text.marbletext2 {font-family:"Courier New",courier,monospace;font-size:16;pointer-events: none;}
+  </style>
+  <g class="marble" transform="scale(1.0,1.0)">
+    <circle class="marbleback" cx="24" cy="24" r="24" style="fill:#D9ECB0;fill-opacity:0.2;"/>
+    <!-- first letter of name Abcd:efgh_23 -->
+    <text class="marblesymbol" dx="0.18em" dy="0.83em" font-size="48">A</text>
+    <!-- first n letters of roleName -->
+    <text class="marbletext1" x="5" y="20">Abcd</text>
+    <!-- first n letters of XholonClass name -->
+    <text class="marbletext2" x="5" y="37">efgh</text>
+  </g>
+</svg>

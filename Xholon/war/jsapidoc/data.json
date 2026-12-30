@@ -1,0 +1,2463 @@
+{
+    "project": {},
+    "files": {
+        "XholonJsApi.js": {
+            "name": "XholonJsApi.js",
+            "modules": {
+                "XholonJsApi": 1
+            },
+            "classes": {
+                "xh": 1,
+                "ixholon": 1
+            },
+            "fors": {},
+            "namespaces": {}
+        }
+    },
+    "modules": {
+        "XholonJsApi": {
+            "name": "XholonJsApi",
+            "submodules": {},
+            "elements": {},
+            "classes": {
+                "xh": 1,
+                "ixholon": 1
+            },
+            "fors": {},
+            "namespaces": {},
+            "tag": "module",
+            "file": "XholonJsApi.js",
+            "line": 469,
+            "description": "<h3>Xholon JavaScript API</h3>\n<p>This is the JavaScript application programming interface (API)\nfor Xholon (http://www.primordion.com/Xholon/gwt/) version 0.9.1. (July 7, 2014)</p>\n<p>It's a wrapper around the Xholon Google Web Toolkit (GWT) (http://www.gwtproject.org/) Java code.\nNote that GWT compiles all of the Java code to optimized JavaScript.</p>\n<p>The online JavaScript documentation is produced with the help of YuiDoc,\nand the comment blocks in this file must be in YuiDoc-compatible format (http://yui.github.io/yuidoc/).</p>\n<p>Updated August 14, 2025 by Ken</p>\n<p>The API is Copyright (C) 2014, 2025 Ken Webb, and is released under the MIT License.</p>"
+        }
+    },
+    "classes": {
+        "xh": {
+            "name": "xh",
+            "shortname": "xh",
+            "classitems": [],
+            "plugins": [],
+            "extensions": [],
+            "plugin_for": [],
+            "extension_for": [],
+            "module": "XholonJsApi",
+            "namespace": "",
+            "file": "XholonJsApi.js",
+            "line": 15,
+            "description": "These methods apply to the top level of the Xholon application.\nAll of the methods in this class MUST be preceeded by \"$wnd.xh.\" (ex: \"$wnd.xh.app();\")\nif they are run from within the Xholon application. The \"$wnd.\" is a GWT requirement.\nThey MUST be preceeded by \"xh.\" (ex: \"xh.app();\") if they are run using a developer's tool such as Firebug\nor Developer Tools.",
+            "is_constructor": 1
+        },
+        "ixholon": {
+            "name": "ixholon",
+            "shortname": "ixholon",
+            "classitems": [],
+            "plugins": [],
+            "extensions": [],
+            "plugin_for": [],
+            "extension_for": [],
+            "module": "XholonJsApi",
+            "namespace": "",
+            "file": "XholonJsApi.js",
+            "line": 469,
+            "description": "These methods apply to individual IXholon nodes in the Xholon application.\nA Xholon is a node within a hierarchical tree structure, and builds on the capabilities of tree nodes.\nA tree node is a node in a tree.\nIt has one parent (none if it's the root), and may have one or more children, and one or more siblings.\nA Xholon is both a whole, and a part of some other Xholon, at the same time.\nA Xholon is an instance of a IXholonClass.\nA Xholon can be an active object, a passive object, a container, or any combination of these three,\nas defined by its IXholonClass.",
+            "is_constructor": 1
+        }
+    },
+    "elements": {},
+    "classitems": [
+        {
+            "file": "XholonJsApi.js",
+            "line": 29,
+            "description": "Get the single app-specific IApplication instance.",
+            "itemtype": "method",
+            "name": "app",
+            "return": {
+                "description": "An instance of a subclass of org.primordion.xholon.app.Application.",
+                "type": "IApplication"
+            },
+            "example": [
+                "\n    var app = $wnd.xh.app();"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 40,
+            "description": "Get the app-specific root of the composite structure hierarchy.",
+            "itemtype": "method",
+            "name": "root",
+            "return": {
+                "description": "An instance of a subclass of org.primordion.xholon.base.Xholon.",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    var root = $wnd.xh.root();"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 51,
+            "description": "Log all attribute name/value pairs (JavaScript properties) of a node to the browser console.\nThis is mostly intended for debugging.",
+            "itemtype": "method",
+            "name": "attrs",
+            "params": [
+                {
+                    "name": "node",
+                    "description": "An IXholon node.",
+                    "type": "IXholon"
+                }
+            ],
+            "example": [
+                "\n    var node = $wnd.xh.root();\n    $wnd.xh.attrs(node);"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 73,
+            "description": "Evaluate an XPath 1.0 expression.",
+            "itemtype": "method",
+            "name": "xpath",
+            "params": [
+                {
+                    "name": "expression",
+                    "description": "An XPath 1.0 String expression (ex: \"ancestor::HelloWorldSystem/World\");",
+                    "type": "String"
+                },
+                {
+                    "name": "node",
+                    "description": "An IXholon node.",
+                    "type": "IXholon"
+                }
+            ],
+            "return": {
+                "description": "An IXholon node, or null.",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    var node = $wnd.xh.root().first(); // get the Hello node\n    $wnd.xh.xpath(\"ancestor::HelloWorldSystem/World\", node);"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 89,
+            "description": "Get an XPath 1.0 compliant expression that uniquely identifies a path from an ancestor node to a descendant node.",
+            "itemtype": "method",
+            "name": "xpathExpr",
+            "params": [
+                {
+                    "name": "descendant",
+                    "description": "A Xholon node that is a descendant of ancestor.",
+                    "type": "IXholon"
+                },
+                {
+                    "name": "ancestor",
+                    "description": "A Xholon node that is an ancestor of descendant.",
+                    "type": "IXholon"
+                }
+            ],
+            "return": {
+                "description": "",
+                "type": "String"
+            },
+            "example": [
+                "\n    console.log(xh.xpathExpr($wnd.xh.root().first(), xh.root())); // \"HelloWorldSystem/Hello\"",
+                "\n    var ancestor = $wnd.xh.root().first().first(); // City\n    var descendant = ancestor.xpath(\"School[@roleName='Hilson']\");\n    $wnd.console.log($wnd.xh.xpathExpr(descendant, ancestor)); // \"City/School[@roleName='Hilson']\""
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 107,
+            "description": "Get a Xholon Service.",
+            "itemtype": "method",
+            "name": "service",
+            "params": [
+                {
+                    "name": "serviceName",
+                    "description": "The name of a service (ex: \"TimelineService\").",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "An IXholon node, or null.",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    var service = $wnd.xh.service(\"TimelineService\");\n    console.log(service);"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 120,
+            "description": "Display a list of names of services and their activation status, in the out tab.",
+            "itemtype": "method",
+            "name": "services",
+            "example": [
+                "\n    $wnd.xh.services();"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 131,
+            "description": "Get or set the value of an application parameter.",
+            "itemtype": "method",
+            "name": "param",
+            "params": [
+                {
+                    "name": "pName",
+                    "description": "The name of the parameter.",
+                    "type": "String"
+                },
+                {
+                    "name": "pValue",
+                    "description": "The value of the parameter.",
+                    "type": "String",
+                    "optional": true
+                }
+            ],
+            "return": {
+                "description": "The value of the parameter, or null, or undefined.",
+                "type": "String"
+            },
+            "example": [
+                "\n    // set the interval between time steps as 200 milliseconds\n    // show the before and after values in the browser console\n    console.log($wnd.xh.param(\"TimeStepInterval\"));\n    $wnd.xh.param(\"TimeStepInterval\", \"200\");\n    console.log($wnd.xh.param(\"TimeStepInterval\"));"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 153,
+            "description": "Set controller state.\nThe example below sets the controller state to CS_STEPPING,\nwhich causes the app to move forward one timestep, and then go into CS_PAUSE state.",
+            "itemtype": "method",
+            "name": "state",
+            "params": [
+                {
+                    "name": "controllerState",
+                    "description": "5 is currently the only useful value.",
+                    "type": "Number"
+                }
+            ],
+            "example": [
+                "\n    $wnd.xh.state(5);"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 166,
+            "description": "Require a single named JavaScript library.\nIf the script is located in the Xholon application library,\nthen only the scriptName needs to be provided.",
+            "itemtype": "method",
+            "name": "require",
+            "params": [
+                {
+                    "name": "scriptName",
+                    "description": "The name of a script.",
+                    "type": "String"
+                },
+                {
+                    "name": "scriptPath",
+                    "description": "The URL for the script.",
+                    "type": "String",
+                    "optional": true
+                }
+            ],
+            "example": [
+                "\n    $wnd.xh.require(\"d3.v2.min.js\");",
+                "\n    $wnd.xh.require(\"three.min.js\", \"http://threejs.org/build/\");"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 182,
+            "description": "Run the Xholon JavaScript API unit tests, using QUnit.\nThe tests are intended to run inside the Furcifer app:\n  http://www.primordion.com/Xholon/gwt/XholonQUnit.html?app=Furcifer&gui=clsc\nSee also the Information page for the Furcifer app (Help > Information).",
+            "itemtype": "method",
+            "name": "test",
+            "example": [
+                "\n    $wnd.xh.test();"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 198,
+            "description": "Toggle the visibility of an existing HTML element, typically a div that starts with \"xh\".",
+            "itemtype": "method",
+            "name": "html.toggle",
+            "params": [
+                {
+                    "name": "elementId",
+                    "description": "An HTML element id.",
+                    "type": "String"
+                }
+            ],
+            "example": [
+                "\n    $wnd.xh.html.toggle(\"xhgui\");"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 209,
+            "description": "Get an array of top-level \"xh\" element id's.",
+            "itemtype": "method",
+            "name": "html.xhElements",
+            "return": {
+                "description": "a comma-delimited list\n  (ex: \"xhtop,xhgui,xhappspecific,xhconsole,xhtabs,xhchart,xhcanvas,xhgraph,xhsvg,xhimg\").",
+                "type": "String"
+            },
+            "example": [
+                "\n    $wnd.xh.html.xhElements();"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 221,
+            "description": "Generate a popup on the browser HTML page.",
+            "itemtype": "method",
+            "name": "html.popup",
+            "params": [
+                {
+                    "name": "title",
+                    "description": "",
+                    "type": "String"
+                },
+                {
+                    "name": "htmlText",
+                    "description": "",
+                    "type": "String"
+                },
+                {
+                    "name": "autoHide",
+                    "description": "",
+                    "type": "Boolean"
+                },
+                {
+                    "name": "modal",
+                    "description": "",
+                    "type": "Boolean"
+                },
+                {
+                    "name": "left",
+                    "description": "",
+                    "type": "Intger"
+                },
+                {
+                    "name": "top",
+                    "description": "",
+                    "type": "Integer"
+                }
+            ],
+            "return": {
+                "description": ""
+            },
+            "example": [
+                "\n    $wnd.xh.html.popup(\"Title\", \"<div><p>Hello Popup</p></div>\");"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 236,
+            "description": "Get a URL search param from the browser.\nFor example, if the URL line includes the text \"&one=two\", then asking for param \"one\" will return \"two\".",
+            "itemtype": "method",
+            "name": "html.urlparam",
+            "params": [
+                {
+                    "name": "a",
+                    "description": "URL param",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "a value, or null",
+                "type": "String"
+            },
+            "example": [
+                "\n    console.log($wnd.xh.html.urlparam(\"one\")); // \"two\""
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 247,
+            "description": "Select a tab in #xhtabs .",
+            "itemtype": "method",
+            "name": "selectTab",
+            "params": [
+                {
+                    "name": "index",
+                    "description": "the XXholon tab index",
+                    "type": "Number"
+                }
+            ],
+            "return": {
+                "description": ""
+            },
+            "example": [
+                "\n    $wnd.xh.html.selectTab(0); // \"out\"\n    $wnd.xh.html.selectTab(1); // \"clipboard\"\n    $wnd.xh.html.selectTab(2); // \"notes\""
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 259,
+            "description": "Set styles for elements in the HTML page.",
+            "itemtype": "method",
+            "name": "css.style",
+            "params": [
+                {
+                    "name": "content",
+                    "description": "",
+                    "type": "Strong"
+                }
+            ],
+            "example": [
+                "\n    $wnd.xh.css.style(\".d3cpnode circle {stroke-width: 0px;}\");"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 268,
+            "description": "Export a node and its subtree to an external format.\nBecause \"export\" is a JS keyword, we use \"xport\" instead.",
+            "itemtype": "method",
+            "name": "xport",
+            "params": [
+                {
+                    "name": "formatName",
+                    "description": "The name of an external format (ex: \"MindMap\").",
+                    "type": "String"
+                },
+                {
+                    "name": "node",
+                    "description": "An IXholon node.",
+                    "type": "IXholon"
+                },
+                {
+                    "name": "efParams",
+                    "description": "A JSON-formatted string containing one or more key/value pairs.\n  To determine the possible parameters for a given external format,\n  look at the efParams object in each ef source file.",
+                    "type": "String",
+                    "optional": true
+                }
+            ],
+            "example": [
+                "\n    var root = $wnd.xh.root();\n    $wnd.xh.xport(\"MindMap\", root);\n    $wnd.xh.xport(\"Yaml\", root);\n    $wnd.xh.xport(\"_other,Newick\", root);\n    $wnd.xh.xport(\"_xholon,Xhn\", root);\n    $wnd.xh.xport(\"_d3,CirclePack\", root);\n    $wnd.xh.xport(\"Graphviz\", root, '{\"layout\":\"neato\"}');"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 298,
+            "description": "Get an array of external format names.",
+            "itemtype": "method",
+            "name": "xports",
+            "return": {
+                "description": "An array of strings. Example:\n  Csv\n  GraphML\n  Graphviz\n  MindMap\n  Yaml\n  _other,ChapNetwork,ChapTree,Newick\n  _xholon,Cd,Csh,Ih,Xhn\n  _d3,CirclePack",
+                "type": "Array"
+            },
+            "example": [
+                "\n    var root = $wnd.xh.root();\n    var formatNamesArr = $wnd.xh.xports();\n    for (var i = 0; i < formatNamesArr.length; i++) {\n      root.println(formatNamesArr[i]);\n    }"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 325,
+            "description": "Get or set the system Avatar.\nNote: Avatar extends AbstractAvatar, which extends XholonWithPorts.",
+            "itemtype": "method",
+            "name": "avatar",
+            "params": [
+                {
+                    "name": "newAvatar",
+                    "description": "Optional new system Avatar.",
+                    "type": "Avatar"
+                }
+            ],
+            "return": {
+                "description": "An IXholon (Avatar) node, or null.",
+                "type": "Avatar"
+            },
+            "example": [
+                "\n    const ava = $wnd.xh.avatar();\n    ava.action(\"where;look\");",
+                "\n    $wnd.xh.avatar(newAvatar);"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 346,
+            "description": "Get or set the Avatar key map.",
+            "itemtype": "method",
+            "name": "avatarKeyMap",
+            "params": [
+                {
+                    "name": "keyMap",
+                    "description": "Optional new key map.",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "Current key map, or null.",
+                "type": "String"
+            },
+            "example": [
+                "\n    const akmStr = xh.avatarKeyMap();\n    console.log(akmStr);",
+                "\n    var json = xh.avatarKeyMap();\n    var obj = JSON.parse(json);\n    obj.X = \"build Cat role Licorice\";\n    obj.Y = \"build Dog role Fido\";\n    obj[\"1\"] = \"take *cat\";\n    var newJson = JSON.stringify(obj);\n    $wnd.xh.avatarKeyMap(newJson);"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 372,
+            "description": "Set up speech recognition.",
+            "itemtype": "method",
+            "name": "speechRecognition",
+            "params": [
+                {
+                    "name": "lang",
+                    "description": "(ex: \"en-GB\")",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": ""
+            },
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 380,
+            "description": "Enable external access through a new Avatar, using WebRTC PeerJS.\nThis would typically be used from PeerjsChat.html",
+            "itemtype": "method",
+            "name": "webRTC",
+            "params": [
+                {
+                    "name": "id",
+                    "description": "optional",
+                    "type": "String"
+                },
+                {
+                    "name": "key",
+                    "description": "peerjs demo API key, or other",
+                    "type": "String"
+                },
+                {
+                    "name": "debug",
+                    "description": "debug level (0 - 3)",
+                    "type": "Number"
+                }
+            ],
+            "return": {
+                "description": "null"
+            },
+            "example": [
+                "\n    xh.webRTC();",
+                "\n    xh.webRTC(\"Alligator\", undefined, 3);"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 395,
+            "description": "Show contents of browser local storage.\nIt prints this to the Xholon GUI out tab.",
+            "itemtype": "method",
+            "name": "showLocalStorage",
+            "return": {
+                "description": "null"
+            },
+            "example": [
+                "\n    var locstor = $wnd.xh.showLocalStorage();\n    console.log(locstor);"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 406,
+            "description": "Determine if obj is an instance of a Java class that descends from Xholon.java.",
+            "itemtype": "method",
+            "name": "isXholonNode",
+            "params": [
+                {
+                    "name": "obj",
+                    "description": "Any JS object.",
+                    "type": "Object"
+                }
+            ],
+            "return": {
+                "description": "true or false",
+                "type": "Boolean"
+            },
+            "example": [
+                "\n    $wnd.xh.isXholonNode(xh.root());  //returns true\n    $wnd.xh.isXholonNode(13);         //returns false"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 419,
+            "description": "Determine if obj is an instance of a Java class that descends from Xholon.java.",
+            "itemtype": "method",
+            "name": "isXholonNodeCanonical",
+            "params": [
+                {
+                    "name": "obj",
+                    "description": "Any JS object.",
+                    "type": "Object"
+                }
+            ],
+            "return": {
+                "description": "true or false",
+                "type": "Boolean"
+            },
+            "example": [
+                "\n    $wnd.xh.isXholonNodeCanonical(xh.root());  //returns true\n    $wnd.xh.isXholonNodeCanonical(13);         //returns false"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 432,
+            "description": "replacement for Javascript Math.random(), with a seed",
+            "itemtype": "method",
+            "name": "random",
+            "return": {
+                "description": "a random real number between 0 and 1",
+                "type": "Number"
+            },
+            "example": [
+                "\n    console.log($wnd.xh.random()); // 0.0138649232303234"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 443,
+            "description": "Seed the random number generator",
+            "itemtype": "method",
+            "name": "seed",
+            "params": [
+                {
+                    "name": "An",
+                    "description": "integer.\nexample\n    $wnd.xh.seed(5297);",
+                    "type": "Number"
+                }
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 454,
+            "description": "Match graph",
+            "itemtype": "method",
+            "name": "matchGraph",
+            "params": [
+                {
+                    "name": "graphStr",
+                    "description": "",
+                    "type": "String"
+                },
+                {
+                    "name": "subgraphStr",
+                    "description": "",
+                    "type": "String"
+                },
+                {
+                    "name": "separator",
+                    "description": "",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": ""
+            },
+            "example": [
+                "\n    // TODO"
+            ],
+            "class": "xh",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 486,
+            "description": "Get parent of this node.",
+            "itemtype": "method",
+            "name": "parent",
+            "return": {
+                "description": "This node's current parent, or null if this is a root node.",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    var p = node.parent();"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 497,
+            "description": "Get first (leftmost) child of this node.",
+            "itemtype": "method",
+            "name": "first",
+            "return": {
+                "description": "First child, or null.",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    var f = node.first();"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 508,
+            "description": "Get last (rightmost) child of this node.",
+            "itemtype": "method",
+            "name": "last",
+            "return": {
+                "description": "Last child, or null.",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    var f = node.last();"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 519,
+            "description": "Get next (right) sibling of this node.",
+            "itemtype": "method",
+            "name": "next",
+            "return": {
+                "description": "Next sibling, or null.",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    var n = node.next();"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 530,
+            "description": "Get previous (left) sibling of this node. (may be expensive in processing time)",
+            "itemtype": "method",
+            "name": "prev",
+            "return": {
+                "description": "Previous sibling, or null.",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    var p = node.prev();"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 541,
+            "description": "Binary Tree parent.",
+            "itemtype": "method",
+            "name": "btparent",
+            "return": {
+                "description": "a node",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    console.log(node.btparent());",
+                "\n    console.log(temp0.btparent().name()); // eukaryoticCell_3"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 554,
+            "description": "Binary Tree left.",
+            "itemtype": "method",
+            "name": "btleft",
+            "return": {
+                "description": "a node",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    console.log(node.btleft());",
+                "\n    console.log(temp0.btleft().name()); // cellBilayer_5"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 567,
+            "description": "Binary Tree right.",
+            "itemtype": "method",
+            "name": "btright",
+            "return": {
+                "description": "a node",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    console.log(node.btright());",
+                "\n    console.log(temp0.btright().name()); // cytoplasm_6"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 582,
+            "description": "Detach this node from its parent and from any siblings.\nAny siblings are reattached to each other.\nIf there was a previous sibling and a next sibling,\nthese will be attached to each other.\nIf there was only a previous sibling, it's next sibling will now be null.\nIf this node was the parent's firstChild,\nthe parent's firstChild link will be appropriately adjusted.\nAny children are left intact. The entire subtree is detached.",
+            "itemtype": "method",
+            "name": "remove",
+            "chainable": 1,
+            "return": {
+                "description": "this",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    node.remove().appendTo(target);"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 602,
+            "description": "Append a node as the last child of this node.",
+            "itemtype": "method",
+            "name": "append",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "content",
+                    "description": "An existing IXholon node,\nor an XML String that defines a new node or subtree.",
+                    "type": "IXholon|String"
+                }
+            ],
+            "return": {
+                "description": "this",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    node.append(otherNode.remove());\n    node.append('<One/>');\n    node.append('<One><Two roleName=\"subtreeNode\"/></One>');"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 626,
+            "description": "Append this node as the last child of its new parent node.",
+            "itemtype": "method",
+            "name": "appendTo",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "target",
+                    "description": "New parent of this node.",
+                    "type": "IXholon"
+                }
+            ],
+            "return": {
+                "description": "this",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    node.remove().appendTo(target);"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 640,
+            "description": "Insert a node as the first child of this node.",
+            "itemtype": "method",
+            "name": "prepend",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "content",
+                    "description": "An existing IXholon node,\nor an XML String that defines a new node or subtree.",
+                    "type": "IXholon|String"
+                }
+            ],
+            "return": {
+                "description": "this",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    node.prepend(otherNode.remove());\n    node.prepend('<One/>');\n    node.prepend('<One><Two roleName=\"subtreeNode\"/></One>');"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 664,
+            "description": "Insert this node as the first child of its new parent node.",
+            "itemtype": "method",
+            "name": "prependTo",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "target",
+                    "description": "New parent of this node.",
+                    "type": "IXholon"
+                }
+            ],
+            "return": {
+                "description": "this",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    node.remove().prependTo(target);"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 678,
+            "description": "Insert a node before this node.",
+            "itemtype": "method",
+            "name": "before",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "content",
+                    "description": "An existing IXholon node,\nor an XML String that defines a new node or subtree.",
+                    "type": "IXholon|String"
+                }
+            ],
+            "return": {
+                "description": "this",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    node.before(otherNode.remove());\n    node.before('<One/>');\n    node.before('<One><Two roleName=\"subtreeNode\"/></One>');"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 702,
+            "description": "Insert this node before its new next sibling node.",
+            "itemtype": "method",
+            "name": "insertBefore",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "target",
+                    "description": "New next sibling of this node.",
+                    "type": "IXholon"
+                }
+            ],
+            "return": {
+                "description": "this",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    node.insertBefore(target);"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 716,
+            "description": "Insert a node after this node.",
+            "itemtype": "method",
+            "name": "after",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "content",
+                    "description": "An existing IXholon node,\nor an XML String that defines a new node or subtree.",
+                    "type": "IXholon|String"
+                }
+            ],
+            "return": {
+                "description": "this",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    node.after(otherNode.remove());\n    node.after('<One/>');\n    node.after('<One><Two roleName=\"subtreeNode\"/></One>');"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 740,
+            "description": "Insert this node after its new previous sibling node.",
+            "itemtype": "method",
+            "name": "insertAfter",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "target",
+                    "description": "New previous sibling of this node.",
+                    "type": "IXholon"
+                }
+            ],
+            "return": {
+                "description": "this",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    node.insertAfter(target);"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 754,
+            "description": "Clone current node including its entire subtree, as this current node's new last child.",
+            "itemtype": "method",
+            "name": "cloneLastChild",
+            "chainable": 1,
+            "return": {
+                "description": "the current node"
+            },
+            "example": [
+                "\n    console.log(node.cloneLastChild().last().name()); // "
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 767,
+            "description": "Clone first child.",
+            "itemtype": "method",
+            "name": "cloneFirstChild",
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 776,
+            "description": "Clone after.",
+            "itemtype": "method",
+            "name": "cloneAfter",
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 785,
+            "description": "Clone before.",
+            "itemtype": "method",
+            "name": "cloneBefore",
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 795,
+            "description": "Get ID of this IXholon instance.",
+            "itemtype": "method",
+            "name": "id",
+            "return": {
+                "description": "An integer ID, unique within this application, that is assigned when the IXholon is created.",
+                "type": "Number"
+            },
+            "example": [
+                "\n    var id = node.id();\n    console.log(\"The id for node \" + node.toString() + \" is \" + id);"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 807,
+            "description": "_id  (in general, this is for system use only)",
+            "itemtype": "method",
+            "name": "_id",
+            "params": [
+                {
+                    "name": "an",
+                    "description": "integer or no param",
+                    "type": "Number"
+                }
+            ],
+            "return": {
+                "description": "the node's current id, or the node itself"
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 823,
+            "description": "identity",
+            "itemtype": "method",
+            "name": "identity",
+            "return": {
+                "description": "the node's identity (typically just the id)"
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 832,
+            "description": "Get name, unique within this application, of this Xholon instance.\nThe name is a concatenation of the IXholonClass name and the Xholon unique ID.\nThe first letter is converted to lowercase, and a \"_\" is used to separate\nthe name and ID (ex: \"helloWorld_123\").\nIf the Xholon instance has a roleName,\nit is included in front of the other two elements,\nand separated from the IXholonClass name by a \":\" (ex: \"helloRole:helloWorld_123\").",
+            "itemtype": "method",
+            "name": "name",
+            "params": [
+                {
+                    "name": "template",
+                    "description": "A fixed length template that specifies what elements are included\nas part of the name.\nex: \"r:c_i^\" is roleName + \":\" + className with first letter lowercase + \"_\" + id\nThe template fields are in fixed positions, and may have the following values:\n(1) r include roleName, ^ don't include role name\n(2) : ^\n(3) c className lowercase, C classname lowercase, l local part, L local part\n(4) _ ^\n(5) i include id\n(6) ^\nIf an invalid template is input, then the returned name will be in the default format,\nas defined by the GETNAME_DEFAULT constant.\nThe default format is exactly the same as what would be returned by calling getName()\nwithout specifying a template.",
+                    "type": "String",
+                    "optional": true,
+                    "optdefault": "\"r:c_i^\""
+                }
+            ],
+            "return": {
+                "description": "The default or formatted name of this IXholon instance.",
+                "type": "String"
+            },
+            "example": [
+                "\n    var name = node.name();\n    console.log(name);\n    name = node.name(\"R^^^^^\");\n    console.log(name);"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 871,
+            "description": "Get or set the name of the role played by this Xholon within a specific context.",
+            "itemtype": "method",
+            "name": "role",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "roleName",
+                    "description": "An optional string that identifies the role.",
+                    "type": "String",
+                    "optional": true
+                }
+            ],
+            "return": {
+                "description": "A name that identifies the role, or null.",
+                "type": "String"
+            },
+            "example": [
+                "\n    console.log(node.role());\n    node.role(\"myNewRole\");\n    console.log(node.role());"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 892,
+            "description": "Get the node's xh type (1 2 3 4).",
+            "itemtype": "method",
+            "name": "xhType",
+            "return": {
+                "description": "1, 2, 3, or 4.",
+                "type": "Number"
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 901,
+            "description": "Write an object to the out tab.",
+            "itemtype": "method",
+            "name": "print",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "obj",
+                    "description": "The object to write. Currently, this must be a String.",
+                    "type": "Object"
+                }
+            ],
+            "return": {
+                "description": "this",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    node.print(\"Hello \");"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 915,
+            "description": "Write an object to the out tab, terminated with an end-of-line.",
+            "itemtype": "method",
+            "name": "println",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "obj",
+                    "description": "The object to write. Currently, this must be a String.",
+                    "type": "Object"
+                }
+            ],
+            "return": {
+                "description": "this",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    node.println(\"World\");"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 929,
+            "description": "Get the IXholonClass to which this Xholon instance is a member.",
+            "itemtype": "method",
+            "name": "xhc",
+            "return": {
+                "description": "The IXholonClass, which is a subclass of IXholon.",
+                "type": "IXholonClass"
+            },
+            "example": [
+                "\n    var xhc = node.xhc();\n    console.log(xhc.name());"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 941,
+            "description": "Get or set the contents of the annotation for this Xholon.\nThe annotation is intended to be read by a human user.",
+            "itemtype": "method",
+            "name": "anno",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "annotation",
+                    "description": "Some text.",
+                    "type": "String",
+                    "optional": true
+                }
+            ],
+            "return": {
+                "description": "Some text, or null.\nOr {IXholon} this",
+                "type": "String"
+            },
+            "example": [
+                "\n    console.log(node.anno());\n    node.anno(\"Here is my new description of the current node.\");\n    console.log(node.anno());"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 964,
+            "description": "Get or set a numeric value maintained by this xholon instance.\nIf a class that implements this interface does not maintain a numeric value, it should return 0.0",
+            "itemtype": "method",
+            "name": "val",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "val",
+                    "description": "A number.",
+                    "type": "Number",
+                    "optional": true
+                }
+            ],
+            "return": {
+                "description": "A number.\nOr {IXholon} this",
+                "type": "Number"
+            },
+            "example": [
+                "\n    console.log(node.val());\n    node.val(1234.5678);\n    console.log(node.val());"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 987,
+            "description": "Increment an internal number by a specified amount. This is a convenience method.",
+            "itemtype": "method",
+            "name": "inc",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "incAmount",
+                    "description": "Increment amount.",
+                    "type": "Number"
+                }
+            ],
+            "return": {
+                "description": "this",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    console.log(node.val());\n    node.val(1234.5678);\n    console.log(node.val());\n    node.inc(1111.1111);\n    console.log(node.val());"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1005,
+            "description": "Decrement an internal number by a specified amount. This is a convenience method.",
+            "itemtype": "method",
+            "name": "dec",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "decAmount",
+                    "description": "Decrement amount.",
+                    "type": "Number"
+                }
+            ],
+            "return": {
+                "description": "this",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    console.log(node.val());\n    node.val(1234.5678);\n    console.log(node.val());\n    node.dec(1111.1111);\n    console.log(node.val());"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1023,
+            "description": "Get or set the value of a String maintained by this xholon instance.\nThe text is intended to be read and processed by the application,\nfor its own internal purposes.",
+            "itemtype": "method",
+            "name": "text",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "val",
+                    "description": "Some text.",
+                    "type": "String",
+                    "optional": true
+                }
+            ],
+            "return": {
+                "description": "Some text, or null.\nOr {IXholon} this",
+                "type": "String"
+            },
+            "example": [
+                "\n    console.log(node.text());\n    node.val(\"one,two.three\");\n    console.log(node.text());"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1047,
+            "description": "Get or set the value of a boolean maintained by this xholon instance.",
+            "itemtype": "method",
+            "name": "bool",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "val",
+                    "description": "Some text.",
+                    "type": "Boolean",
+                    "optional": true
+                }
+            ],
+            "return": {
+                "description": "Some text, or null.\nOr {IXholon} this",
+                "type": "Boolean"
+            },
+            "example": [
+                "\n    console.log(node.bool());\n    node.bool(true);\n    console.log(node.bool());"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1069,
+            "description": "Get or set the value of a Object maintained by this xholon instance.",
+            "itemtype": "method",
+            "name": "obj",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "val",
+                    "description": "An object.",
+                    "type": "Object",
+                    "optional": true
+                }
+            ],
+            "return": {
+                "description": "An object.\nOr {IXholon} this",
+                "type": "Object"
+            },
+            "example": [
+                "\n    var obj = node.obj();"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1089,
+            "description": "Send a message to a receiving IXholon instance.",
+            "itemtype": "method",
+            "name": "msg",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "signal",
+                    "description": "A distinguishing identifier for this message.",
+                    "type": "Number"
+                },
+                {
+                    "name": "data",
+                    "description": "Any data that needs to be sent, or null.",
+                    "type": "Object"
+                },
+                {
+                    "name": "sender",
+                    "description": "The sender of the message.",
+                    "type": "IXholon"
+                },
+                {
+                    "name": "index",
+                    "description": "The index of a replicated port.",
+                    "type": "Number",
+                    "optional": true
+                }
+            ],
+            "return": {
+                "description": "this",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    receiverNode.msg(101, \"This is some data\", thisNode);"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1112,
+            "description": "Send a Synchronous message to a receiving IXholon instance.",
+            "itemtype": "method",
+            "name": "call",
+            "params": [
+                {
+                    "name": "signal",
+                    "description": "A distinguishing identifier for this message.",
+                    "type": "Number"
+                },
+                {
+                    "name": "data",
+                    "description": "Any data that needs to be sent, or null.",
+                    "type": "Object"
+                },
+                {
+                    "name": "sender",
+                    "description": "The sender of the message.",
+                    "type": "IXholon"
+                },
+                {
+                    "name": "index",
+                    "description": "The index of a replicated port.",
+                    "type": "Number",
+                    "optional": true
+                }
+            ],
+            "return": {
+                "description": "A response message, or null.",
+                "type": "Object"
+            },
+            "example": [
+                "\n    var responseMsg = receiverNode.call(102, \"What is 2 + 3 ?\", thisNode);\n    console.log(responseMsg.data);"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1140,
+            "description": "Get a list of actions that this xholon can do.\nThese actions can be presented to users in a GUI, or used for other purposes.",
+            "itemtype": "method",
+            "name": "actions",
+            "return": {
+                "description": "A list of actions, or null.",
+                "type": "String[]"
+            },
+            "example": [
+                "\n    console.log(node.actions());"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1152,
+            "description": "Do a specific action that this xholon knows how to do.",
+            "itemtype": "method",
+            "name": "action",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "action",
+                    "description": "The name of a specific action.",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "this",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    node.action(\"Do your thing\");"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1166,
+            "description": "Interact with a node every time step.",
+            "itemtype": "method",
+            "name": "tick",
+            "params": [
+                {
+                    "name": "a",
+                    "description": "JS Object for the node to process",
+                    "type": "Object"
+                }
+            ],
+            "return": {
+                "description": "",
+                "type": "Object"
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1179,
+            "description": "Process a visit, and return a result (true or false). ???",
+            "itemtype": "method",
+            "name": "visit",
+            "params": [
+                {
+                    "name": "visitee",
+                    "description": ""
+                }
+            ],
+            "return": {
+                "description": ""
+            },
+            "example": [
+                "\n    // TODO"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1191,
+            "description": "Get or set the node referenced by a port with a specified name or index (0-based).",
+            "itemtype": "method",
+            "name": "port",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "portName",
+                    "description": "The name of the port,\nor the index of the port within this Xholon's port array.",
+                    "type": "String|Number"
+                },
+                {
+                    "name": "portRef",
+                    "description": "The IXholon instance that can be accessed through this port.",
+                    "type": "IXholon",
+                    "optional": true
+                }
+            ],
+            "return": {
+                "description": "A reference to an IXholon instance that can be accessed through this port,\nor null, or this.",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    console.log(node.port(\"world\"));\n    console.log(node.port(1));",
+                "\n    node\n      .port(0, nodeA)\n      .port(1, nodeB)\n      .port(\"world\", nodeC);"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1241,
+            "description": "Get all ports as an array.",
+            "itemtype": "method",
+            "name": "ports",
+            "return": {
+                "description": "An array of PortInformation objects, or an empty array.",
+                "type": "PortInformation[]"
+            },
+            "example": [
+                "\n    console.log(node.ports()[0].obj().reffedNode.toString());"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1252,
+            "description": "Get all ports as an array.",
+            "itemtype": "method",
+            "name": "portSpec",
+            "return": {
+                "description": "An array of PortInformation objects, or an empty array.",
+                "type": "PortInformation[]"
+            },
+            "example": [
+                "\n    console.log(node.portSpec()[0].obj().reffedNode.toString());"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1263,
+            "description": "Get the names of all ports.",
+            "itemtype": "method",
+            "name": "portNames",
+            "return": {
+                "description": "A comma-separated list of port names and indexes.",
+                "type": "String"
+            },
+            "example": [
+                "\n    console.log(node.portNames());"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1277,
+            "description": "Use JavaScript to return an array of all links/references from this node to other Xholon nodes.",
+            "itemtype": "method",
+            "name": "links",
+            "params": [
+                {
+                    "name": "placeGraph",
+                    "description": "Whether or not to include place-graph links (parent, first, next, xhc, app)",
+                    "type": "Boolean"
+                },
+                {
+                    "name": "linkGraph",
+                    "description": "Whether or not to include link-graph links (ports, etc.)",
+                    "type": "Boolean"
+                }
+            ],
+            "return": {
+                "description": "An array of objects. This is the same format as calling: node.ports()[0].obj();"
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1286,
+            "description": "Return a collection of neighbors.",
+            "itemtype": "method",
+            "name": "neighbors",
+            "return": {
+                "description": ""
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1293,
+            "description": "Get or set the value of an attribute.\nsetter ex: root.attr(\"State\", \"9\");\nsetter ex: root.attr(\"State\", 17);\ngetter ex: Number(root.attr(\"state\")) + 11;",
+            "itemtype": "method",
+            "name": "attr",
+            "chainable": 1,
+            "params": [
+                {
+                    "name": "attrName",
+                    "description": "An attribute name.",
+                    "type": "String"
+                },
+                {
+                    "name": "attrVal",
+                    "description": "An attribute value.",
+                    "type": "String",
+                    "optional": true
+                }
+            ],
+            "return": {
+                "description": "An attribute value, or null, or this.",
+                "type": "String|IXholon"
+            },
+            "example": [
+                "\n    console.log(node.attr(\"myAttr\"));\n    node.attr(\"myAttr\", \"myAttrVal\");\n    console.log(node.attr(\"myAttr\"));"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1321,
+            "description": "Is there an attribute with the specified name.",
+            "itemtype": "method",
+            "name": "isAttr",
+            "params": [
+                {
+                    "name": "attrName",
+                    "description": "An attribute name.",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "true or false",
+                "type": "Boolean"
+            },
+            "example": [
+                "\n    console.log(node.isAttr(\"myAttr\"));"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1336,
+            "description": "Get all app-specific attributes.",
+            "itemtype": "method",
+            "name": "attrs",
+            "params": [
+                {
+                    "name": "returnAll",
+                    "description": "Whether to return just the app-specific attributes (false),\nor also the attributes of base superclasses (true).",
+                    "type": "Boolean"
+                }
+            ],
+            "return": {
+                "description": "",
+                "type": "Object[][]"
+            },
+            "example": [
+                "\n    console.log(node.attrs(false));"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1352,
+            "description": "Get attributes.\nusage: xh.root().attrz(false, true, false, true);\nexample of returned Object: {first_: \"Bob\", last_: \"Bo\"}",
+            "itemtype": "method",
+            "name": "attrz",
+            "params": [
+                {
+                    "name": "javaAttrs",
+                    "description": "",
+                    "type": "Boolean"
+                },
+                {
+                    "name": "jsAttrs",
+                    "description": "",
+                    "type": "Boolean"
+                },
+                {
+                    "name": "returnAll",
+                    "description": "",
+                    "type": "Boolean"
+                },
+                {
+                    "name": "noDollar",
+                    "description": "",
+                    "type": "Boolean"
+                }
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1364,
+            "description": "Evaluate an XPath 1.0 expression.",
+            "itemtype": "method",
+            "name": "xpath",
+            "params": [
+                {
+                    "name": "expression",
+                    "description": "An XPath 1.0 String expression (ex: \"ancestor::HelloWorldSystem/World\");",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "An IXholon node, or null.",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    var hello = $wnd.xh.root().first();\n    var world = hello.xpath(\"ancestor::HelloWorldSystem/World\");"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1377,
+            "description": "Report whether or not this node has the specified Xholon class.",
+            "itemtype": "method",
+            "name": "hasClass",
+            "params": [
+                {
+                    "name": "className",
+                    "description": "The name of a XholonClass (xhc).",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "true if the node's XholonClass (xhc) matches the className,\n  or if any ancestor (superclass) of the xhc matches.",
+                "type": "Boolean"
+            },
+            "example": [
+                "\n    var x = $wnd.xh.root().first().hasClass(\"Hello\");"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1388,
+            "description": "Search XholonClass hierarchy (this.xhc() and this.xhc() ancestors) for a named attribute\ngetter and setter",
+            "itemtype": "method",
+            "name": "classAttr",
+            "params": [
+                {
+                    "name": "attrName",
+                    "description": "",
+                    "type": "String"
+                },
+                {
+                    "name": "attrVal",
+                    "description": "",
+                    "type": "Object"
+                }
+            ],
+            "return": {
+                "description": "an attribute value or null",
+                "type": "Object"
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1411,
+            "itemtype": "method",
+            "name": "hashify",
+            "params": [
+                {
+                    "name": "type",
+                    "description": "",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "???",
+                "type": "String"
+            },
+            "example": [
+                "\n   hashify(\"newick\")\n   hashify(\"sxpres\")\n   hashify(\"parenth\")"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1429,
+            "description": "Open a XholonConsole on a node.",
+            "itemtype": "method",
+            "name": "xhconsole",
+            "return": {
+                "description": "an instance of XholonConsole, or null.",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    var cons = $wnd.xh.root().xhconsole();"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1446,
+            "description": "select",
+            "itemtype": "method",
+            "name": "select",
+            "return": {
+                "description": ""
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1456,
+            "description": "subtreez\nfunction name uses \"z\" instead of \"s\", so it doesn't conflict with the \"subtrees\" attribute",
+            "itemtype": "method",
+            "name": "subtreez",
+            "params": [
+                {
+                    "name": "stNames",
+                    "description": "",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": ""
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1472,
+            "description": "subtree",
+            "itemtype": "method",
+            "name": "subtree",
+            "params": [
+                {
+                    "name": "stName",
+                    "description": "",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": ""
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1489,
+            "description": "uid",
+            "itemtype": "method",
+            "name": "uid",
+            "params": [
+                {
+                    "name": "uidArg",
+                    "description": "",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "uid or {IXholon} this",
+                "type": "String"
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1511,
+            "description": "color",
+            "itemtype": "method",
+            "name": "color",
+            "params": [
+                {
+                    "name": "val",
+                    "description": "",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "color or {IXholon} this",
+                "type": "String"
+            },
+            "example": [
+                "\n    var color = node.color();\n    var color = node.xhc().color();\n    node.color(\"0x00ff00\"); node.color(\"#ff0000\");\n    node.xhc().color(\"rgba(0,255,0,0.5)\");"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1532,
+            "description": "opacity",
+            "itemtype": "method",
+            "name": "opacity",
+            "params": [
+                {
+                    "name": "val",
+                    "description": "",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "opacity or {IXholon} this",
+                "type": "String"
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1548,
+            "description": "font",
+            "itemtype": "method",
+            "name": "font",
+            "params": [
+                {
+                    "name": "val",
+                    "description": "",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "font or {IXholon} this",
+                "type": "String"
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1564,
+            "description": "icon",
+            "itemtype": "method",
+            "name": "icon",
+            "params": [
+                {
+                    "name": "val",
+                    "description": "",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "icon or {IXholon} this",
+                "type": "String"
+            },
+            "example": [
+                "\n    me.icon(\"https://github.com/favicon.ico\");"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1582,
+            "description": "toolTip",
+            "itemtype": "method",
+            "name": "toolTip",
+            "params": [
+                {
+                    "name": "val",
+                    "description": "",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "toolTip or {IXholon} this",
+                "type": "String"
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1598,
+            "description": "symbol",
+            "itemtype": "method",
+            "name": "symbol",
+            "params": [
+                {
+                    "name": "val",
+                    "description": "",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "symbol or {IXholon} this",
+                "type": "String"
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1614,
+            "description": "format",
+            "itemtype": "method",
+            "name": "format",
+            "params": [
+                {
+                    "name": "val",
+                    "description": "",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "format or {IXholon} this",
+                "type": "String"
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1630,
+            "description": "geo",
+            "itemtype": "method",
+            "name": "geo",
+            "params": [
+                {
+                    "name": "val",
+                    "description": "",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "geo or {IXholon} this",
+                "type": "String"
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1646,
+            "description": "sound",
+            "itemtype": "method",
+            "name": "sound",
+            "params": [
+                {
+                    "name": "val",
+                    "description": "",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "sound or {IXholon} this",
+                "type": "String"
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1662,
+            "description": "childrenAsCsv",
+            "itemtype": "method",
+            "name": "childrenAsCsv",
+            "params": [
+                {
+                    "name": "nameTemplate",
+                    "description": "",
+                    "type": "String"
+                },
+                {
+                    "name": "separator",
+                    "description": "",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "csv",
+                "type": "String"
+            },
+            "example": [
+                "\n    var root = xh.root();\n    console.log(root.first().childrenAsCsv());\n    console.log(root.first().childrenAsCsv(\"R^^^^^\",\"|\"));\n    console.log(root.first().childrenAsCsv(\"R^^^^^\").split(\",\"));\n    console.log(root.first().childrenAsCsv(\"R^^^^^\").split(\",\").sort());"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1681,
+            "description": "siblingsAsCsv",
+            "itemtype": "method",
+            "name": "siblingsAsCsv",
+            "params": [
+                {
+                    "name": "nameTemplate",
+                    "description": "",
+                    "type": "String"
+                },
+                {
+                    "name": "separator",
+                    "description": "",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "csv",
+                "type": "String"
+            },
+            "example": [
+                "\n    $wnd.xh.root().first().first().next().siblingsAsCsv(\"R^^^^^\",\"|\").split(\"|\").sort();"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1696,
+            "description": "includes",
+            "itemtype": "method",
+            "name": "includes",
+            "params": [
+                {
+                    "name": "targetStr",
+                    "description": "",
+                    "type": "String"
+                },
+                {
+                    "name": "nameTemplate",
+                    "description": "",
+                    "type": "String"
+                },
+                {
+                    "name": "separator",
+                    "description": "",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "true or false",
+                "type": "Boolean"
+            },
+            "example": [
+                "\n    var bool = node.includes(\"one,two\", \"R^^^^^\", \",\");\n    var bool = root.first().includes(\"one,three,two\", \"R^^^^^\", \",\"); bool // true\n    var bool = root.first().includes(\"example,example,example\", \"^^c^^^\", \",\"); bool // true"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1710,
+            "description": "arrayify",
+            "itemtype": "method",
+            "name": "arrayify",
+            "return": {
+                "description": "this",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    console.log($wnd.xh.root().first().first().next().arrayify());"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1728,
+            "description": "unarrayify - reverse the effect of arrayify()",
+            "itemtype": "method",
+            "name": "unarrayify",
+            "return": {
+                "description": "this",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    console.log($wnd.xh.root().first().first().next().unarrayify());"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1746,
+            "description": "childrenAsArray",
+            "itemtype": "method",
+            "name": "childrenAsArray",
+            "return": {
+                "description": "",
+                "type": "Array"
+            },
+            "example": [
+                "\n    var childarr = xh.root().childrenAsArray();"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1768,
+            "description": "subtreeAsArray",
+            "itemtype": "method",
+            "name": "subtreeAsArray",
+            "return": {
+                "description": "",
+                "type": "Array"
+            },
+            "example": [
+                "\n    var childarr = xh.root().subtreeAsArray();"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1789,
+            "description": "cache - move children to an array\n2 possibilities:\n (1) move children to this.arrayify()\n (2) move children to a new array called ccache\nTODO Avatar can crash the page if it tries to exit from a cache; it retains its contextNode",
+            "itemtype": "method",
+            "name": "cache",
+            "params": [
+                {
+                    "name": "destination",
+                    "description": "",
+                    "type": "IXholon"
+                }
+            ],
+            "return": {
+                "description": "this",
+                "type": "IXholon"
+            },
+            "example": [
+                "\n    var childarr = xh.root().cache();"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1821,
+            "description": "uncache - reverse the effects of cache()",
+            "itemtype": "method",
+            "name": "uncache",
+            "params": [
+                {
+                    "name": "source",
+                    "description": "\"ccache\" or \"arrayify\"",
+                    "type": "String"
+                }
+            ],
+            "return": {
+                "description": "this",
+                "type": "IXholon"
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1853,
+            "description": "Get Java class name, and optionally all Java superclass names",
+            "itemtype": "method",
+            "name": "javaClassnames",
+            "params": [
+                {
+                    "name": "superclasses",
+                    "description": "true or false  whether or not to include superclass names",
+                    "type": "Boolean"
+                }
+            ],
+            "return": {
+                "description": "comma-separated string ex:  \n\"org.primordion.user.app.helloworldjnlp.XhHelloWorld,org.primordion.xholon.base.XholonWithPorts,org.primordion.xholon.base.Xholon,java.lang.Object\"",
+                "type": "String"
+            },
+            "example": [
+                "\n    $wnd.xh.app().javaClassnames(true).split(\",\").reverse();"
+            ],
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1877,
+            "description": "Get size of complete subtree including this node.",
+            "itemtype": "method",
+            "name": "treeSize",
+            "params": [
+                {
+                    "name": "deep",
+                    "description": "",
+                    "type": "Boolean"
+                }
+            ],
+            "return": {
+                "description": "",
+                "type": "Number"
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1887,
+            "description": "Get number of immediate children.",
+            "itemtype": "method",
+            "name": "numChildren",
+            "params": [
+                {
+                    "name": "deep",
+                    "description": "",
+                    "type": "Boolean"
+                }
+            ],
+            "return": {
+                "description": ""
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        },
+        {
+            "file": "XholonJsApi.js",
+            "line": 1902,
+            "description": "Get this node's numbering.",
+            "itemtype": "method",
+            "name": "numbering",
+            "return": {
+                "description": ""
+            },
+            "class": "ixholon",
+            "module": "XholonJsApi"
+        }
+    ],
+    "warnings": []
+}

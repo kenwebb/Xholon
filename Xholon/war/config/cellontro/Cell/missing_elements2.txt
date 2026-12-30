@@ -1,0 +1,510 @@
+-ACarbon
+-Acetate
+ Acetylcholinesterase
+-AcetylCoA
+ Aconitase
+-Adenine
+-AfferentCentralNeuron
+-A_Ketoglutarate
+-A_KetoglutarateDehydrogenase
+-Ala
+-AlcoholDehydrogenase
+ Aldolase
+-AminoAcid
+-AminoAcidPalette
+-AminoGroup
+-Amp
+-AmpaKainateReceptor
+-AnchorProtein
+ Androgen
+ Animal
+-Archebacteria
+-Arg
+-Artery
+-Asn
+-Asp
+-Astrocyte
++Anno
+ AstrocyteCellBody
+-AstrocyteFoot
+-AstrocyteFootCapillary
+-AstrocyteFootNeuron
+-AstrocyteWithInnards
+-Atmosphere
+ Atrium
+-AttributeMp
+-Axon
+-AxonBilayer
+ AxonHillock
+-AxonMembrane
+ AxonSegment
+-AxonSegmentSplitter
+-Base
+-BaseSugar
+-BipolarCell
+ BloodPlasma
+-BloodVessel
+ BodyOfWater
+ BoneMarrow
+-BovineRibonuclease
+-BovineRibonucleaseMolecule
+-BovineRibonucleasePP
+-BovineRibonucleaseWithAaActors
+ Brain
+-Ca
+-Capillary
+-CarbonDioxide
+-CarboxylGroup
+ CelestialBody
+-CeliacGanglion
+-CellBilayer
+-CellMembrane
+-CellularSolution
+ CellularSpace
+-CellWall
+ CentralNervousSystem
+-CentralNeuron
+-Cerebellum
+ CerebralCortex
+ Cerebrum
+-Chloroplast
+-ChloroplastBilayer
+-ChloroplastDualMembrane
+ ChloroplastFluid
+-ChloroplastIntermembraneSpace
+-ChloroplastMembrane
+ Cholesterol
+-Choline
+ Chromosome
+ CirculatorySystem
+-Cisternae
+ CisternalSpace
+-Citrate
+ CitrateSynthase
+-Cmp
+ Colon
+-Cone
+ ConeOuterSegment
+-ConfigurationAgent
+ Ctf
+-Cys
+ Cytoplasm
+-Cytosine
+-CytoSkeleton
+-Cytosol
+-DAmp
+-DCmp
+ Dendrite
+-DendriteBilayer
+-DendriteMembrane
+ Dendrites
+-Deoxyribose
+-DGmp
+ Diencephalon
+ DigestedFood
+ DigestiveSystem
+-DihydroxyacetonePhosphate
+ Dna
+-DnaNucleotide
+-DnaTest1
+ DorsalHornLeft
+ DorsalHornRight
+ DorsalRootGanglion
+-DTmp
+ Earth
+-EfferentCentralNeuron
+ EnclosedSpace
+ EndoplasmicReticulum
+ Endosome
+-EndosomeBilayer
+-EndosomeFluid
+-EndosomeMembrane
+ EndosomeSpace
+ Enolase
+ Enzyme
+-ErBilayer
+-ErFluid
+-ErMembrane
+-Erythrocyte
+ Esophagus
+ Estradiol
+ Estrogen
+-Ethanolamine
+-Eubacteria
+-Eukaryote
+ EukaryoticCell
+-ExtraCellularSolution
+ ExtraCellularSpace
+ Eye
+ Fibril
+-Filament
+ Food
+ ForeBrain
+ FreeNerveEnding
+-FreeNerveEndingNeuron
+-Fructose_1x6_Biphosphate
+-Fructose_1x6_bisphosphatase
+-Fructose_2x6_Biphosphate
+-Fructose_6_Phosphate
+-Fumarate
+-FumarateHydratase
+-GabaAReceptor
+ Gaia
+-Galactose_1_Phosphate
+-GanglionCell
+-GaseousSolution
+-Gln
+-Glu
+-Glucagon
+-Glucose
+-Glucose_1_Phosphate
+-Glucose_6_phosphatase
+-Glucose_6_Phosphate
+-Glutamate
+-Gly
+-Glyceraldehyde_3_Phosphate
+ Glyceraldehyde_3_phosphateDehydrogenase
+-Glycerol
+-GlycerolPhosphate
+-Glycogen
+-Glycolipid
+ GlycolysisEnzyme
+-Gmp
+-GolgiBilayer
+ GolgiComplex
+-GolgiFluid
+-GolgiMembrane
+ GolgiSaccule
+ GolgiSpace
+ GPase
+-GPaseSystem
+ Granule
+-Granum
+-Guanine
+-H
+ Heart
+-Heat
+-Heme
+-Hemoglobin
+-HemoglobinMolecule
+-HemoglobinPPa
+-HemoglobinPPb
+ Hexokinase
+ HindBrain
+-His
+ HumanBeing
+-HydrogenAtom
+ HypoThalamus
+-Ile
+-InferiorMesentericGanglion
+-InorganicPrecursor
+-IntermediateFilament
+-InternalSpace
+-InterNeuron
+-Ion
+-Isocitrate
+-IsocitrateDehydrogenase
+-K
+ LactateDehydrogenase
+ Land
+ LargeIntestine
+ LateralGeniculateNucleus
+ LeftAtrium
+-LeftVentricle
+-Lettuce
+-Leu
+-LgNeuroreceptor
+ LifeTheUniverseAndEverything
+-Lipid
+ LipidBilayer
+ LipidDisintegration
+-LipidLayer
+-LipidNonPolarTail
+-LipidPolarHead
+-Lung
+-Lys
+-Lysosome
+-LysosomeBilayer
+ LysosomeFluid
+-LysosomeMembrane
+-LysosomeSpace
+-Malate
+-MalateDehydrogenase
+-Mannose_6_Phosphate
+ Matrix
+-Matrixsol
+ MechanoReceptor
+-MechanoReceptorNeuron
+-Medulla
+-MeissnerCorpuscle
+-MeissnerCorpuscleNeuron
+-Membrane
+-MembranePotential
+ MerkelsDisk
+-MerkelsDiskNeuron
+-Met
+-MicroFilament
+-MicroTubule
+ MidBrain
+-MitochondrialDualMembrane
+-MitochondrialInnerBilayer
+-MitochondrialInnerMembrane
+-MitochondrialIntermembranesol
+ MitochondrialIntermembraneSpace
+-MitochondrialOuterBilayer
+-MitochondrialOuterMembrane
+-Mitochondrion
+ MotorCortex
+-MotorEndPlate
+-MotorNeuron
+-Mouth
+-MRna
+-MRnaTest1
+ MucosalCell
+ MucosalCellMembrane
+-Muscle
+-MuscleCellBody
+-MuscleFiber
+ MuscleSpindle
+-MuscleSpindleNeuron
+-MyelinCell
+-Na
+-NervousSystem
+ NervousSystemEntity
+-NervousSystemModel
+-Neuron
+-NeuronCapillaryConnector
+-NeuronCapillaryConnectors
+ NeuronCellBody
+-NeuronSystem1
+-Neurotransmitter
+-NicotinicAChReceptor
+-NmdaReceptor
+-NuclearEnvelope
+-NuclearInnerBilayer
+-NuclearInnerMembrane
+-NuclearLamina
+-NuclearOuterBilayer
+-NuclearOuterMembrane
+-NuclearPore
+-NuclearPoreAqueousChannel
+-Nucleoid
+-Nucleolus
+ Nucleoplasm
+-Nucleosol
+-Nucleotide
+-Nucleus
+-Oligodendrocyte
+-OrganicMatter
+-Oxaloacetate
+-Oxygen
+ PacinianCorpuscle
+-PacinianCorpuscleNeuron
+-Page320Kinase
+-Page320Phosphatase
+-Palmitate
+-ParasymOrganGanglion
+-PE_InVicinity
+ PerinuclearFluid
+-PerinuclearSpace
+ PeripheralNervousSystem
+-Peroxisome
+-PeroxisomeBilayer
+ PeroxisomeFluid
+-PeroxisomeMembrane
+-PeroxisomeSpace
+-Pfk_2
+-Phe
+ PhosphateGroup
+-Phosphatidic_Acid
+ Phosphatidic_Acid_Phosphatase
+-Phosphatidyl_Ethanolamine
+-PhosphoEnolPyruvate
+ PhosphoenolPyruvateCarboxykinase
+ PhosphoFructokinase
+ PhosphoGlucoIsomerase
+ PhosphoGlycerokinase
+ PhosphoGlyceromutase
+-Phospholipid
+ PhotoReceptor
+-PhotoReceptorNeuron
+-PKinase
+-Plant
+-PolyPeptide
+ Polysaccharide
+-Pons
+-PPhosphatase
+ PrimaryVisualCortex
+-Prion
+-Pro
+ Progesterone
+-Prokaryote
+-ProkaryoticCell
+-Purine
+-Pyrimidine
+-Pyruvate
+ PyruvateCarboxylase
+ PyruvateDecarboxylase
+-PyruvateDehydrogenase
+ PyruvateKinase
+-PyruvateTransporter
+ RcsEnzyme
+-Rectum
+-RegulatoryComplex
+ Retina
+ RetinaConesAndRods
+-RgAla
+-RgArg
+-RgAsn
+-RgAsp
+-RgCys
+-RgGln
+-RgGlu
+-RgGly
+-RgHis
+-RgIle
+-RgLeu
+-RgLys
+-RgMet
+-RgPhe
+-RgPro
+-RGroup
+-RgSer
+-RgThr
+-RgTrp
+-RgTyr
+-RgVal
+-Ribose
+-Ribosome
+ RightAtrium
+-RightVentricle
+-RingSubunit
+-RnaNucleotide
+-RnaPolymerase
+-RnaPolymeraseI
+-RnaPolymeraseII
+-RnaPolymeraseIII
+-Rock
+-Rod
+ RodOuterSegment
+ RoughEr
+-RRna
+ RuffinisCorpuscle
+-RuffinisCorpuscleNeuron
+-SchwannCell
+ SecretoryVesicle
+-SecretoryVesicleBilayer
+ SecretoryVesicleFluid
+-SecretoryVesicleMembrane
+-SecretoryVesicleSpace
+ Sensor
+-SensoryReceptorNeuron
+-Ser
+ SimpleEcology
+ SingleCell
+-SkeletalMuscleCell
+-SmallIntestine
+ SmallMolecule
+ SmoothEr
+-Soil
+-SolarSystem
+-Solution
+-Solvent
+ Sp1
+ Sphingolipid
+-SpinalArtery
+ SpinalCord
+ SpinalCordCervicalRegion
+ SpinalCordCoccygealRegion
+@@ -420,91 +129,34 @@
+ SpinalCordRegion
+ SpinalCordSacralRegion
+ SpinalCordThoracicRegion
+-SpinalInterNeuron
+-SpinalVein
+ Spoke
+ Steroid
+ SteroidHormone
+-Stomach
+ StromaLamellae
+ StructuredClassifier
+-Succinate
+-SuccinateDehydrogenase
+-SuccinylCoa
+ SuccinylCoASynthetase
+ Sucrase
+-Sucrose
+-SucroseTransporter
+ Sun
+-SympatheticChain
+-SympatheticChainGanglion
+-Synapses
+ SynapticCleft
+-SynapticCleftFluid
+-SynapticVesicle
+-SynapticVesicleBilayer
+-SynapticVesicleFluid
+-SynapticVesicleMembrane
+ SynapticVesicleSpace
+-Synaptotagmin
+ TcaEnzyme
+-TerminalButton
+ TerminalButtonBilayer
+-TerminalButtonFluid
+-TerminalButtonMembrane
+ TerminalButtonPlasm
+-TerminalButtons
+ Testosterone
+-TfIIB
+-TfIID
+-TfIIE
+-TfIIF
+-TfIIH
+ Thalamus
+-TheArrowOfTime
+-Thr
+ Thylakoid
+-Thymine
+-TranscriptionComplex
+ TranscriptionComplexI
+-TranscriptionComplexII
+-TranscriptionComplexIII
+-TranscriptionFactorB
+-TranscriptionFactorBPassive
+ TranscriptionFactorR
+-Transporter
+-TransportProtein
+ Triglyceride
+ TriosePhosphateIsomerase
+ Triose_P_Isomerase
+ TRna
+-Trp
+-Tyr
+-UDP_Galactose
+-UDP_Glucose
+-Ump
+-Uracil
+ Vacuole
+-VacuoleBilayer
+-VacuoleMembrane
+-Val
+-variousPhospholipidSubclasses
+-Vein
+ VentralHornLeft
+-VentralHornParasym
+ VentralHornRight
+-VentralHornSym
+ Ventricle
+-VesFusionProtein
+-Vesicle
+ Viroid
+ Virus
+-VoltageGatedCaChannel
+-VoltageGatedChannel
+ VoltageGatedKChannel
+ VoltageGatedNaChannel
+-Water
+-X1x3_BisphosphoGlycerate
+-X2_PhosphoGlycerate
+-X3_PhosphoGlycerate
+ XholonClass
